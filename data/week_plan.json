@@ -1,217 +1,85 @@
 {
- "made": "2026-11-21T16:34+00:00",
- "start": "2026-11-23",
+ "made": "2026-11-28T17:20+00:00",
+ "start": "2026-11-30",
  "writer": "claude (claude-opus-5-5)",
  "youtube_trends": [
   {
-   "title": "It’s for a AI working not a real #animalrescue #humaneresearch #animalwelfare #animalresearch",
-   "views": 1142338,
+   "title": "How Old Antennas Worked? (3D) by Professor of Ai",
+   "views": 3232929,
+   "channel": "Professor Of AI"
+  },
+  {
+   "title": "GTA 6 Feels Like Something&#39;s Off...",
+   "views": 1746775,
+   "channel": "IAmBeanz"
+  },
+  {
+   "title": "128GB AI Desktops… HUGE Price difference (ACTUALLY Tested)",
+   "views": 518338,
+   "channel": "Alex Ziskind"
+  },
+  {
+   "title": "Not good AI working for about #animalrescue #nature #ducklingspro #duckrescue #whattheduck",
+   "views": 421611,
    "channel": "TrendyBot 10"
   },
   {
-   "title": "Not this AI work #animalrescue #nature #ducklingspro #duckrescue #wildliferescue #waterfall",
-   "views": 504379,
-   "channel": "TrendyBot 10"
+   "title": "If you like Open Models, I&#39;m sorry",
+   "views": 337127,
+   "channel": "Theo - t3․gg"
   },
   {
-   "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
-   "views": 501346,
-   "channel": "All-In Podcast"
+   "title": "it&#39;s for a i working not a real #animalrescue  #humaneresearch #animalwelfare #animalresearch #ai",
+   "views": 266739,
+   "channel": "Funny face 01"
   },
   {
-   "title": "When your manager wants to pay AI instead #manager #work #workplace",
-   "views": 359256,
-   "channel": "Ellery"
+   "title": "Anker soundcore Work Review: The AI Note Taker That Now Writes for You",
+   "views": 243892,
+   "channel": "Jeff Springer"
   },
   {
-   "title": "Who Does America Owe $40 Trillion? (Explained Like You’re 5)",
-   "views": 340772,
-   "channel": "Billionaire Files"
+   "title": "you need to try Nod RIGHT NOW!! (n8n&#39;s open-source AI agent)",
+   "views": 202831,
+   "channel": "NetworkChuck"
   },
   {
-   "title": "Nvidia&#39;s Worst Nightmare Just Came True (and it&#39;s not Jensen Huang)",
-   "views": 315967,
-   "channel": "Finance Stack"
+   "title": "How The World&#39;s Largest AI Chip Works 🤔",
+   "views": 201360,
+   "channel": "Obssia Films"
   },
   {
-   "title": "Something Strange Is Happening to Developers Who Work With AI",
-   "views": 298083,
-   "channel": "Alex - a1crew"
+   "title": "Blackstone Explained Like You&#39;re 5",
+   "views": 193312,
+   "channel": "Eraser Economics"
   },
   {
-   "title": "n8n Just Released a FREE + Open Source Version of Claude Duet, Grokbot, Dots, &amp; Muse",
-   "views": 285188,
-   "channel": "Chase AI"
+   "title": "Human vs AI PCB Design: Which Board Actually Works?",
+   "views": 162508,
+   "channel": "How To Electronics"
   },
   {
-   "title": "Stop Paying for Claude Code(Use it for FREE!)",
-   "views": 251571,
-   "channel": "Ishan Sharma"
+   "title": "Claude Can Design ANYTHING in This FREE CAD Software!",
+   "views": 155910,
+   "channel": "Print N Repeat"
   },
   {
-   "title": "I Made VIRAL 3D Animation Videos Using ONLY Claude AI (FREE Plugin)",
-   "views": 192965,
-   "channel": "Jacksons AI"
+   "title": "AI Video Is Basically Free Now (MAGI-2 vs Seedance 2.5)",
+   "views": 151296,
+   "channel": "Rourke"
   },
   {
-   "title": "Harvard Just Discovered AI Isn&#39;t Actually Working",
-   "views": 150760,
-   "channel": "Nishant Chahar"
+   "title": "n8n Just Dropped a FREE AI Agent. OpenAI Didn&#39;t See It Coming",
+   "views": 121133,
+   "channel": "Vaibhav Sisinty"
   },
   {
-   "title": "Uncensored AI Feels Illegal... Use it Whilst You Can",
-   "views": 150105,
-   "channel": "Jack Roberts"
-  },
-  {
-   "title": "OpenAI JUST made EVERYONE MAD...",
-   "views": 142313,
-   "channel": "Wes Roth"
-  },
-  {
-   "title": "4 FREE Open Source AI Tools That Replace Your Paid AI Stack (No Coding)",
-   "views": 125477,
-   "channel": "Outskill"
-  },
-  {
-   "title": "Qwen 4 Max IS OUT! BEST Chinese AI Model EVER?! (Fully Tested)",
-   "views": 121948,
-   "channel": "WorldofAI"
+   "title": "A IA TE FAZ TRABALHAR MENOS?",
+   "views": 120135,
+   "channel": "Tempero Drag"
   }
  ],
  "days": [
-  {
-   "date": "2026-11-21",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-11-21"
-   },
-   "kids": {
-    "topic": "How does AI hear your voice?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Can an AI work with no internet at all?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "explainer": {
-    "topic": "AI benchmarks explained: why the same AI model gets different scores",
-    "source": "bank",
-    "summary": "",
-    "kind": "concept",
-    "url": "https://huggingface.co/blog/open-llm-leaderboard-mmlu",
-    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/open-llm-leaderboard-mmlu.md",
-    "planned": true,
-    "why": "People are arguing about the 'next local LLM king' (Qwen 4, 'best local model' videos), and this explains how to read the scores."
-   },
-   "kids": {
-    "topic": "How does a heat pump make heat from cold air?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "It works like a sponge that soaks up the little bit of warmth in cold outdoor air and squeezes it out inside your home.",
-    "why": "Heat pumps are in the headlines, and 'heat from cold air' is the kind of surprising angle the channel's best Shorts had."
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-11-23"
-   },
-   "kids": {
-    "topic": "Why does a fridge need a password?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "A fridge that talks to the internet is like a house with an extra back door, and a password is the lock that keeps strangers from walking in.",
-    "why": "Ties to the news about thousands of home fridges being secured from hackers, with a surprising everyday-object angle."
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "explainer": {
-    "topic": "ik_llama.cpp: run bigger models faster by splitting them across CPU and GPU",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/ikawrakow/ik_llama.cpp",
-    "source_url": "https://raw.githubusercontent.com/ikawrakow/ik_llama.cpp/main/README.md",
-    "planned": true,
-    "why": "Searchable tool name that rides this week's 'Qwen 35B on a 6GB GPU' and Strata interest, and matches our best low-VRAM videos."
-   },
-   "kids": {
-    "topic": "How does a computer decide if you can borrow?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "A lemonade stand lends cups only to kids whose names show up in its 'paid back' notebook, and a computer reads millions of notebooks fast but can copy old mistakes too.",
-    "why": "Follows the 'Should AI judge our credit worthiness?' headline from a fresh angle, without repeating our borrowing-cost video."
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-11-25"
-   },
-   "kids": {
-    "topic": "What does it mean when a company goes public?",
-    "area": "finance",
-    "source": "plan",
-    "hint": "A bakery sells tiny slices of the bakery itself to its neighbors so it can buy a bigger oven, and now every neighbor owns a crumb.",
-    "why": "The record-breaking AI company stock market debut is the week's biggest money story, and the channel hasn't covered going public yet."
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "explainer": {
-    "topic": "KV cache explained: why long AI chats eat so much memory",
-    "source": "bank",
-    "summary": "",
-    "kind": "concept",
-    "url": "https://huggingface.co/blog/kv-cache-quantization",
-    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/kv-cache-quantization.md",
-    "planned": true,
-    "why": "The week's single concept slot; it answers the VRAM worries behind 'Before you spend thousands on local AI' and leads into our tool videos."
-   },
-   "kids": {
-    "topic": "Can AI solve math puzzles nobody else could?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "AI is like a helper who tries thousands of jigsaw pieces per second, but a person still has to check the finished picture is really right.",
-    "why": "Rides the AI-cracks-a-famous-math-problem headlines with a wonder angle rather than a hype one."
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-11-27"
-   },
-   "kids": {
-    "topic": "How do smart glasses know what you're looking at?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "A tiny camera on the frame is like a friend sitting on your shoulder telling you what's in front of you, and it should ask the people nearby before it looks at them.",
-    "why": "A watchdog warning about AI smart glasses is in the news, and it's a gadget question both kids and adults really ask."
-   }
-  },
   {
    "date": "2026-11-28",
    "explainer": {
@@ -248,6 +116,146 @@
     "source": "plan",
     "hint": "A lemonade stand's sugar gets cheaper, but the stand keeps its price because people still line up and the cups and the stall still cost the same.",
     "why": "Mirrors the headline that the cost-cutting UK-EU deal won't mean lower prices, which is a surprising flip of our popular price videos."
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "explainer": {
+    "topic": "Unsloth: fine-tune your own AI model for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/unslothai/unsloth",
+    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+    "planned": true,
+    "why": "Claude's pick hf:thinkingmachines/Inkling-2-Mini rejected: same as 'Inkling-2-Small: the new AI model that reads images and text' (0.99)"
+   },
+   "kids": {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'How can AI talk in someone else's voice?' rejected: same as 'How does AI hear your voice?' (0.88)"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "explainer": {
+    "topic": "MLX: run AI models natively on Apple silicon Macs",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/ml-explore/mlx",
+    "source_url": "https://raw.githubusercontent.com/ml-explore/mlx/main/README.md",
+    "planned": true,
+    "why": "Mac-for-local-AI videos are everywhere this week (Mac mini vs Studio, 128GB MacBook), and MLX is a searchable named tool."
+   },
+   "kids": {
+    "topic": "Why would anyone put computers in space?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Like building a workshop in a treehouse where the sun never sets: lots of free power, but it's very hard to climb up and fix things.",
+    "why": "Ties to the approved plan for a million data satellites and has a surprising twist."
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2026-12-02"
+   },
+   "kids": {
+    "topic": "Can AI copy a whole video game?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Like rebuilding a sandcastle from a few blurry photos: it can look close, but you never had the real plans, so lots of it is guessing.",
+    "why": "In the headlines about gamers using AI and leaked files to clone a huge upcoming game, which is also big on YouTube."
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "explainer": {
+    "topic": "SenseNova-Loop-9B: the new AI model that reads images and text from sensenova, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "vision",
+    "summary": "Trending on Hugging Face now (823 likes, released 2026-11-17).",
+    "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+    "source_url": "https://huggingface.co/sensenova/SenseNova-Loop-9B/raw/main/README.md",
+    "model_id": "sensenova/SenseNova-Loop-9B",
+    "planned": true,
+    "why": "A 9B model that runs on a normal PC, riding the 'Loop AI explained' buzz, and it's not back-to-back with the other hf day."
+   },
+   "kids": {
+    "topic": "Who really pays for a tariff?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "A toll gate on the bridge charges the apple seller from the next village, but the apples then cost more at market, so shoppers chip in too.",
+    "why": "Tariffs are in the news, the channel has never covered them, and the answer is surprising, like the gasoline hit."
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "explainer": {
+    "topic": "Continue: an open-source AI coding assistant for your editor",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/continuedev/continue",
+    "source_url": "https://raw.githubusercontent.com/continuedev/continue/main/README.md",
+    "planned": true,
+    "why": "Coding with local models is hot (OpenCode installs, Inkling vs Qwen coding battles), and our OpenCode Short did well."
+   },
+   "kids": {
+    "topic": "Why are artists getting paid for teaching AI?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Like a kid who learned to draw by copying a friend's sticker book, then shares some pocket money with that friend after selling drawings.",
+    "why": "A trending story (artists paid for AI scraping) told as a fairness story with nothing scary."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "explainer": {
+    "topic": "How text-to-video AI works, and why it needs so much computing power",
+    "source": "bank",
+    "summary": "",
+    "kind": "concept",
+    "url": "https://huggingface.co/blog/text-to-video",
+    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/text-to-video.md",
+    "planned": true,
+    "why": "This week's only concept: 'AI Video Is Basically Free Now' is trending, and Wan2GP video is the channel's top video."
+   },
+   "kids": {
+    "topic": "Why are there so few elevator fixers?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Like a castle full of magic lifts that only a few 'wizards' know how to fix, because every old lift is different and learning takes years.",
+    "why": "The 'wizard' elevator mechanic shortage is a quirky headline with a surprising answer."
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "explainer": {
+    "topic": "exo: combine your everyday devices into one AI cluster",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/exo-explore/exo",
+    "source_url": "https://raw.githubusercontent.com/exo-explore/exo/main/README.md",
+    "planned": true,
+    "why": "Fits the 128GB AI desktop and 'is local AI worth the hardware' debate: run big models on gear you already own."
+   },
+   "kids": {
+    "topic": "Why does AI need lots of memory?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why do AI builders all want the same chips?' rejected: too close by words"
    }
   }
  ]
