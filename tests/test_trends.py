@@ -58,7 +58,7 @@ def test_trend_topic_beats_the_bank_and_falls_back_when_empty(tmp_path):
 
 def test_trend_prompts():
     from templates import explainer_prompts as P
-    assert "Can You Run" in P.TITLE_RULES["trend"] and "NEW-RELEASE" in P.KIND_NOTES["trend"]
+    assert "STAKE FIRST" in P.TITLE_RULES["trend"] and "NEW-RELEASE" in P.KIND_NOTES["trend"]
 
 
 def test_front_matter_is_dropped_from_sources():

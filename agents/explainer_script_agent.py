@@ -234,7 +234,7 @@ class ExplainerScriptAgent:
 
     def outline(self, topic: Dict, source: str) -> Dict:
         words = config.EXPLAINER_TARGET_WORDS
-
+        kind = topic_kind(topic)
         tries = 0
 
         def check(o):
@@ -244,11 +244,10 @@ class ExplainerScriptAgent:
                 raise ValueError("need 3-8 chapters")
             if not str(o.get("title", "")).strip():
                 raise ValueError("missing title")
-            bad = packaging_problems(str(o["title"]), str(o.get("thumbnail_text", "")))
+            bad = packaging_problems(str(o["title"]), str(o.get("thumbnail_text", "")), kind=kind)
             if bad and tries <= 2:   # ask twice for a tighter title + thumbnail, then take what there is
                 raise ValueError("; ".join(bad))
 
-        kind = topic_kind(topic)
         user = P.OUTLINE_USER.format(minutes=round(words / config.EXPLAINER_WPM), words=words, topic=topic["topic"],
                                      title_rule=P.TITLE_RULES[kind], kind_note=P.KIND_NOTES[kind],
                                      source=source or "(no source text available — use only general knowledge)",

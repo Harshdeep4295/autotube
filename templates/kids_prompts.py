@@ -205,6 +205,9 @@ understand in 2 minutes with one simple story (e.g. "What is a money bubble?", "
 run short?", "How does AI copy a voice?", "What is inflation?").
 Area "ai" is how AI works: chatbots, AI pictures and voices, how a model learns, running AI on
 your own computer. Prefer "ai" ideas whenever a headline allows one.
+For "finance", prefer a money WORRY people feel right now, asked the way they would type it
+("Why does rent keep going up?", "Why does everything cost more?", "Where does a country's debt
+come from?"), over a textbook definition ("What is an interest rate?").
 Evergreen ideas only — never the news event itself, no company or person names.
 Skip anything about war, crime, disasters or death.
 

@@ -73,3 +73,10 @@ def test_the_close_asks_to_subscribe_with_a_reason():
     script = {"title": "", "shots":
               [{"text": f"line {i} you?"} for i in range(30)] + [{"text": "That is how you run it."}, out]}
     assert not [p for p in check_script(script) if "close asks" in p]
+
+
+def test_tool_titles_lead_with_the_stake():
+    from agents.packaging import packaging_problems
+    assert packaging_problems("Run OpenHands: A Self-Hosted AI Coding Agent", "Codes itself", kind="tool")
+    assert not packaging_problems("Free AI Coding Agent on Your PC: OpenHands", "No subscription", kind="tool")
+    assert not packaging_problems("Run This Idea", "x", kind="concept")
