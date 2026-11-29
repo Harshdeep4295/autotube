@@ -17,8 +17,11 @@ def content_words(text: str) -> List[str]:
     return [w for w in re.findall(r"[a-z0-9']+", str(text).lower()) if w not in STOP and len(w) > 1]
 
 
-def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORDS) -> List[str]:
+def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORDS, kind: str = "") -> List[str]:
     out = []
+    if kind in ("tool", "trend") and re.match(r"\s*(run|install|use|try)\b", title, re.I):
+        out.append("the title starts with the action; lead with what the viewer gets (free, private, on your own PC), "
+                   "then the name after a colon")
     if len(title) > TITLE_MAX:
         out.append(f"the title has {len(title)} characters; the limit is {TITLE_MAX}")
     n = len(str(thumb).split())

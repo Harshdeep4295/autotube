@@ -129,10 +129,16 @@ HOOK_STYLES = [
 # these two take turns in the topic bank — and "trend" (a model released days ago, from the
 # daily trend check in agents/trend_agent.py).
 TITLE_RULES = {
-    "tool": "Starts with the tool's name or the action ('Run', 'Install').",
-    "trend": ("Names the new model first (its plain name, no date stamp) and uses one of these shapes: 'Run <Name> Locally: <benefit>', "
-              "'Can You Run <Name> at Home?', '<Name>: <what is new> in 5 Minutes'. Pick the shape the source "
-              "supports (a giant model is a 'Can you run it' video)."),
+    "tool": ("STAKE FIRST, then the tool's name after a colon: open with what the viewer gets, saves or avoids, "
+             "in words a stranger cares about, e.g. 'Free Copilot on Your Own PC: Tabby', 'Private AI Search You "
+             "Host Yourself: Perplexica', 'AI With No GPU at All: BitNet'. Good stakes: free instead of a paid "
+             "product it really replaces (name that product only if the tool does the same job), runs on your own "
+             "PC, private or offline, works on a small GPU or no GPU. The tool's exact name must be in the title "
+             "(people search for it). Never start with 'Run', 'Install' or the tool's name."),
+    "trend": ("STAKE FIRST, then the new model's plain name (no date stamp). If the source has a MEASURED BY THIS "
+              "CHANNEL block, lead with that number, e.g. 'A 30B Model on an 8 GB GPU? <Name>'. Otherwise lead with "
+              "what it means for the viewer's own computer, e.g. 'Can Your PC Run <Name>?' or 'Free <what it does> "
+              "on Your PC: <Name>'. A giant model is a 'Can you run it' video. Never start with 'Run <Name>'."),
     "concept": ("Names the idea and promises the understanding, e.g. 'Mixture of Experts: Why Huge AI Models "
                 "Run Fast' or 'How AI Picks Its Next Word'."),
     "story": ("Names what happened in plain words and the question it raises, e.g. 'Why a Rocket Failure Just "

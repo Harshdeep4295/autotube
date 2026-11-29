@@ -173,10 +173,16 @@ SEARCH FIRST: the channel's long-video views come from people searching a tool o
 (wan2gp, ollama, comfyui, gpt4all); concept videos get few views. So on non-story days prefer a
 named "tool" people can install, or an "hf" model that runs on a normal PC; at most one "concept"
 a week. Skip "hf" models over a trillion parameters (nobody can run them at home).
+PAID TO FREE: the niche's biggest videos this week lead with "free instead of paid" ("Stop paying for
+Claude Code", "free open-source tools that replace your paid AI stack"). Among tool topics, prefer
+ones that replace a paid product people already know (Copilot, ChatGPT, Perplexity, ElevenLabs,
+Midjourney, Cursor, Devin) or that run a big model on modest hardware, and say which in "why".
 Kids: one question per day in that day's area, under 60 characters, that a curious adult or child
 would really ask, about something in the news right now (see the headlines) on most days, with a surprising angle (like
 "Why does gasoline cost so much?" or "How do AI safety rules keep robots safe?" — the channel's
-best). hint is one sentence: the simple story or comparison that makes it click.
+best). On finance days, ask about a money worry adults have this week, in the words they would
+search ("Why does rent keep going up?", "Why does everything feel more expensive?", "Where does a
+country's debt come from?"), never a textbook definition. hint is one sentence: the simple story or comparison that makes it click.
 "why" is one short sentence for the owner.
 
 Return ONLY this JSON:
