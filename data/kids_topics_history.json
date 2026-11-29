@@ -521,5 +521,17 @@
     "lead": "mia",
     "story": "letters to Grandma's house / data center = the back room at Grandma's house, full of humming servers that read Mia's letters and write the answers; power and cooling = the electricity that keeps the servers running and the cold water pipes that stop them overheating, which Grandma's town has plenty of; latency = how long the truck takes to carry Mia's letter there and the answer back; a nearby hou",
     "date": "2026-11-28T12:35:54+00:00"
+  },
+  {
+    "topic": "If costs drop, why don't prices drop too?",
+    "area": "finance",
+    "source": "plan",
+    "world": "toy shop",
+    "opening": "Follow Leo's cheaper toy box, and you'll find where the savings go.",
+    "ending": "A falling cost reaches your bill when someone competes for you. Until then, the savings stay with the seller.",
+    "shape": "problem and fix",
+    "lead": "leo",
+    "story": "Leo's toy shop and the street outside / costs = everything Leo pays to make one toy and sell it: the wood, the box, the shop's light and rent, and Kim's pay for helping. The box is only 1 coin of the 10; price = the coins a shopper hands Leo for a toy, set by what shoppers will happily pay, not by adding up Leo's costs; profit margin = the coins Leo keeps from each toy after paying all his costs, ",
+    "date": "2026-11-29T12:50:08+00:00"
   }
 ]
