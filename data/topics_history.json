@@ -389,5 +389,13 @@
     "timestamp": "2026-11-28T12:13:38.827599",
     "used_at": "2026-11-28T12:13:38.827599",
     "source": "bank"
+  },
+  {
+    "topic": "Hy4-flash: the new AI model that reads images and text from tencent, and can you run it at home?",
+    "normalized_topic": "hy4flash the new ai model that reads ima",
+    "timestamp": "2026-11-29T12:24:28.432407",
+    "used_at": "2026-11-29T12:24:28.432407",
+    "source": "trend",
+    "theme": "vision"
   }
 ]
