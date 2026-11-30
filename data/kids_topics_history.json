@@ -533,5 +533,17 @@
     "lead": "leo",
     "story": "Leo's toy shop and the street outside / costs = everything Leo pays to make one toy and sell it: the wood, the box, the shop's light and rent, and Kim's pay for helping. The box is only 1 coin of the 10; price = the coins a shopper hands Leo for a toy, set by what shoppers will happily pay, not by adding up Leo's costs; profit margin = the coins Leo keeps from each toy after paying all his costs, ",
     "date": "2026-11-29T12:50:08+00:00"
+  },
+  {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "world": "robot workshop",
+    "opening": "Zoe's offline laptop still talks back, and you're about to learn how.",
+    "ending": "When a phone answers with no signal, its own chip did the thinking.",
+    "shape": "mystery",
+    "lead": "zoe",
+    "story": "Zoe's robot workshop with the internet switched off / cloud AI = the usual way Zoe's laptop helper works: it sends her question over the internet to faraway servers, then waits for their answer to come back; AI model = one big file holding everything the helper learned, like a thick robot-building manual packed full of patterns, sitting right on Zoe's laptop; local AI (on-device AI) = the laptop's",
+    "date": "2026-11-30T14:39:06+00:00"
   }
 ]
