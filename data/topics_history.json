@@ -397,5 +397,12 @@
     "used_at": "2026-11-29T12:24:28.432407",
     "source": "trend",
     "theme": "vision"
+  },
+  {
+    "topic": "Unsloth: fine-tune your own AI model for free",
+    "normalized_topic": "unsloth finetune your own ai model for f",
+    "timestamp": "2026-11-30T14:12:09.797507",
+    "used_at": "2026-11-30T14:12:09.797507",
+    "source": "bank"
   }
 ]
