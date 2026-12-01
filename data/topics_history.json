@@ -404,5 +404,12 @@
     "timestamp": "2026-11-30T14:12:09.797507",
     "used_at": "2026-11-30T14:12:09.797507",
     "source": "bank"
+  },
+  {
+    "topic": "MLX: run AI models natively on Apple silicon Macs",
+    "normalized_topic": "mlx run ai models natively on apple sili",
+    "timestamp": "2026-12-01T21:45:45.594026",
+    "used_at": "2026-12-01T21:45:45.594026",
+    "source": "bank"
   }
 ]
