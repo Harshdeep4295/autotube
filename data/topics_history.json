@@ -411,5 +411,13 @@
     "timestamp": "2026-12-01T21:45:45.594026",
     "used_at": "2026-12-01T21:45:45.594026",
     "source": "bank"
+  },
+  {
+    "topic": "SenseNova-Loop-9B: the new AI model that reads images and text from sensenova, and can you run it at home?",
+    "normalized_topic": "sensenovaloop9b the new ai model that re",
+    "timestamp": "2026-12-03T02:53:34.908003",
+    "used_at": "2026-12-03T02:53:34.908003",
+    "source": "trend",
+    "theme": "vision"
   }
 ]
