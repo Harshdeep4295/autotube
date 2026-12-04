@@ -419,5 +419,12 @@
     "used_at": "2026-12-03T02:53:34.908003",
     "source": "trend",
     "theme": "vision"
+  },
+  {
+    "topic": "Continue: an open-source AI coding assistant for your editor",
+    "normalized_topic": "continue an opensource ai coding assista",
+    "timestamp": "2026-12-04T04:44:14.543807",
+    "used_at": "2026-12-04T04:44:14.543807",
+    "source": "bank"
   }
 ]
