@@ -426,5 +426,12 @@
     "timestamp": "2026-12-04T04:44:14.543807",
     "used_at": "2026-12-04T04:44:14.543807",
     "source": "bank"
+  },
+  {
+    "topic": "How text-to-video AI works, and why it needs so much computing power",
+    "normalized_topic": "how texttovideo ai works and why it need",
+    "timestamp": "2026-12-05T12:31:22.019792",
+    "used_at": "2026-12-05T12:31:22.019792",
+    "source": "bank"
   }
 ]
