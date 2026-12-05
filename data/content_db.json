@@ -1,7 +1,319 @@
 {
- "built": "2026-11-28T17:18+00:00",
- "data_through": "2026-11-25",
+ "built": "2026-12-05T17:42+00:00",
+ "data_through": "2026-12-02",
  "videos": [
+  {
+   "id": "9byf9733pXk",
+   "title": "Why so few elevator mechanics? (Explained Like You're 5)",
+   "subject": "Why so few elevator mechanics?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "2TrOyfP6Zdk",
+   "title": "Why so few elevator mechanics? | Explained Like You're 5 #Shorts",
+   "subject": "Why so few elevator mechanics?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "khaIwvGLkRQ",
+   "title": "How Text-to-Video AI Works, and Why It's So Heavy #Shorts",
+   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "track": "explainer",
+   "short": true,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "lOM4aIk5pcc",
+   "title": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "track": "explainer",
+   "short": false,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "_0b78K8WIaQ",
+   "title": "No-Telemetry AI Coding Agent for Your Editor: Continue",
+   "subject": "No-Telemetry AI Coding Agent for Your Editor: Continue",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "iO3aTtxndnE",
+   "title": "No-Telemetry AI Coding Agent for Your Editor: Continue #Shorts",
+   "subject": "No-Telemetry AI Coding Agent for Your Editor: Continue",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "oaGZOTKtIQs",
+   "title": "Can Your PC Run SenseNova-Loop-9B at Home? #Shorts",
+   "subject": "Can Your PC Run SenseNova-Loop-9B at Home?",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "WSCl1rTd434",
+   "title": "Can Your PC Run SenseNova-Loop-9B at Home?",
+   "subject": "Can Your PC Run SenseNova-Loop-9B at Home?",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "bnA79vahewA",
+   "title": "Who really pays for a tariff? (Explained Like You're 5)",
+   "subject": "Who really pays for a tariff?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "hZ2-hq2qYRE",
+   "title": "Who really pays for a tariff? | Explained Like You're 5 #Shorts",
+   "subject": "Who really pays for a tariff?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "DmFiehVxu5w",
+   "title": "AI That Runs on Your Own Mac's Chip: MLX #Shorts",
+   "subject": "AI That Runs on Your Own Mac's Chip: MLX",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 10,
+   "avg_seconds": 24,
+   "pct": 75.0,
+   "subs": 0
+  },
+  {
+   "id": "2P2MxAkR4Q4",
+   "title": "AI That Runs on Your Own Mac's Chip: MLX",
+   "subject": "AI That Runs on Your Own Mac's Chip: MLX",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 1,
+   "avg_seconds": 0,
+   "pct": 0,
+   "subs": 0
+  },
+  {
+   "id": "ERU0ojGKBy4",
+   "title": "Why put computers in space? | Explained Like You're 5 #Shorts",
+   "subject": "Why put computers in space?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 9,
+   "avg_seconds": 0,
+   "pct": 0,
+   "subs": 0
+  },
+  {
+   "id": "AQZ_j8e74Ek",
+   "title": "Why put computers in space? (Explained Like You're 5)",
+   "subject": "Why put computers in space?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "ZV4TDTdIgLM",
+   "title": "Can AI run on your own computer? (Explained Like You're 5)",
+   "subject": "Can AI run on your own computer?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "Cj87zqPnZ2c",
+   "title": "Can AI run on your own computer? | Explained Like You're 5 #Shorts",
+   "subject": "Can AI run on your own computer?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "Ixo5-3z9Icc",
+   "title": "Fine-Tune AI With 70% Less GPU Memory: Unsloth #Shorts",
+   "subject": "Fine-Tune AI With 70% Less GPU Memory: Unsloth",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 19,
+   "avg_seconds": 14,
+   "pct": 45.6,
+   "subs": 0
+  },
+  {
+   "id": "Cib73ByQzWs",
+   "title": "Fine-Tune AI With 70% Less GPU Memory: Unsloth",
+   "subject": "Fine-Tune AI With 70% Less GPU Memory: Unsloth",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 13,
+   "avg_seconds": 59,
+   "pct": 19.4,
+   "subs": 0
+  },
+  {
+   "id": "1CiFEp4Wt40",
+   "title": "Why don't prices drop with costs? (Explained Like You're 5)",
+   "subject": "Why don't prices drop with costs?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "i2xwafL5WhQ",
+   "title": "Why don't prices drop with costs? | Explained Like You're 5 #Shorts",
+   "subject": "Why don't prices drop with costs?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 7,
+   "avg_seconds": 51,
+   "pct": 121.9,
+   "subs": 0
+  },
+  {
+   "id": "STJRmyggGbg",
+   "title": "Can Your PC Run Tencent's Image-Reading AI? Hy4 Flash",
+   "subject": "Can Your PC Run Tencent's Image-Reading AI? Hy4 Flash",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 7,
+   "avg_seconds": 68,
+   "pct": 23.5,
+   "subs": 0
+  },
+  {
+   "id": "l4J7yipppes",
+   "title": "Can Your PC Run Tencent's Image-Reading AI? Hy4 Flash #Shorts",
+   "subject": "Can Your PC Run Tencent's Image-Reading AI? Hy4 Flash",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 19,
+   "avg_seconds": 8,
+   "pct": 30.9,
+   "subs": 0
+  },
+  {
+   "id": "scdBTeReauo",
+   "title": "Why does it matter where AI runs? | Explained Like You're 5 #Shorts",
+   "subject": "Why does it matter where AI runs?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 4,
+   "avg_seconds": 0,
+   "pct": 0,
+   "subs": 0
+  },
+  {
+   "id": "_iZlzhoEV8E",
+   "title": "Why does it matter where AI runs? (Explained Like You're 5)",
+   "subject": "Why does it matter where AI runs?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "8VgCIcTW-QI",
+   "title": "Run OpenHands: A Self-Hosted AI Coding Agent #Shorts",
+   "subject": "Run OpenHands: A Self-Hosted AI Coding Agent",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 140,
+   "avg_seconds": 21,
+   "pct": 70.7,
+   "subs": 2
+  },
+  {
+   "id": "Yjwm8w4g8Ok",
+   "title": "Run OpenHands: A Self-Hosted AI Coding Agent",
+   "subject": "Run OpenHands: A Self-Hosted AI Coding Agent",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 57,
+   "avg_seconds": 57,
+   "pct": 18.1,
+   "subs": 1
+  },
   {
    "id": "6uLRO7NUB2Y",
    "title": "How do smart glasses see things? | Explained Like You're 5 #Shorts",
@@ -9,9 +321,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 5,
+   "avg_seconds": 7,
+   "pct": 19.8,
    "subs": 0
   },
   {
@@ -27,64 +339,16 @@
    "subs": 0
   },
   {
-   "id": "scdBTeReauo",
-   "title": "Why does it matter where AI runs? | Explained Like You're 5 #Shorts",
-   "subject": "Why does it matter where AI runs?",
-   "track": "kids",
-   "short": true,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
-   "id": "_iZlzhoEV8E",
-   "title": "Why does it matter where AI runs? (Explained Like You're 5)",
-   "subject": "Why does it matter where AI runs?",
-   "track": "kids",
-   "short": false,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
-   "id": "8VgCIcTW-QI",
-   "title": "Run OpenHands: A Self-Hosted AI Coding Agent #Shorts",
-   "subject": "Run OpenHands: A Self-Hosted AI Coding Agent",
-   "track": "explainer",
-   "short": true,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
-   "id": "Yjwm8w4g8Ok",
-   "title": "Run OpenHands: A Self-Hosted AI Coding Agent",
-   "subject": "Run OpenHands: A Self-Hosted AI Coding Agent",
-   "track": "explainer",
-   "short": false,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
    "id": "u3vWQ5rkr0U",
    "title": "Can You Run ERNIE 5.5 Flash Preview at Home?",
    "subject": "Can You Run ERNIE 5.5 Flash Preview at Home?",
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
+   "views": 96,
+   "avg_seconds": 51,
+   "pct": 15.4,
+   "subs": 1
   },
   {
    "id": "UgO4_xmYQyE",
@@ -93,9 +357,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 17,
+   "avg_seconds": 31,
+   "pct": 109.7,
    "subs": 0
   },
   {
@@ -117,9 +381,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 9,
+   "avg_seconds": 24,
+   "pct": 61.2,
    "subs": 0
   },
   {
@@ -129,9 +393,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 5,
+   "avg_seconds": 17,
+   "pct": 6.3,
    "subs": 0
   },
   {
@@ -141,9 +405,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 11,
+   "avg_seconds": 8,
+   "pct": 34.4,
    "subs": 0
   },
   {
@@ -153,9 +417,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 3,
+   "avg_seconds": 5,
+   "pct": 15,
    "subs": 0
   },
   {
@@ -165,9 +429,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 2,
+   "avg_seconds": 29,
+   "pct": 21.5,
    "subs": 0
   },
   {
@@ -189,7 +453,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
+   "views": 2,
    "avg_seconds": 0,
    "pct": 0,
    "subs": 0
@@ -213,9 +477,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 4,
-   "avg_seconds": 27,
-   "pct": 69.7,
+   "views": 6,
+   "avg_seconds": 26,
+   "pct": 67.1,
    "subs": 0
   },
   {
@@ -225,9 +489,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 18,
-   "pct": 5.0,
+   "views": 78,
+   "avg_seconds": 59,
+   "pct": 16.3,
    "subs": 0
   },
   {
@@ -237,9 +501,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 26,
-   "avg_seconds": 13,
-   "pct": 48.1,
+   "views": 41,
+   "avg_seconds": 22,
+   "pct": 77.5,
    "subs": 0
   },
   {
@@ -249,9 +513,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 30,
-   "avg_seconds": 53,
-   "pct": 19.8,
+   "views": 41,
+   "avg_seconds": 62,
+   "pct": 23.1,
    "subs": 0
   },
   {
@@ -261,7 +525,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 4,
+   "views": 5,
    "avg_seconds": 8,
    "pct": 25.1,
    "subs": 0
@@ -273,9 +537,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 49,
-   "pct": 36.5,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -297,9 +561,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 10,
-   "avg_seconds": 42,
-   "pct": 15.2,
+   "views": 11,
+   "avg_seconds": 35,
+   "pct": 12.6,
    "subs": 0
   },
   {
@@ -309,9 +573,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 17,
-   "avg_seconds": 15,
-   "pct": 56.5,
+   "views": 22,
+   "avg_seconds": 23,
+   "pct": 84.4,
    "subs": 0
   },
   {
@@ -321,9 +585,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 51,
-   "pct": 36.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -357,7 +621,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 9,
+   "views": 10,
    "avg_seconds": 117,
    "pct": 37.4,
    "subs": 0
@@ -393,9 +657,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 30,
-   "avg_seconds": 70,
-   "pct": 22.7,
+   "views": 40,
+   "avg_seconds": 92,
+   "pct": 30.0,
    "subs": 0
   },
   {
@@ -405,9 +669,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 12,
-   "avg_seconds": 20,
-   "pct": 67.0,
+   "views": 18,
+   "avg_seconds": 22,
+   "pct": 73.7,
    "subs": 0
   },
   {
@@ -417,7 +681,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 56,
+   "views": 57,
    "avg_seconds": 12,
    "pct": 33.7,
    "subs": 0
@@ -441,9 +705,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 9,
-   "avg_seconds": 48,
-   "pct": 17.3,
+   "views": 11,
+   "avg_seconds": 95,
+   "pct": 33.8,
    "subs": 0
   },
   {
@@ -477,9 +741,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 228,
-   "avg_seconds": 60,
-   "pct": 18.0,
+   "views": 239,
+   "avg_seconds": 58,
+   "pct": 17.4,
    "subs": 0
   },
   {
@@ -501,9 +765,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 44,
-   "pct": 39.4,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -561,9 +825,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 17,
-   "avg_seconds": 18,
-   "pct": 63.3,
+   "views": 21,
+   "avg_seconds": 21,
+   "pct": 71.5,
    "subs": 0
   },
   {
@@ -573,7 +837,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 27,
+   "views": 31,
    "avg_seconds": 66,
    "pct": 25.1,
    "subs": 0
@@ -609,9 +873,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 102,
-   "pct": 37.1,
+   "views": 7,
+   "avg_seconds": 98,
+   "pct": 35.7,
    "subs": 0
   },
   {
@@ -634,8 +898,8 @@
    "short": true,
    "privacy": "public",
    "views": 0,
-   "avg_seconds": 0,
-   "pct": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -645,9 +909,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 16,
-   "pct": 12.1,
+   "views": 3,
+   "avg_seconds": 24,
+   "pct": 17.8,
    "subs": 0
   },
   {
@@ -657,9 +921,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 195,
+   "views": 203,
    "avg_seconds": 67,
-   "pct": 20.6,
+   "pct": 20.7,
    "subs": 2
   },
   {
@@ -669,9 +933,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 175,
-   "avg_seconds": 67,
-   "pct": 232.2,
+   "views": 181,
+   "avg_seconds": 66,
+   "pct": 229.8,
    "subs": 2
   },
   {
@@ -717,9 +981,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 36,
-   "avg_seconds": 42,
-   "pct": 14.1,
+   "views": 39,
+   "avg_seconds": 40,
+   "pct": 13.5,
    "subs": 0
   },
   {
@@ -729,7 +993,7 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 69,
+   "views": 70,
    "avg_seconds": 42,
    "pct": 31.5,
    "subs": 0
@@ -753,7 +1017,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 154,
+   "views": 155,
    "avg_seconds": 21,
    "pct": 69.0,
    "subs": 0
@@ -765,7 +1029,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 87,
+   "views": 91,
    "avg_seconds": 59,
    "pct": 22.2,
    "subs": 0
@@ -801,7 +1065,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 20,
+   "views": 21,
    "avg_seconds": 9,
    "pct": 27.6,
    "subs": 0
@@ -813,9 +1077,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 111,
-   "avg_seconds": 61,
-   "pct": 20.3,
+   "views": 115,
+   "avg_seconds": 62,
+   "pct": 20.6,
    "subs": 1
   },
   {
@@ -849,9 +1113,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 25,
-   "avg_seconds": 12,
-   "pct": 41.9,
+   "views": 29,
+   "avg_seconds": 21,
+   "pct": 72.8,
    "subs": 0
   },
   {
@@ -885,9 +1149,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 15,
-   "avg_seconds": 78,
-   "pct": 55.2,
+   "views": 21,
+   "avg_seconds": 68,
+   "pct": 48.2,
    "subs": 0
   },
   {
@@ -909,9 +1173,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 73,
-   "avg_seconds": 134,
-   "pct": 40.5,
+   "views": 75,
+   "avg_seconds": 130,
+   "pct": 39.5,
    "subs": 1
   },
   {
@@ -921,9 +1185,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 30,
-   "avg_seconds": 79,
-   "pct": 58.1,
+   "views": 37,
+   "avg_seconds": 76,
+   "pct": 55.6,
    "subs": 0
   },
   {
@@ -945,9 +1209,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 119,
-   "avg_seconds": 116,
-   "pct": 38.2,
+   "views": 126,
+   "avg_seconds": 108,
+   "pct": 35.6,
    "subs": 2
   },
   {
@@ -957,9 +1221,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 100,
+   "views": 105,
    "avg_seconds": 29,
-   "pct": 83.7,
+   "pct": 83.8,
    "subs": 0
   },
   {
@@ -993,7 +1257,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 18,
+   "views": 19,
    "avg_seconds": 68,
    "pct": 20.4,
    "subs": 0
@@ -1053,9 +1317,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 14,
-   "avg_seconds": 193,
-   "pct": 64.7,
+   "views": 15,
+   "avg_seconds": 132,
+   "pct": 44.1,
    "subs": 0
   },
   {
@@ -1089,9 +1353,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 87,
-   "avg_seconds": 114,
-   "pct": 36.4,
+   "views": 111,
+   "avg_seconds": 109,
+   "pct": 34.6,
    "subs": 0
   },
   {
@@ -1113,9 +1377,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 18,
-   "avg_seconds": 21,
-   "pct": 57.9,
+   "views": 19,
+   "avg_seconds": 17,
+   "pct": 45.4,
    "subs": 0
   },
   {
@@ -1125,7 +1389,7 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
+   "views": 3,
    "avg_seconds": 39,
    "pct": 31.5,
    "subs": 0
@@ -1149,7 +1413,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 39,
+   "views": 41,
    "avg_seconds": 76,
    "pct": 25.4,
    "subs": 0
@@ -1197,9 +1461,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 105,
-   "pct": 35.3,
+   "views": 12,
+   "avg_seconds": 91,
+   "pct": 30.8,
    "subs": 0
   },
   {
@@ -1233,9 +1497,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 248,
-   "avg_seconds": 78,
-   "pct": 25.7,
+   "views": 255,
+   "avg_seconds": 77,
+   "pct": 25.3,
    "subs": 0
   },
   {
@@ -1281,9 +1545,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 604,
-   "avg_seconds": 82,
-   "pct": 33.4,
+   "views": 636,
+   "avg_seconds": 81,
+   "pct": 32.9,
    "subs": 2
   },
   {
@@ -1293,7 +1557,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 108,
+   "views": 112,
    "avg_seconds": 24,
    "pct": 74.9,
    "subs": 0
@@ -1329,9 +1593,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 40,
-   "avg_seconds": 93,
-   "pct": 34.7,
+   "views": 55,
+   "avg_seconds": 91,
+   "pct": 33.8,
    "subs": 0
   },
   {
@@ -1377,9 +1641,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 165,
-   "avg_seconds": 84,
-   "pct": 29.3,
+   "views": 169,
+   "avg_seconds": 87,
+   "pct": 30.5,
    "subs": 0
   },
   {
@@ -1437,9 +1701,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 41,
-   "avg_seconds": 59,
-   "pct": 21.9,
+   "views": 42,
+   "avg_seconds": 56,
+   "pct": 21.1,
    "subs": 0
   },
   {
@@ -1449,9 +1713,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1509,9 +1773,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1521,9 +1785,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 193,
-   "avg_seconds": 75,
-   "pct": 26.3,
+   "views": 210,
+   "avg_seconds": 72,
+   "pct": 25.2,
    "subs": 0
   },
   {
@@ -1533,33 +1797,33 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 252,
+   "views": 265,
    "avg_seconds": 21,
-   "pct": 57.9,
+   "pct": 58.3,
    "subs": 0
   },
   {
-   "id": "OkBggzMUVzo",
-   "title": "Why does AI need so much power? (Explained Like You're 5)",
-   "subject": "Why does AI need so much power?",
-   "track": "kids",
+   "id": "psSAqc-3e5k",
+   "title": "Run ComfyUI on a 6‑8 GB GPU",
+   "subject": "Run ComfyUI on a 6‑8 GB GPU",
+   "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 2,
-   "pct": 2.7,
+   "views": 210,
+   "avg_seconds": 72,
+   "pct": 25.2,
    "subs": 0
   },
   {
-   "id": "TvT_meghRpU",
-   "title": "Why does AI need so much power? | Explained Like You're 5 #Shorts",
-   "subject": "Why does AI need so much power?",
-   "track": "kids",
+   "id": "o0t-R5r9z8I",
+   "title": "Run ComfyUI on a 6‑8 GB GPU #Shorts",
+   "subject": "Run ComfyUI on a 6‑8 GB GPU",
+   "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 18,
-   "avg_seconds": 12,
-   "pct": 42.2,
+   "views": 265,
+   "avg_seconds": 21,
+   "pct": 58.3,
    "subs": 0
   },
   {
@@ -1569,9 +1833,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 53,
-   "avg_seconds": 78,
-   "pct": 22.9,
+   "views": 55,
+   "avg_seconds": 83,
+   "pct": 24.3,
    "subs": 0
   },
   {
@@ -1725,7 +1989,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 126,
+   "views": 128,
    "avg_seconds": 53,
    "pct": 18.2,
    "subs": 0
@@ -1773,7 +2037,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 38,
+   "views": 40,
    "avg_seconds": 68,
    "pct": 181.3,
    "subs": 1
@@ -1809,9 +2073,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 47,
-   "avg_seconds": 18,
-   "pct": 46.7,
+   "views": 50,
+   "avg_seconds": 17,
+   "pct": 44,
    "subs": 0
   },
   {
@@ -1821,9 +2085,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 110,
-   "avg_seconds": 74,
-   "pct": 23.1,
+   "views": 118,
+   "avg_seconds": 73,
+   "pct": 23.0,
    "subs": 0
   },
   {
@@ -1893,9 +2157,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 4,
-   "pct": 4.3,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1905,9 +2169,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 71,
-   "avg_seconds": 51,
-   "pct": 8.6,
+   "views": 72,
+   "avg_seconds": 50,
+   "pct": 8.4,
    "subs": 1
   },
   {
@@ -1941,9 +2205,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 44,
-   "avg_seconds": 98,
-   "pct": 19.8,
+   "views": 45,
+   "avg_seconds": 105,
+   "pct": 21.4,
    "subs": 0
   },
   {
@@ -1977,7 +2241,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 999,
+   "views": 1049,
    "avg_seconds": 78,
    "pct": 15.0,
    "subs": 2
@@ -2013,9 +2277,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 245,
-   "avg_seconds": 118,
-   "pct": 22.4,
+   "views": 257,
+   "avg_seconds": 123,
+   "pct": 23.2,
    "subs": 2
   },
   {
@@ -2049,9 +2313,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 117,
-   "avg_seconds": 95,
-   "pct": 15.3,
+   "views": 119,
+   "avg_seconds": 93,
+   "pct": 14.8,
    "subs": 1
   },
   {
@@ -2085,9 +2349,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 126,
-   "avg_seconds": 92,
-   "pct": 17.7,
+   "views": 127,
+   "avg_seconds": 90,
+   "pct": 17.4,
    "subs": 1
   },
   {
@@ -2139,16 +2403,16 @@
    "subs": 0
   },
   {
-   "id": "RsfYUR-tTCA",
-   "title": "Why do things cost more? | Explained Like You're 5 #Shorts",
-   "subject": "Why do things cost more?",
-   "track": "kids",
-   "short": true,
+   "id": "k0b18hjiTWs",
+   "title": "Run ComfyUI Locally: Build AI Images with Node Graph",
+   "subject": "Run ComfyUI Locally: Build AI Images with Node Graph",
+   "track": "explainer",
+   "short": false,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 11,
-   "pct": 30.7,
-   "subs": 0
+   "views": 90,
+   "avg_seconds": 43,
+   "pct": 7.9,
+   "subs": 1
   },
   {
    "id": "E88QHNjmBOM",
@@ -2157,9 +2421,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 99,
-   "avg_seconds": 92,
-   "pct": 17.6,
+   "views": 102,
+   "avg_seconds": 103,
+   "pct": 19.7,
    "subs": 0
   },
   {
@@ -2193,9 +2457,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 131,
-   "avg_seconds": 70,
-   "pct": 12.4,
+   "views": 133,
+   "avg_seconds": 69,
+   "pct": 12.3,
    "subs": 0
   },
   {
@@ -2229,7 +2493,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 134,
+   "views": 138,
    "avg_seconds": 55,
    "pct": 10.2,
    "subs": 0
@@ -2253,7 +2517,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 978,
+   "views": 979,
    "avg_seconds": 11,
    "pct": 49.1,
    "subs": 3
@@ -2301,9 +2565,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 9,
-   "avg_seconds": 33,
-   "pct": 30.9,
+   "views": 11,
+   "avg_seconds": 45,
+   "pct": 42.3,
    "subs": 0
   },
   {
@@ -2349,9 +2613,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2403,39 +2667,15 @@
    "subs": 0
   },
   {
-   "id": "MdXLPLg9vA8",
-   "title": "Why Do People Save Money? | Explained Like You're 5 #Shorts",
-   "subject": "Why Do People Save Money?",
+   "id": "a1jJO_-P6eM",
+   "title": "How does broadband bring video to our homes? (Explained Like You're 5)",
+   "subject": "How does broadband bring video to our homes?",
    "track": "kids",
-   "short": true,
+   "short": false,
    "privacy": "public",
-   "views": 9,
-   "avg_seconds": 11,
-   "pct": 10.2,
-   "subs": 0
-  },
-  {
-   "id": "SCyvdBDLCVU",
-   "title": "How Does Artificial Intelligence Learn? | Explained Like You're 5 #Shorts",
-   "subject": "How Does Artificial Intelligence Learn?",
-   "track": "kids",
-   "short": true,
-   "privacy": "public",
-   "views": 4,
-   "avg_seconds": 4,
-   "pct": 3.8,
-   "subs": 0
-  },
-  {
-   "id": "woI0ijlXgU8",
-   "title": "What Is a Pension? | Explained Like You're 5 #Shorts",
-   "subject": "What Is a Pension?",
-   "track": "kids",
-   "short": true,
-   "privacy": "public",
-   "views": 22,
-   "avg_seconds": 30,
-   "pct": 29.4,
+   "views": 2,
+   "avg_seconds": 0,
+   "pct": 0,
    "subs": 0
   },
   {
@@ -2460,6 +2700,30 @@
    "views": 1,
    "avg_seconds": 85,
    "pct": 78.7,
+   "subs": 0
+  },
+  {
+   "id": "TtpsQcoA3Tk",
+   "title": "How does broadband bring video to our homes? | Explained Like You're 5 #Shorts",
+   "subject": "How does broadband bring video to our homes?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 11,
+   "avg_seconds": 25,
+   "pct": 24.1,
+   "subs": 0
+  },
+  {
+   "id": "bdSl7s72Fak",
+   "title": "Why Does Borrowing Cost Extra? | Explained Like You're 5 #Shorts",
+   "subject": "Why Does Borrowing Cost Extra?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 2,
+   "avg_seconds": 0,
+   "pct": 0,
    "subs": 0
   },
   {
@@ -2493,9 +2757,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 75,
-   "avg_seconds": 137,
-   "pct": 24.8,
+   "views": 76,
+   "avg_seconds": 133,
+   "pct": 24.1,
    "subs": 0
   },
   {
@@ -2553,7 +2817,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 9,
+   "views": 10,
    "avg_seconds": 24,
    "pct": 4.2,
    "subs": 0
