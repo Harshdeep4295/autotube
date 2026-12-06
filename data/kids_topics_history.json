@@ -581,5 +581,17 @@
     "lead": "raj",
     "story": "Leo's delivery trucks and their box lifts / elevator mechanic (elevator technician) = Raj, the one person in town who knows how to fix the box lifts that raise packages from Leo's trucks up to top-floor doors; old, one-of-a-kind equipment = each truck's lift was built long ago by a different maker, with its own odd gears, so knowing one lift doesn't mean knowing them all; apprenticeship = learning",
     "date": "2026-12-05T12:47:56+00:00"
+  },
+  {
+    "topic": "Why does AI need lots of memory?",
+    "area": "ai",
+    "source": "bank",
+    "world": "book swap",
+    "opening": "Stick with Kim's slow book helper; the reason will surprise you.",
+    "ending": "The table matters as much as the chip.",
+    "shape": "problem and fix",
+    "lead": "kim",
+    "story": "the book swap at Zoe's house / AI model = the helper's giant book of everything it learned, so thick it fills a hundred boxes, and it reads all of it for every single word it writes; memory (RAM) = the reading table right next to the laptop's chip, where open pages can be read in a blink; storage = the boxes stacked in Zoe's back shed, which hold everything but take ages to walk to and fetch from ",
+    "date": "2026-12-06T12:48:18+00:00"
   }
 ]
