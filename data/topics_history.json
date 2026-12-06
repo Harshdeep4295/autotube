@@ -433,5 +433,12 @@
     "timestamp": "2026-12-05T12:31:22.019792",
     "used_at": "2026-12-05T12:31:22.019792",
     "source": "bank"
+  },
+  {
+    "topic": "exo: combine your everyday devices into one AI cluster",
+    "normalized_topic": "exo combine your everyday devices into o",
+    "timestamp": "2026-12-06T12:26:10.422012",
+    "used_at": "2026-12-06T12:26:10.422012",
+    "source": "bank"
   }
 ]
