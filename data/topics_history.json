@@ -440,5 +440,13 @@
     "timestamp": "2026-12-06T12:26:10.422012",
     "used_at": "2026-12-06T12:26:10.422012",
     "source": "bank"
+  },
+  {
+    "topic": "Kandinsky-ImageSR-2.0: the new AI image editor from kandinskylab, and can you run it at home?",
+    "normalized_topic": "kandinskyimagesr20 the new ai image edit",
+    "timestamp": "2026-12-07T14:04:38.728051",
+    "used_at": "2026-12-07T14:04:38.728051",
+    "source": "trend",
+    "theme": "image"
   }
 ]
