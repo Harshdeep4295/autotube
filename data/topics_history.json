@@ -448,5 +448,12 @@
     "used_at": "2026-12-07T14:04:38.728051",
     "source": "trend",
     "theme": "image"
+  },
+  {
+    "topic": "Perplexica: an open-source AI search engine you host yourself",
+    "normalized_topic": "perplexica an opensource ai search engin",
+    "timestamp": "2026-12-08T14:54:24.249493",
+    "used_at": "2026-12-08T14:54:24.249493",
+    "source": "bank"
   }
 ]
