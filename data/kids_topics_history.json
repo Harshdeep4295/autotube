@@ -605,5 +605,17 @@
     "lead": "mia",
     "story": "letters sent to Grandma's house / comments = the hundred letters the whole town sends to Grandma's house, all answering her one question about what to plant in her garden; ranking algorithm = the sorting helper on the server in Grandma's back room, which decides which letters land on top of each person's pile on their phone; engagement signals = the little hints each reader leaves behind: which le",
     "date": "2026-12-07T14:27:23+00:00"
+  },
+  {
+    "topic": "Can a robot really be your friend?",
+    "area": "ai",
+    "source": "plan",
+    "world": "piggy bank",
+    "opening": "AI is a computer program that seems smart.",
+    "ending": "Only a friend like Zoe was actually waiting.",
+    "shape": "race",
+    "lead": "leo",
+    "story": "Leo saving coins in his piggy bank for a gift / AI companion (chatbot friend) = the talking robot on Leo's shelf, right beside his piggy bank, that chats with him whenever he speaks to it; language model = the robot's way of talking: it learned from lots and lots of chats which words usually come next, then picks the likeliest ones for its reply; real feelings = what Zoe has and the robot doesn't:",
+    "date": "2026-12-08T15:04:51+00:00"
   }
 ]
