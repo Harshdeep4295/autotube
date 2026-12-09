@@ -455,5 +455,12 @@
     "timestamp": "2026-12-08T14:54:24.249493",
     "used_at": "2026-12-08T14:54:24.249493",
     "source": "bank"
+  },
+  {
+    "topic": "Amazon's Bee Eclipse is an always-on AI gadget that listens to every conversation around it: how does a wearable turn speech into summaries, and what does it mean for your privacy?",
+    "normalized_topic": "amazons bee eclipse is an alwayson ai ga",
+    "timestamp": "2026-12-09T17:12:15.419904",
+    "used_at": "2026-12-09T17:12:15.419904",
+    "source": "story"
   }
 ]
