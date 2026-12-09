@@ -201,6 +201,8 @@ def alnum_family(model_id: str) -> str:
 def to_topic(m: Dict) -> Dict:
     name = display_name(m["id"])
     what = WHAT.get(m.get("pipeline_tag", ""), "AI model")
+    if is_huge(m) and m.get("pipeline_tag") == "image-text-to-text":   # a flagship chat model that also sees
+        what = "AI language model that can also read images"
     return {
         "topic": f"{name}: the new {what} from {m['id'].split('/')[0]}, and can you run it at home?",
         "kind": "trend",
