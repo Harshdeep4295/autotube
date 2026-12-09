@@ -75,8 +75,8 @@ def test_the_close_asks_to_subscribe_with_a_reason():
     assert not [p for p in check_script(script) if "close asks" in p]
 
 
-def test_tool_titles_lead_with_the_stake():
-    from agents.packaging import packaging_problems
-    assert packaging_problems("Run OpenHands: A Self-Hosted AI Coding Agent", "Codes itself", kind="tool")
-    assert not packaging_problems("Free AI Coding Agent on Your PC: OpenHands", "No subscription", kind="tool")
-    assert not packaging_problems("Run This Idea", "x", kind="concept")
+def test_tool_titles_keep_search_words_and_the_stake():
+    from templates import explainer_prompts as P
+    assert "Run <Tool> Locally" in P.TITLE_RULES["tool"] and "SEARCH WORDS FIRST" in P.TITLE_RULES["trend"]
+    assert "14 words" in P.first_rule("question", "tool") and "SHOWS the result" in P.first_rule("question", "trend")
+    assert "SHOWS the result" not in P.first_rule("question", "concept")

@@ -103,7 +103,7 @@ def family(model_id: str) -> str:
     date stamps or size suffixes, so a re-release of the same model is not covered twice."""
     name = model_id.split("/")[-1].lower()
     name = re.sub(r"[-_.]?(\d{4}|\d{6,8})$", "", name)            # date stamps like -1017
-    name = re.sub(r"[-_](base|instruct|chat|it|hf|diffusers|comfy)$", "", name)
+    name = re.sub(r"[-_](base|instruct|chat|it|hf|diffusers|comfy|fp8|fp16|bf16|nvfp4)$", "", name)
     return re.sub(r"[^a-z0-9]+", " ", name.replace(".", "")).strip()
 
 
@@ -169,21 +169,40 @@ def rank(models: List[Dict], history: List[Dict], now: Optional[datetime] = None
             and int(m.get("likes") or 0) >= config.TREND_MIN_LIKES
             and not covered(m["id"], history)
             and runs_at_home(m)]
+    for m in keep:
+        m["_copies"] = copies(m["id"], models)
     done = recent_themes(history, now)
-    if done:
-        keep = [m for m in keep if model_theme(m) not in done]
+    if done:   # a big release is news whatever its kind (Qwen4 is tagged image-text-to-text)
+        keep = [m for m in keep if is_huge(m) or model_theme(m) not in done]
     known = lambda m: m["id"].split("/")[0].lower() in KNOWN_LABS
-    return sorted(keep, key=lambda m: (not known(m), -float(m.get("trendingScore") or 0)))
+    return sorted(keep, key=lambda m: (not is_big(m), not known(m), -int(m.get("_copies") or 0),
+                                       -float(m.get("trendingScore") or 0)))
 
 
 def display_name(model_id: str) -> str:
-    """'deepseek-ai/DeepSeek-V4.1-Flash-1017' → 'DeepSeek-V4.1-Flash' (date stamps read as noise in a title)."""
-    return re.sub(r"[-_.]?(\d{4}|\d{6,8})$", "", model_id.split("/")[-1]) or model_id.split("/")[-1]
+    """'deepseek-ai/DeepSeek-V4.1-Flash-1017' → 'DeepSeek-V4.1-Flash' (date stamps and weight formats read as
+    noise in a title)."""
+    name = model_id.split("/")[-1]
+    out = re.sub(r"[-_](FP8|FP16|BF16|NVFP4)$", "", name, flags=re.I)
+    return re.sub(r"[-_.]?(\d{4}|\d{6,8})$", "", out) or name
+
+
+def copies(model_id: str, models: List[Dict]) -> int:
+    """How many other repos in the list are copies of this model (GGUF, fine-tunes, quantised versions):
+    the clearest sign people are running it at home. Qwen4-35B-A3B had about 20 within days."""
+    fam = alnum_family(model_id)
+    return sum(1 for o in models if o.get("id") != model_id and fam and fam in alnum_family(o.get("id", "")))
+
+
+def alnum_family(model_id: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", family(model_id))
 
 
 def to_topic(m: Dict) -> Dict:
     name = display_name(m["id"])
     what = WHAT.get(m.get("pipeline_tag", ""), "AI model")
+    if is_huge(m) and m.get("pipeline_tag") == "image-text-to-text":   # a flagship chat model that also sees
+        what = "AI language model that can also read images"
     return {
         "topic": f"{name}: the new {what} from {m['id'].split('/')[0]}, and can you run it at home?",
         "kind": "trend",
@@ -195,9 +214,21 @@ def to_topic(m: Dict) -> Dict:
     }
 
 
+BIG_COPIES = 5   # this many community copies in the trending list makes a release big
+
+
 def is_big(m: Dict) -> bool:
-    """A release from a lab people search for, liked by at least TREND_BIG_LIKES."""
-    return m["id"].split("/")[0].lower() in KNOWN_LABS and int(m.get("likes") or 0) >= config.TREND_BIG_LIKES
+    """A release from a lab people search for, liked by at least TREND_BIG_LIKES or copied by the
+    community at least BIG_COPIES times (copies only show up in `rank`)."""
+    return m["id"].split("/")[0].lower() in KNOWN_LABS and (
+        int(m.get("likes") or 0) >= config.TREND_BIG_LIKES or int(m.get("_copies") or 0) >= BIG_COPIES)
+
+
+def is_huge(m: Dict) -> bool:
+    """Big enough to skip the one-kind-a-week rule: the community is already copying it, or it has
+    three times the big-release likes."""
+    return m["id"].split("/")[0].lower() in KNOWN_LABS and (
+        int(m.get("_copies") or 0) >= BIG_COPIES or int(m.get("likes") or 0) >= 3 * config.TREND_BIG_LIKES)
 
 
 def trending_topic(history: List[Dict], big_only: bool = False) -> Optional[Dict]:
@@ -214,9 +245,10 @@ def trending_topic(history: List[Dict], big_only: bool = False) -> Optional[Dict
     if big_only:
         ranked = [m for m in ranked if is_big(m)]
     for m in ranked[:5]:
-        logger.info(f"[trends] candidate {m['id']} ({m.get('likes')} likes, {age_days(m):.0f} days old, {model_theme(m)})")
+        logger.info(f"[trends] candidate {m['id']} ({m.get('likes')} likes, {m.get('_copies', 0)} copies, "
+                    f"{age_days(m):.0f} days old, {model_theme(m)})")
     if not ranked:
-        logger.info("[trends] no big release today (yesterday was a trend) — using the topic bank" if big_only
+        logger.info("[trends] no big release today (a topic is planned or yesterday was a trend) — using that" if big_only
                     else "[trends] nothing new and strong enough today — using the topic bank")
         return None
     return to_topic(ranked[0])

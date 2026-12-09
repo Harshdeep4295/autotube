@@ -137,7 +137,7 @@ FULL SCRIPT:
 
 RULES
 - {min_words}-{max_words} words of narration in total. 4-6 scenes, 1-3 lines per scene, each line 4-14 words.
-- The very first line is the HOOK: a QUESTION of at most 10 words, ending in "?", that makes
+- The very first line is the HOOK: a QUESTION of at most 8 words, ending in "?", that makes
   someone stop scrolling ("How can a tiny chip think so fast?"). No greeting, no "today we
   learn", no "look at". Do NOT use the "title" scene type.
 - The hook NAMES THE REAL SUBJECT of this video in plain words. The video's question is:
@@ -152,6 +152,8 @@ RULES
 - PICTURE MATCHES WORDS: every prop on screen must be the thing its line talks about. When a
   line names the real thing (a chip, a phone, a bank...), show that prop. Never stand in an
   unrelated object for it (no apple while talking about a chip).
+- LOOP: the last line before the outro answers the hook in a few words that lead straight back into
+  it, so a replay feels natural ("...and that is why the price stays up.").
 - Last scene: "outro".
 - Use the same scene catalogue and scene JSON shape as the full script:
 {catalogue}
