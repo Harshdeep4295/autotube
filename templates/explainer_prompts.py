@@ -129,16 +129,16 @@ HOOK_STYLES = [
 # these two take turns in the topic bank — and "trend" (a model released days ago, from the
 # daily trend check in agents/trend_agent.py).
 TITLE_RULES = {
-    "tool": ("STAKE FIRST, then the tool's name after a colon: open with what the viewer gets, saves or avoids, "
-             "in words a stranger cares about, e.g. 'Free Copilot on Your Own PC: Tabby', 'Private AI Search You "
-             "Host Yourself: Perplexica', 'AI With No GPU at All: BitNet'. Good stakes: free instead of a paid "
-             "product it really replaces (name that product only if the tool does the same job), runs on your own "
-             "PC, private or offline, works on a small GPU or no GPU. The tool's exact name must be in the title "
-             "(people search for it). Never start with 'Run', 'Install' or the tool's name."),
-    "trend": ("STAKE FIRST, then the new model's plain name (no date stamp). If the source has a MEASURED BY THIS "
-              "CHANNEL block, lead with that number, e.g. 'A 30B Model on an 8 GB GPU? <Name>'. Otherwise lead with "
-              "what it means for the viewer's own computer, e.g. 'Can Your PC Run <Name>?' or 'Free <what it does> "
-              "on Your PC: <Name>'. A giant model is a 'Can you run it' video. Never start with 'Run <Name>'."),
+    "tool": ("SEARCH WORDS FIRST, then the stake after a colon: 'Run <Tool> Locally: <what the viewer gets>', "
+             "e.g. 'Run Tabby Locally: A Free Copilot on Your PC', 'Run Perplexica Locally: Private AI Search', "
+             "'Run BitNet Locally: AI With No GPU at All'. The stake is what the viewer gets, saves or avoids: free "
+             "instead of a paid product it really replaces (name that product only if the tool does the same job), "
+             "private or offline, a small GPU or no GPU. Use the tool's exact name (people search for it)."),
+    "trend": ("SEARCH WORDS FIRST: the new model's plain name (no date stamp) with 'Run … Locally' or 'Can You Run … "
+              "at Home?', then the stake. If the source has a MEASURED BY THIS CHANNEL block, put that number in the "
+              "stake, e.g. 'Run <Name> Locally: 30B on an 8 GB GPU?'. Otherwise what it means for the viewer's own "
+              "computer, e.g. 'Run <Name> Locally: <what it does>, Free on Your PC'. A giant model is a 'Can You "
+              "Run <Name> at Home?' video. Never claim a number the source does not give."),
     "concept": ("Names the idea and promises the understanding, e.g. 'Mixture of Experts: Why Huge AI Models "
                 "Run Fast' or 'How AI Picks Its Next Word'."),
     "story": ("Names what happened in plain words and the question it raises, e.g. 'Why a Rocket Failure Just "
@@ -182,7 +182,11 @@ def first_rule(style: str = "question", kind: str = "tool") -> str:
         how = ("a QUESTION that names the new model and the one thing people want to know about it, such as "
                "whether it runs on a normal PC or what it does better, answered only as far as the source "
                "allows. Do not mention any other tool or app unless the source does")
+    show = ("" if kind in ("concept", "story") else
+            "Shot 2 or 3 SHOWS the result on screen with a terminal, compare or chart scene (the command and its "
+            "real output, or the number the source gives), not a talking point. ")
     return ("This is the FIRST chapter: shot 1 must use the title_hook scene. Shot 1 is " + how + ". "
+            "Shots 1 and 2 are at most 14 words each: half the viewers leave in the first 20 seconds. " + show +
             "Shot 2 ANSWERS shot 1 straight away, in one short sentence, with the payoff the viewer came for "
             "(\"Yes: with 16 GB of memory and three commands.\" or \"Short answer: it only wakes up the experts it "
             "needs.\"), using only what the source supports; never hold the answer back for later. "

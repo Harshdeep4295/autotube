@@ -58,7 +58,7 @@ def test_trend_topic_beats_the_bank_and_falls_back_when_empty(tmp_path):
 
 def test_trend_prompts():
     from templates import explainer_prompts as P
-    assert "STAKE FIRST" in P.TITLE_RULES["trend"] and "NEW-RELEASE" in P.KIND_NOTES["trend"]
+    assert "SEARCH WORDS FIRST" in P.TITLE_RULES["trend"] and "NEW-RELEASE" in P.KIND_NOTES["trend"]
 
 
 def test_front_matter_is_dropped_from_sources():
@@ -120,3 +120,15 @@ def test_trend_days_alternate_with_bank_days():
             assert got["source"] == want, (hist, [x["id"] for x in models])
             if want == "trend" and hist is after_trend:
                 assert "DeepSeek-V5" in got["topic"]
+
+
+def test_big_release_with_copies_skips_the_theme_rule():
+    base = m("Qwen/Qwen4-35B-A3B-FP8", 2, tag="image-text-to-text")
+    base["likes"] = 700
+    others = [m(f"someone{i}/Qwen4-35B-A3B-GGUF-v{i}", 2, tag="image-text-to-text") for i in range(6)]
+    hist = [{"topic": "SenseNova: the new AI model that reads images and text", "theme": "vision",
+             "source": "trend", "used_at": NOW.isoformat()}]
+    assert "vision" in T.recent_themes(hist, NOW)
+    ranked = T.rank([base] + others, hist, NOW)
+    assert ranked and ranked[0]["id"] == "Qwen/Qwen4-35B-A3B-FP8" and T.is_big(ranked[0])
+    assert T.display_name("Qwen/Qwen4-35B-A3B-FP8") == "Qwen4-35B-A3B"
