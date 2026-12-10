@@ -44,17 +44,6 @@ def youtube(days: int) -> Dict:
     by_day = rows(ya, start, end, "views,estimatedMinutesWatched", dimensions="day", sort="day", maxResults=200)
     vids = rows(ya, start, end, "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes",
                 dimensions="video", sort="-views", maxResults=200)
-    # thumbnail impressions and click rate per video (how often a shown thumbnail gets clicked)
-    ctr: Dict = {}
-    for kw in ({"dimensions": "video", "sort": "-views", "maxResults": 200},
-               {"dimensions": "video", "maxResults": 200}):   # the shapes YouTube accepts vary by channel
-        got = rows(ya, start, end, "views,videoThumbnailImpressions,videoThumbnailImpressionsClickRate", **kw)
-        if got:
-            ctr = {r[0]: (r[2], r[3]) for r in got}
-            break
-    if not ctr:
-        print(f"(impressions: totals {rows(ya, start, end, 'videoThumbnailImpressions,videoThumbnailImpressionsClickRate')})",
-              file=sys.stderr)
     titles = {}
     ids = [r[0] for r in vids]
     for i in range(0, len(ids), 50):
@@ -70,16 +59,12 @@ def youtube(days: int) -> Dict:
                      filters=f"video=={r[0]};audienceType==ORGANIC")
         if curve:   # share of viewers still watching at each point (1.0 = everyone who started)
             retention[r[0]] = [[round(x, 2), round(w, 3)] for x, w in curve[::5]]
-    imp = sum(i or 0 for i, _ in ctr.values())
-    clicks = sum((i or 0) * (c or 0) / 100 for i, c in ctr.values())
     return {
-        "start": start, "impressions": imp, "ctr": round(100 * clicks / imp, 2) if imp else None, "data_through": by_day[-1][0] if by_day else None,
+        "start": start, "data_through": by_day[-1][0] if by_day else None,
         "totals": dict(zip(("views", "minutes", "subs_gained", "subs_lost", "likes", "comments", "shares"), tot)),
         "days": [{"day": d, "views": v, "minutes": m} for d, v, m in by_day],
         "videos": [{"id": r[0], "title": titles.get(r[0], r[0]), "short": "#shorts" in titles.get(r[0], "").lower(),
-                    "views": r[1], "minutes": r[2], "avg_seconds": r[3], "pct": round(r[4], 1), "subs": r[5], "likes": r[6],
-                    "impressions": ctr.get(r[0], (None, None))[0],
-                    "ctr": round(ctr[r[0]][1], 2) if r[0] in ctr and ctr[r[0]][1] is not None else None}
+                    "views": r[1], "minutes": r[2], "avg_seconds": r[3], "pct": round(r[4], 1), "subs": r[5], "likes": r[6]}
                    for r in vids],
         "retention": retention,
         "sources": pair("insightTrafficSourceType"),
