@@ -629,5 +629,17 @@
     "lead": "zoe",
     "story": "Mia's lemonade stand on a hot afternoon / money = the coins Zoe and her friends make together: not lemons or apples, but a shared agreement everyone on the street trusts and takes; medium of exchange (a go-between for trades) = a coin Zoe can hand Mia for lemonade, even though Mia doesn't want Zoe's apples, because Mia knows Leo will take that coin for the book she wants; store of value (something",
     "date": "2026-12-09T17:33:50+00:00"
+  },
+  {
+    "topic": "Why do AI chatbots get a face and a name?",
+    "area": "ai",
+    "source": "plan",
+    "world": "pizza shop",
+    "opening": "One missing cartoon face at Sam's counter holds your answer.",
+    "ending": "The friendly name on your phone's helper is a costume, not a person.",
+    "shape": "what if",
+    "lead": "sam",
+    "story": "Mia's pizza shop and its order laptop / chatbot = the order helper on the laptop at Mia's pizza counter, which answers customers' questions and takes their pizza orders by chatting with them; persona (the face and name a chatbot is given) = Pepper, the smiling cartoon chef face and friendly name Mia put on the laptop helper, so ordering feels like talking to someone at the counter; language model ",
+    "date": "2026-12-10T19:04:08+00:00"
   }
 ]
