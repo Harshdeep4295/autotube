@@ -129,8 +129,10 @@ def topic_fill(agent: UploadAgent, dry_run: bool) -> None:
     from config import config
     from scripts.link_comments import channel_uploads
     yt = agent.youtube
-    _, videos = channel_uploads(yt)
-    explainers = [v for v in reversed(videos) if v["privacy"] == "public" and track_of(v["title"]) == "explainer"]
+    _, videos = channel_uploads(yt, limit=1000)   # the default 200 stops before the oldest explainers
+    seen: set = set()
+    explainers = [v for v in reversed(videos) if v["privacy"] == "public" and track_of(v["title"]) == "explainer"
+                  and not (v["id"] in seen or seen.add(v["id"]))]
     for name in config.TOPIC_PLAYLISTS:
         want = [v for v in explainers if name in topic_playlists(v["title"])]
         print(f"\n{name}: {len(want)} videos")
