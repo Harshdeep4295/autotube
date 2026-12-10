@@ -8,7 +8,7 @@ on:
       action:
         description: "What to do"
         type: choice
-        options: [status, playlist-add, home-section, home-first, playlist-fill]
+        options: [status, playlist-add, home-section, home-first, playlist-fill, topic-fill, home-remove, reach-job]
         default: status
       video:
         description: "Video ID (playlist-add)"
@@ -23,6 +23,10 @@ on:
         type: choice
         options: [explainer, kids]
         default: explainer
+      dry_run:
+        description: "topic-fill: only list what would be added"
+        type: boolean
+        default: false
 
 jobs:
   admin:
@@ -44,9 +48,11 @@ jobs:
           IN_VIDEO: ${{ inputs.video }}
           IN_PLAYLIST: ${{ inputs.playlist }}
           IN_TRACK: ${{ inputs.track }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
         run: |
           args=("$IN_ACTION")
           if [ -n "$IN_VIDEO" ]; then args+=(--video "$IN_VIDEO"); fi
           if [ -n "$IN_PLAYLIST" ]; then args+=(--playlist "$IN_PLAYLIST"); fi
           if [ "$IN_ACTION" = "playlist-fill" ]; then args+=(--track "${IN_TRACK:-explainer}"); fi
+          if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           python scripts/channel_admin.py "${args[@]}"

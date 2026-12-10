@@ -207,6 +207,21 @@ class Config:
     PLAYLIST_ENABLED: bool = field(
         default_factory=lambda: os.getenv("PLAYLIST_ENABLED", "true").lower() != "false"
     )
+    # Topic playlists for explainers (title -> pattern on the video title). A video joins every one it
+    # matches, besides its track playlist, so a viewer finishing one video gets the next on the same topic.
+    TOPIC_PLAYLISTS = {
+        "Free AI Coding Assistants":
+            r"^(?!.*gemini)(?=.*\b(coding|code|copilot|aider|openhands|opencode|continue|cursor|tabby|pair programming)\b)",
+        "New AI Models: Can You Run Them at Home?":
+            r"can you run|can your pc|at home\b|run (qwen|gemma|gpt-oss|lfm|minicpm|p-h3|zonos|deepseek)|\bstrata\b",
+        "Free AI Images, Video and Voice":
+            r"\b(image|images|video|voice|speech|transcription|comfyui|stable diffusion|wan2gp|kokoro|whisper|upscale)\b",
+        "Private AI Chat on Your PC":
+            r"\b(chatgpt|chatbot|chat with|ollama|gpt4all|jan|open webui|anythingllm|privategpt|localai|"
+            r"text generation webui|offline|private ai search)\b",
+        "Run Big AI Models on Small Hardware":
+            r"\b(\d+ ?gb|graphics card|llama\.cpp|ik_llama|exo|mlx|quantization|gpu memory|low.vram|cpu and gpu)\b",
+    }
 
     # ── Background music ──────────────────────────────────────────────────────
     # Only CC0 / royalty-free tracks in data/music/ (licensed music costs revenue share).

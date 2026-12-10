@@ -36,6 +36,31 @@ def rows(ya, start: str, end: str, metrics: str, **kw) -> List[List]:
         return []
 
 
+def reach(creds, since: str) -> Dict[str, Dict]:
+    """Thumbnail impressions and click rate per video, from the Reporting API's daily reach files (the
+    only place YouTube gives them; scripts/channel_admin.py reach-job starts it). {} until files exist."""
+    import csv
+    import io
+    from google.auth.transport.requests import AuthorizedSession
+    yr = build("youtubereporting", "v1", credentials=creds)
+    job = next((j for j in yr.jobs().list().execute().get("jobs", []) if j.get("reportTypeId") == "channel_reach_basic_a1"), None)
+    if not job:
+        return {}
+    http, out, token = AuthorizedSession(creds), {}, None
+    while True:
+        res = yr.jobs().reports().list(jobId=job["id"], pageToken=token, startTimeAtOrAfter=f"{since}T00:00:00Z").execute()
+        for rep in res.get("reports", []):
+            for row in csv.DictReader(io.StringIO(http.get(rep["downloadUrl"], timeout=60).text)):
+                imp = int(float(row.get("video_thumbnail_impressions") or 0))
+                v = out.setdefault(row.get("video_id", ""), {"impressions": 0, "clicks": 0.0})
+                v["impressions"] += imp
+                v["clicks"] += imp * float(row.get("video_thumbnail_impressions_ctr") or 0)
+        token = res.get("nextPageToken")
+        if not token:
+            break
+    return out
+
+
 def youtube(days: int) -> Dict:
     yt = UploadAgent().youtube
     ya = build("youtubeAnalytics", "v2", credentials=yt._http.credentials)
@@ -44,6 +69,11 @@ def youtube(days: int) -> Dict:
     by_day = rows(ya, start, end, "views,estimatedMinutesWatched", dimensions="day", sort="day", maxResults=200)
     vids = rows(ya, start, end, "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes",
                 dimensions="video", sort="-views", maxResults=200)
+    try:
+        ctr = reach(yt._http.credentials, start)
+    except Exception as e:  # noqa: BLE001 — the rest of the report is still worth publishing
+        print(f"(reach report not available: {str(e)[-200:]})", file=sys.stderr)
+        ctr = {}
     titles = {}
     ids = [r[0] for r in vids]
     for i in range(0, len(ids), 50):
@@ -64,14 +94,24 @@ def youtube(days: int) -> Dict:
         "totals": dict(zip(("views", "minutes", "subs_gained", "subs_lost", "likes", "comments", "shares"), tot)),
         "days": [{"day": d, "views": v, "minutes": m} for d, v, m in by_day],
         "videos": [{"id": r[0], "title": titles.get(r[0], r[0]), "short": "#shorts" in titles.get(r[0], "").lower(),
-                    "views": r[1], "minutes": r[2], "avg_seconds": r[3], "pct": round(r[4], 1), "subs": r[5], "likes": r[6]}
+                    "views": r[1], "minutes": r[2], "avg_seconds": r[3], "pct": round(r[4], 1), "subs": r[5], "likes": r[6],
+                    "impressions": ctr.get(r[0], {}).get("impressions"),
+                    "ctr": click_rate(ctr.get(r[0]))}
                    for r in vids],
+        "impressions": sum(v["impressions"] for v in ctr.values()),
+        "ctr": click_rate({"impressions": sum(v["impressions"] for v in ctr.values()),
+                           "clicks": sum(v["clicks"] for v in ctr.values())}),
         "retention": retention,
         "sources": pair("insightTrafficSourceType"),
         "types": pair("creatorContentType"),
         "search": pair("insightTrafficSourceDetail", metrics="views,estimatedMinutesWatched",
                        filters="insightTrafficSourceType==YT_SEARCH"),
     }
+
+
+def click_rate(v) -> "float | None":
+    """Share of impressions that became a view, in the unit the reach file uses."""
+    return round(v["clicks"] / v["impressions"], 4) if v and v.get("impressions") else None
 
 
 def social() -> Dict:
