@@ -80,3 +80,12 @@ def test_tool_titles_keep_search_words_and_the_stake():
     assert "Run <Tool> Locally" in P.TITLE_RULES["tool"] and "SEARCH WORDS FIRST" in P.TITLE_RULES["trend"]
     assert "14 words" in P.first_rule("question", "tool") and "SHOWS the result" in P.first_rule("question", "trend")
     assert "SHOWS the result" not in P.first_rule("question", "concept")
+
+
+def test_short_hook_is_a_short_question_or_nothing():
+    from agents.explainer_script_agent import short_hook
+    from templates import explainer_prompts as P
+    assert short_hook("  A 35B model on a  16GB laptop? ") == "A 35B model on a 16GB laptop?"
+    assert short_hook("A statement, not a question.") == ""
+    assert short_hook("Can this very long hook question really fit on a phone screen today?") == ""
+    assert '"short_hook"' in P.CLAUDE_USER

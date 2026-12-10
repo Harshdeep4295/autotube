@@ -38,6 +38,7 @@ Return JSON:
   "thumbnail_text": "2-3 words, the core promise, in words the title does NOT use",
   "thumbnail_subtext": "0-2 words, e.g. FREE, OFFLINE, 2026",
   "thumbnail_icon": "one of: {icons}",
+  "short_hook": "the Short's on-screen hook: at most 7 words, ending in a question mark, the most surprising TRUE fact of the video as a question (e.g. 'A 35B model on a 16GB laptop?'), words the title does not use",
   "chapters": [
     {{"title": "≤40 chars", "goal": "what this chapter explains", "key_points": ["3-5 points"], "target_words": 140}}
   ]
@@ -233,6 +234,7 @@ TOPIC: {topic}
 {kind_note}TITLE: 40-60 characters, never more. {title_rule} Not 'Understanding' or 'A guide to'. No clickbait.
 THUMBNAIL: thumbnail_text is 2-3 words, the core promise, in words the title does NOT use;
 thumbnail_subtext is 0-2 words; thumbnail_icon is one of: {icons}.
+SHORT HOOK: short_hook is the Short's on-screen hook: at most 7 words, ending in a question mark, the most surprising TRUE fact of the video as a question (e.g. 'A 35B model on a 16GB laptop?'), words the title does not use; it must be backed by the SOURCE.
 DESCRIPTION: 120-180 words for YouTube, what the viewer will learn, no timestamps or links.
 TAGS: 10-15 search phrases a real person would type.
 
@@ -259,7 +261,7 @@ SOURCE (the only place specific facts may come from):
 
 Return ONLY this JSON, nothing before or after it:
 {{"title": "...", "description": "...", "tags": ["..."], "thumbnail_text": "...", "thumbnail_subtext": "...",
-  "thumbnail_icon": "...",
+  "thumbnail_icon": "...", "short_hook": "...",
   "chapters": [{{"title": "≤40 chars", "shots": [{{"text": "narration line", "emphasis": ["1-2 short phrases copied exactly from text"],
                                                  "scene": {{"type": "scene_name", "props": {{...}}}}}}]}}]}}"""
 

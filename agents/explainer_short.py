@@ -3,7 +3,7 @@ Vertical 9:16 Short cut from a rendered explainer, made with one FFmpeg pass (no
 
 Shorts bring most of the channel's views, while the long explainers are found mainly by search.
 The Short is the explainer's opening (its hook, cut at a shot boundary, at most 58 s) laid out for
-a phone: channel name and title on top, the animation in a band across the middle, large
+a phone: channel name and the script's short_hook question (else the title) on top, the animation in a band across the middle, large
 captions below it, and "Full video on the channel" at the bottom. The upload's description
 links the full video.
 
@@ -127,13 +127,12 @@ def build_ass(title: str, channel: str, captions: List[Tuple[float, float, str]]
 
 def filter_graph(duration: float, ass_path: str) -> str:
     ass = ass_path.replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
-    fade = max(0.0, duration - 0.4)
     return (
         f"color=c=0x{NAVY}:s={SW}x{SH}:r=30:d={duration:.3f}[bg];"
         f"[0:v]trim=0:{duration:.3f},setpts=PTS-STARTPTS,crop={CROP_W}:{CROP_H}:{CROP_X}:{CROP_Y},"
         f"scale={BAND_W}:{BAND_H},pad={BAND_W + 2 * BORDER}:{BAND_H + 2 * BORDER}:{BORDER}:{BORDER}:color=0x{CYAN}[band];"
         f"[bg][band]overlay={BAND_X}:{BAND_Y}:shortest=1,ass='{ass}',format=yuv420p[v];"
-        f"[0:a]atrim=0:{duration:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={fade:.3f}:d=0.4[a]"
+        f"[0:a]atrim=0:{duration:.3f},asetpts=PTS-STARTPTS[a]"   # no fade-out: the Short loops
     )
 
 

@@ -116,6 +116,12 @@ def estimated_seconds(words: int) -> float:
     return words / max(60, config.EXPLAINER_WPM) * 60
 
 
+def short_hook(text) -> str:
+    """The Short's on-screen question, or "" if it is not one (then the Short shows the title)."""
+    t = " ".join(str(text or "").split())
+    return t if t.endswith("?") and 2 <= len(t.split()) <= 8 else ""
+
+
 def word_count(shots: List[Dict]) -> int:
     return sum(len(str(s.get("text", "")).split()) for s in shots)
 
@@ -444,6 +450,7 @@ class ExplainerScriptAgent:
             "tags": [str(t) for t in outline.get("tags", [])][:15],
             "thumbnail_text": outline.get("thumbnail_text", ""),
             "thumbnail_subtext": outline.get("thumbnail_subtext", ""),
+            "short_hook": short_hook(outline.get("short_hook")),
             "thumbnail_icon": outline.get("thumbnail_icon", "lightbulb") if outline.get("thumbnail_icon") in ICONS else "lightbulb",
             "sources": [{"title": topic["topic"], "url": topic.get("url", "")}] if topic.get("url") else [],
             "topic": topic["topic"],
