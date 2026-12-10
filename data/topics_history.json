@@ -462,5 +462,13 @@
     "timestamp": "2026-12-09T17:12:15.419904",
     "used_at": "2026-12-09T17:12:15.419904",
     "source": "story"
+  },
+  {
+    "topic": "Qwen4-35B-A3B: the new AI language model that can also read images from Qwen, and can you run it at home?",
+    "normalized_topic": "qwen435ba3b the new ai language model th",
+    "timestamp": "2026-12-10T18:53:06.826385",
+    "used_at": "2026-12-10T18:53:06.826385",
+    "source": "trend",
+    "theme": "vision"
   }
 ]
