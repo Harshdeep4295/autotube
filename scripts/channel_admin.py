@@ -7,9 +7,17 @@ YouTube token; nothing else does).
     python scripts/channel_admin.py home-section --playlist "Explained Like You're 5"
     python scripts/channel_admin.py home-first --playlist "Run AI Locally"
     python scripts/channel_admin.py playlist-fill --playlist "Run AI Locally" --track explainer
+    python scripts/channel_admin.py topic-fill [--dry-run]
+    python scripts/channel_admin.py home-remove --playlist "Explained Like You're 5"
+
+`topic-fill` puts every public explainer into each topic playlist (config.TOPIC_PLAYLISTS) its title
+matches, creating the playlist if needed. `home-remove` takes a playlist's section off the home page
+(the playlist itself stays).
 
 `playlist-fill` adds every public full-length video of one track (explainer or kids; never
 Shorts) that is not in the playlist yet, oldest first.
+
+`reach-job` starts YouTube's daily reach report (thumbnail impressions and click rate).
 
 `status` only reads. The others change the channel and say what they did.
 The channel trailer is not handled here: setting it means rewriting the channel's whole
@@ -116,9 +124,68 @@ def playlist_fill(agent: UploadAgent, playlist: str, track: str) -> None:
     print(f"Done: {len(todo)} added, {len(have)} were already in '{playlist}'.")
 
 
+def topic_fill(agent: UploadAgent, dry_run: bool) -> None:
+    from agents.upload_agent import topic_playlists
+    from config import config
+    from scripts.link_comments import channel_uploads
+    yt = agent.youtube
+    _, videos = channel_uploads(yt)
+    explainers = [v for v in reversed(videos) if v["privacy"] == "public" and track_of(v["title"]) == "explainer"]
+    for name in config.TOPIC_PLAYLISTS:
+        want = [v for v in explainers if name in topic_playlists(v["title"])]
+        print(f"\n{name}: {len(want)} videos")
+        for v in want:
+            print(f"  {v['id']}  {v['title'][:70]}")
+        if dry_run or not want:
+            continue
+        pid = agent._find_playlist(name) or agent._create_playlist(name)
+        have, token = set(), None
+        while True:
+            res = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50, pageToken=token).execute()
+            have |= {i["snippet"]["resourceId"].get("videoId") for i in res.get("items", [])}
+            token = res.get("nextPageToken")
+            if not token:
+                break
+        todo = [v for v in want if v["id"] not in have]
+        for v in todo:
+            agent._add_to_playlist(v["id"], pid)
+        print(f"  -> added {len(todo)}, {len(have)} were already there")
+
+
+def home_remove(agent: UploadAgent, playlist: str) -> None:
+    yt = agent.youtube
+    pid = agent._find_playlist(playlist)
+    if not pid:
+        sys.exit(f"No playlist titled '{playlist}' on the channel")
+    for s in yt.channelSections().list(part="snippet,contentDetails", mine=True).execute().get("items", []):
+        if pid in s.get("contentDetails", {}).get("playlists", []):
+            yt.channelSections().delete(id=s["id"]).execute()
+            print(f"Removed the '{playlist}' section from the home page (the playlist stays)")
+            return
+    print(f"'{playlist}' is not on the home page")
+
+
+REACH_REPORT = "channel_reach_basic_a1"   # thumbnail impressions and click rate, per video per day
+
+
+def reach_job(agent: UploadAgent) -> None:
+    """Ask YouTube (Reporting API, free) to start writing the daily reach report. Thumbnail click rate
+    exists only there; the Analytics API refuses it. The first files appear about two days later."""
+    from googleapiclient.discovery import build
+    yr = build("youtubereporting", "v1", credentials=agent.youtube._http.credentials)
+    for j in yr.jobs().list().execute().get("jobs", []):
+        if j.get("reportTypeId") == REACH_REPORT:
+            print(f"Reach report job already exists: {j['id']} (since {j.get('createTime')})")
+            return
+    j = yr.jobs().create(body={"reportTypeId": REACH_REPORT, "name": "Run It Local reach"}).execute()
+    print(f"Created reach report job {j['id']}: first files in about two days")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("action", choices=["status", "playlist-add", "home-section", "home-first", "playlist-fill"])
+    ap.add_argument("action", choices=["status", "playlist-add", "home-section", "home-first", "playlist-fill",
+                                       "topic-fill", "home-remove", "reach-job"])
+    ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--video", default="")
     ap.add_argument("--playlist", default="")
     ap.add_argument("--track", default="explainer", choices=["explainer", "kids"])
@@ -134,6 +201,14 @@ def main() -> None:
         if not a.playlist:
             sys.exit("playlist-fill needs --playlist")
         playlist_fill(agent, a.playlist, a.track)
+    elif a.action == "topic-fill":
+        topic_fill(agent, a.dry_run)
+    elif a.action == "reach-job":
+        reach_job(agent)
+    elif a.action == "home-remove":
+        if not a.playlist:
+            sys.exit("home-remove needs --playlist")
+        home_remove(agent, a.playlist)
     else:
         if not a.playlist:
             sys.exit(f"{a.action} needs --playlist")

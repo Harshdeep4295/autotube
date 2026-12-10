@@ -7,10 +7,11 @@ custom thumbnail and captions, and optionally schedules it (publishAt) and adds 
 import json
 import logging
 import os
+import re
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, Optional
+from typing import Dict, List, Optional
 
 from config import config
 
@@ -78,7 +79,7 @@ class UploadAgent:
                 self._upload_captions(video_id, srt_path)
 
             self._save_to_log(script, video_id, publish_at)
-            self._post_upload(video_id, playlist)
+            self._post_upload(video_id, playlist, script.get("title", ""))
 
             result = {
                 "video_id": video_id,
@@ -288,16 +289,21 @@ class UploadAgent:
 
     # ── Playlist ──────────────────────────────────────────────────────────────
 
-    def _post_upload(self, video_id: str, playlist: str) -> None:
-        """Add the video to the playlist with this exact title, creating it on first use."""
-        if not playlist or not config.PLAYLIST_ENABLED:
+    def _post_upload(self, video_id: str, playlist: str, title: str = "") -> None:
+        """Add the video to the playlist with this exact title, creating it on first use, and to every
+        topic playlist its title matches (explainers only: never Shorts or kids videos)."""
+        if not config.PLAYLIST_ENABLED:
             return
-        try:
-            playlist_id = self._find_playlist(playlist) or self._create_playlist(playlist)
-            if playlist_id:
-                self._add_to_playlist(video_id, playlist_id)
-        except Exception as e:
-            logger.warning(f"Playlist insertion failed (video still uploaded): {e}")
+        names = [playlist] if playlist else []
+        if playlist != config.KIDS_PLAYLIST and "Explained Like You're 5" not in title:
+            names += topic_playlists(title)
+        for name in names:
+            try:
+                playlist_id = self._find_playlist(name) or self._create_playlist(name)
+                if playlist_id:
+                    self._add_to_playlist(video_id, playlist_id)
+            except Exception as e:
+                logger.warning(f"Playlist insertion failed for '{name}' (video still uploaded): {e}")
 
     def _find_playlist(self, title: str) -> Optional[str]:
         res = self.youtube.playlists().list(part="snippet", mine=True, maxResults=50).execute()
@@ -338,3 +344,10 @@ class UploadAgent:
                     raise
                 logger.info(f"Playlist insert attempt {attempt + 1} failed ({str(e)[:80]}) — retrying")
                 time.sleep(5 * (attempt + 1))
+
+
+def topic_playlists(title: str) -> List[str]:
+    """Topic playlists (config.TOPIC_PLAYLISTS) whose pattern matches this title. Shorts get none."""
+    if not title or "#shorts" in title.lower():
+        return []
+    return [name for name, pattern in config.TOPIC_PLAYLISTS.items() if re.search(pattern, title, re.I)]
