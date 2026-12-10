@@ -72,7 +72,8 @@ def hf_models(history: List[Dict]) -> List[Dict]:
     except Exception as e:  # noqa: BLE001
         logger.warning(f"Hugging Face trending unavailable: {str(e)[:120]}")
         return []
-    return [{"ref": f"hf:{m['id']}", "model": m, "likes": m.get("likes"), "days": round(age_days(m))} for m in ranked[:8]]
+    return [{"ref": f"hf:{m['id']}", "model": m, "likes": m.get("likes"), "days": round(age_days(m)),
+             "copies": m.get("_copies") or 0} for m in ranked[:8]]
 
 
 def areas_for(n: int, kids_history: List[Dict]) -> List[str]:
@@ -145,7 +146,7 @@ WHAT THE CHANNEL'S OWN NUMBERS SAY
 WHAT IS GETTING VIEWS ON YOUTUBE THIS WEEK (niche searches, last 7 days, most viewed first)
 {youtube}
 
-NEW OPEN MODELS TRENDING ON HUGGING FACE (ref | likes | days old)
+NEW OPEN MODELS TRENDING ON HUGGING FACE (ref | likes | days old | copies: GGUF and fine-tuned versions people made)
 {models}
 
 EXPLAINERS ALREADY ON THE CHANNEL (never repeat a tool, model version or idea from this list)
@@ -172,7 +173,11 @@ the channel's own best videos.
 SEARCH FIRST: the channel's long-video views come from people searching a tool or model by name
 (wan2gp, ollama, comfyui, gpt4all); concept videos get few views. So on non-story days prefer a
 named "tool" people can install, or an "hf" model that runs on a normal PC; at most one "concept"
-a week. Skip "hf" models over a trillion parameters (nobody can run them at home).
+a week. Skip "hf" models over a trillion parameters (nobody can run them at home). A model with 5 or more
+copies is the week's big release: give it the first free day, whatever its kind.
+DOUBT AND COMPARE: the niche's other big videos ask the doubt people have ("Is running AI locally
+safe?", "Ollama isn't the fastest way", "Can a 16GB laptop run a big model?"). Once a week, pick a tool
+or concept topic that answers one of these doubts, and say which in "why".
 PAID TO FREE: the niche's biggest videos this week lead with "free instead of paid" ("Stop paying for
 Claude Code", "free open-source tools that replace your paid AI stack"). Among tool topics, prefer
 ones that replace a paid product people already know (Copilot, ChatGPT, Perplexity, ElevenLabs,
@@ -378,7 +383,7 @@ def main() -> int:
             channel=config.CHANNEL_NAME,
             performance=content_db.summary(db) if db.get("videos") else "(no numbers yet)",
             youtube=youtube_trends.as_text(yt_videos) or "(not available)",
-            models="\n".join(f"  {m['ref']} | {m['likes']} | {m['days']}" for m in models) or "  (none new)",
+            models="\n".join(f"  {m['ref']} | {m['likes']} | {m['days']} | {m['copies']}" for m in models) or "  (none new)",
             bank="\n".join(f"  {b['ref']} | {b['kind']} | {b['topic']}" for b in bank[:40]),
             headlines="\n".join(f"  {h}" for h in heads[:30]) or "  (not available)",
             kids_done="\n".join(f"  {q}" for q in check.kids_past[-150:]),
