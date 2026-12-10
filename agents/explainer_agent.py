@@ -235,7 +235,8 @@ class ExplainerAgent:
         from scripts.qa_video import run_qa
 
         try:
-            short = ES.make_short(str(out), str(script.get("title", "")), config.CHANNEL_NAME)
+            short = ES.make_short(str(out), str(script.get("short_hook") or script.get("title", "")),
+                                 config.CHANNEL_NAME)
             if not short:
                 return None
             qa = run_qa(short["path"], expected=short["duration"], resolution=(ES.SW, ES.SH))
