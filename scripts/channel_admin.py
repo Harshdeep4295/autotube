@@ -140,9 +140,11 @@ def topic_fill(agent: UploadAgent, dry_run: bool) -> None:
             print(f"  {v['id']}  {v['title'][:70]}")
         if dry_run or not want:
             continue
-        pid = agent._find_playlist(name) or agent._create_playlist(name)
+        pid = agent._find_playlist(name)
         have, token = set(), None
-        while True:
+        if not pid:   # a playlist YouTube has just made cannot be read for a few seconds: it is empty anyway
+            pid, token = agent._create_playlist(name), "new"
+        while token != "new":
             res = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50, pageToken=token).execute()
             have |= {i["snippet"]["resourceId"].get("videoId") for i in res.get("items", [])}
             token = res.get("nextPageToken")
