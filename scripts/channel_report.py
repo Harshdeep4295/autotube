@@ -45,8 +45,16 @@ def youtube(days: int) -> Dict:
     vids = rows(ya, start, end, "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes",
                 dimensions="video", sort="-views", maxResults=200)
     # thumbnail impressions and click rate per video (how often a shown thumbnail gets clicked)
-    ctr = {r[0]: (r[1], r[2]) for r in rows(ya, start, end, "videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
-                                            dimensions="video", sort="-videoThumbnailImpressions", maxResults=200)}
+    ctr: Dict = {}
+    for kw in ({"dimensions": "video", "sort": "-views", "maxResults": 200},
+               {"dimensions": "video", "maxResults": 200}):   # the shapes YouTube accepts vary by channel
+        got = rows(ya, start, end, "views,videoThumbnailImpressions,videoThumbnailImpressionsClickRate", **kw)
+        if got:
+            ctr = {r[0]: (r[2], r[3]) for r in got}
+            break
+    if not ctr:
+        print(f"(impressions: totals {rows(ya, start, end, 'videoThumbnailImpressions,videoThumbnailImpressionsClickRate')})",
+              file=sys.stderr)
     titles = {}
     ids = [r[0] for r in vids]
     for i in range(0, len(ids), 50):
