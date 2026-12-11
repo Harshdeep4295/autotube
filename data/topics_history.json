@@ -470,5 +470,12 @@
     "used_at": "2026-12-10T18:53:06.826385",
     "source": "trend",
     "theme": "vision"
+  },
+  {
+    "topic": "Tabby: a self-hosted AI coding assistant, an open alternative to Copilot",
+    "normalized_topic": "tabby a selfhosted ai coding assistant a",
+    "timestamp": "2026-12-11T20:01:37.656163",
+    "used_at": "2026-12-11T20:01:37.656163",
+    "source": "bank"
   }
 ]
