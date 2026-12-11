@@ -51,51 +51,8 @@ def _github_repo(topic: Dict) -> str:
     return url.split("github.com/", 1)[1].strip("/") if "github.com/" in url else ""
 
 
-def next_utc_time(hhmm: str, now: Optional[datetime] = None, min_lead_minutes: int = 30) -> str:
-    """ISO-8601 UTC for the next "HH:MM" at least `min_lead_minutes` from now (YouTube needs a future time)."""
-    from datetime import timedelta
-    h, m = map(int, hhmm.split(":"))
-    now = now or datetime.now(timezone.utc)
-    t = now.replace(hour=h, minute=m, second=0, microsecond=0)
-    if t < now + timedelta(minutes=min_lead_minutes):
-        t += timedelta(days=1)
-    return t.strftime("%Y-%m-%dT%H:%M:%S.000Z")
-
-
-POSTED_VIDEOS = Path(__file__).resolve().parent / "data" / "posted_videos.json"
-KIDS_MARK = "Explained Like You're 5"
-
-
-def taken_slots(kids: bool, path: Path = POSTED_VIDEOS) -> set:
-    """publishAt times already used by this track's full videos (a late run's video can take tomorrow's)."""
-    try:
-        data = json.loads(path.read_text())
-    except (OSError, ValueError):
-        return set()
-    videos = data if isinstance(data, list) else data.get("videos", [])
-    return {v["publish_at"] for v in videos if isinstance(v, dict) and v.get("publish_at")
-            and "#shorts" not in str(v.get("title", "")).lower() and (KIDS_MARK in str(v.get("title", ""))) == kids}
-
-
-def free_slot(hhmm: str, kids: bool, now: Optional[datetime] = None, path: Path = POSTED_VIDEOS) -> str:
-    """The next "HH:MM" UTC that no full video of this track is already scheduled for."""
-    from datetime import timedelta
-    t, taken = next_utc_time(hhmm, now), taken_slots(kids, path)
-    while t in taken:
-        t = (datetime.strptime(t, "%Y-%m-%dT%H:%M:%S.000Z") + timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    return t
-
-
-def short_slot(hhmm: str, full_at: Optional[str], now: Optional[datetime] = None) -> str:
-    """The Short goes public on the same day as its full video (at its own HH:MM), never in the past."""
-    from datetime import timedelta
-    now = now or datetime.now(timezone.utc)
-    if full_at:
-        h, m = map(int, hhmm.split(":"))
-        t = datetime.strptime(full_at, "%Y-%m-%dT%H:%M:%S.000Z").replace(hour=h, minute=m, tzinfo=timezone.utc)
-        if t >= now + timedelta(minutes=30):
-            return t.strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    return next_utc_time(hhmm, now)
+from agents.slots import (KIDS_MARK, POSTED_VIDEOS, free_slot, next_utc_time,  # noqa: E402,F401
+                          short_slot, taken_slots)
 
 
 class Orchestrator:

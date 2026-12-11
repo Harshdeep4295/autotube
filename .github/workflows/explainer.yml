@@ -28,7 +28,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # The server cron (scripts/trigger_daily.sh) and GitHub's often-late schedule both start this
+  # workflow; only one upload a day is wanted. If a explainer video is already waiting to go public,
+  # stop here (seconds, before any install). Dry runs, forced topics and scripts always run.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the branch tip now, not when the run was queued
+      - id: check
+        env:
+          IN_DRY_RUN: ${{ github.event_name == 'schedule' && (vars.SCHEDULED_DRY_RUN || 'false') || inputs.dry_run }}
+          IN_FORCED: ${{ inputs.topic }}${{ inputs.script }}
+        run: |
+          if [ "$IN_DRY_RUN" = "false" ] && [ -z "$IN_FORCED" ] && at=$(python3 -m agents.slots pending explainer); then
+            echo "A explainer video already goes public at $at: nothing to do today."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
   video:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
@@ -56,6 +80,8 @@ jobs:
       CLAUDE_SCRIPT_MODEL: ${{ vars.CLAUDE_SCRIPT_MODEL || 'claude-opus-5-5' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the latest posted_videos.json, even when this run waited in the queue
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
