@@ -641,5 +641,17 @@
     "lead": "sam",
     "story": "Mia's pizza shop and its order laptop / chatbot = the order helper on the laptop at Mia's pizza counter, which answers customers' questions and takes their pizza orders by chatting with them; persona (the face and name a chatbot is given) = Pepper, the smiling cartoon chef face and friendly name Mia put on the laptop helper, so ordering feels like talking to someone at the counter; language model ",
     "date": "2026-12-10T19:04:08+00:00"
+  },
+  {
+    "topic": "How do you teach a robot to fold a shirt?",
+    "area": "ai",
+    "source": "plan",
+    "world": "robot workshop",
+    "opening": "Ava's messy shirt pile is about to teach you how robots learn.",
+    "ending": "More and more clever robots are shown, not just told.",
+    "shape": "problem and fix",
+    "lead": "ava",
+    "story": "Zoe's robot workshop on laundry day / hand-written rules (traditional programming) = the exact step-by-step list Ava types into the robot's laptop: grab here, lift this high, fold there. It only works if every shirt lands exactly the same way, and floppy shirts never do; demonstration (teleoperation) = Ava holding the robot's arms and moving them herself, or steering them from a laptop, folding a ",
+    "date": "2026-12-12T03:56:52+00:00"
   }
 ]
