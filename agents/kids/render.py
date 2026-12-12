@@ -100,6 +100,12 @@ def still(TL: Dict, t: float, path: str, channel: str = "") -> None:
     s.write_to_png(path)
 
 
+# A plain limiter only sees samples; the peaks between them (and AAC's overshoot) got through and a
+# kids video failed QA at +2.0 dBFS true peak. Limiting at 4x the sample rate catches them: the failed
+# video's audio measured -1.8 dBFS after AAC (QA max -0.5).
+TRUE_PEAK_LIMITER = "aresample=192000,alimiter=limit=0.79:level=false,aresample=48000"
+
+
 def video(TL: Dict, voice_wav: str, out_mp4: str, music_wav: Optional[str] = None, channel: str = "",
           music_volume: float = 0.08, fps: int = FPS) -> None:
     D.ensure_fonts()
@@ -110,9 +116,9 @@ def video(TL: Dict, voice_wav: str, out_mp4: str, music_wav: Optional[str] = Non
     if music_wav:
         cmd += ["-stream_loop", "-1", "-i", music_wav, "-filter_complex",
                 f"[2:a]volume={music_volume},afade=t=in:d=1.5,afade=t=out:st={max(0, dur - 2.5):.2f}:d=2.5[m];"
-                f"[1:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.84:level=false[a]", "-map", "0:v", "-map", "[a]"]
+                f"[1:a][m]amix=inputs=2:duration=first:normalize=0,{TRUE_PEAK_LIMITER}[a]", "-map", "0:v", "-map", "[a]"]
     else:
-        cmd += ["-map", "0:v", "-map", "1:a"]
+        cmd += ["-filter_complex", f"[1:a]{TRUE_PEAK_LIMITER}[a]", "-map", "0:v", "-map", "[a]"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
             "-b:a", "160k", "-t", f"{dur:.3f}", "-movflags", "+faststart", out_mp4]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
