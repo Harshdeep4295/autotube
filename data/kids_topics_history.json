@@ -665,5 +665,17 @@
     "lead": "raj",
     "story": "the same toy sold at different toy shops / wholesale cost = the coins every toy shop pays the toy maker for each toy box; when the maker charges more, every shop's price goes up together; delivery cost = the long drive the delivery truck makes out to the toy shop in the hills, which costs more than the short hop to Leo's shop in town; fuel price (per litre) = the coins a shopper pays for one toy b",
     "date": "2026-12-12T19:07:16+00:00"
+  },
+  {
+    "topic": "Why are there more billionaires than ever?",
+    "area": "finance",
+    "source": "plan",
+    "world": "cookie bakery",
+    "opening": "Follow two bakery helpers to see where that money comes from.",
+    "ending": "Their fortune almost always grew from owning, not from pay.",
+    "shape": "race",
+    "lead": "kim",
+    "story": "Mia's cookie bakery growing into many bakeries / wages (pay) = the 2 coins Sam earns for every day of baking and selling cookies, no matter how big the bakery gets; ownership stake (shares) = the slice of Mia's bakery Kim took instead of pay: if the bakery is cut into 10 slices, Kim owns 1, so 1 of every 10 coins the whole bakery makes is hers; scaling = Mia's cookie recipe and order button spread",
+    "date": "2026-12-13T18:38:32+00:00"
   }
 ]
