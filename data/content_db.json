@@ -1,7 +1,343 @@
 {
- "built": "2026-12-05T17:42+00:00",
- "data_through": "2026-12-02",
+ "built": "2026-12-13T00:50+00:00",
+ "data_through": "2026-12-09",
  "videos": [
+  {
+   "id": "yvoMui--nZo",
+   "title": "Why do fuel prices vary? | Explained Like You're 5 #Shorts",
+   "subject": "Why do fuel prices vary?",
+   "track": "kids",
+   "short": true,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "IH-Bn9ye6jQ",
+   "title": "Why do fuel prices vary? (Explained Like You're 5)",
+   "subject": "Why do fuel prices vary?",
+   "track": "kids",
+   "short": false,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "hMM5ppyJTtg",
+   "title": "Run Tabby Locally: A Free Copilot on Your Own PC #Shorts",
+   "subject": "Run Tabby Locally: A Free Copilot on Your Own PC",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "-8PWqdMssWA",
+   "title": "Run Tabby Locally: A Free Copilot on Your Own PC",
+   "subject": "Run Tabby Locally: A Free Copilot on Your Own PC",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "2v6zrXJDtZA",
+   "title": "How do you train a robot? (Explained Like You're 5)",
+   "subject": "How do you train a robot?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "2fu3jGlvcP8",
+   "title": "How do you train a robot? | Explained Like You're 5 #Shorts",
+   "subject": "How do you train a robot?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "IjOfVDGdkBI",
+   "title": "Run Qwen4-35B-A3B Locally: An Open Model That Sees Images",
+   "subject": "Run Qwen4-35B-A3B Locally: An Open Model That Sees Images",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "ZDLtLvin3cc",
+   "title": "Run Qwen4-35B-A3B Locally: An Open Model That Sees Images #Shorts",
+   "subject": "Run Qwen4-35B-A3B Locally: An Open Model That Sees Images",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "fyOsWuCI960",
+   "title": "Why do AI chatbots have names? (Explained Like You're 5)",
+   "subject": "Why do AI chatbots have names?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "3LJbwQbt6m0",
+   "title": "Why do AI chatbots have names? | Explained Like You're 5 #Shorts",
+   "subject": "Why do AI chatbots have names?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "Yo0UjPAVfUA",
+   "title": "What is money, really? (Explained Like You're 5)",
+   "subject": "What is money, really?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "asCGZ5UgMFY",
+   "title": "What is money, really? | Explained Like You're 5 #Shorts",
+   "subject": "What is money, really?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "LxlnxxmVf_A",
+   "title": "Amazon's Bee Eclipse Listens All Day: Is It Private? #Shorts",
+   "subject": "Amazon's Bee Eclipse Listens All Day: Is It Private?",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 37,
+   "avg_seconds": 13,
+   "pct": 50.6,
+   "subs": 1
+  },
+  {
+   "id": "A4xEhbuEXks",
+   "title": "Amazon's Bee Eclipse Listens All Day: Is It Private?",
+   "subject": "Amazon's Bee Eclipse Listens All Day: Is It Private?",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 22,
+   "avg_seconds": 76,
+   "pct": 28.2,
+   "subs": 0
+  },
+  {
+   "id": "7uwAbwNGmN0",
+   "title": "Can an AI really be your friend? | Explained Like You're 5 #Shorts",
+   "subject": "Can an AI really be your friend?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 46,
+   "avg_seconds": 15,
+   "pct": 38.8,
+   "subs": 0
+  },
+  {
+   "id": "cuwM8GruV6k",
+   "title": "Can an AI really be your friend? (Explained Like You're 5)",
+   "subject": "Can an AI really be your friend?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "GbmNzzWNlaM",
+   "title": "Private AI Search on Your Own PC: Vane (Perplexica)",
+   "subject": "Private AI Search on Your Own PC: Vane (Perplexica)",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "3iGNdeP-jPM",
+   "title": "Private AI Search on Your Own PC: Vane (Perplexica) #Shorts",
+   "subject": "Private AI Search on Your Own PC: Vane (Perplexica)",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 70,
+   "avg_seconds": 23,
+   "pct": 65.9,
+   "subs": 0
+  },
+  {
+   "id": "wMXC6hLq61c",
+   "title": "Why do I see different comments? | Explained Like You're 5 #Shorts",
+   "subject": "Why do I see different comments?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 62,
+   "avg_seconds": 11,
+   "pct": 26.8,
+   "subs": 0
+  },
+  {
+   "id": "5qK3lzhxvXI",
+   "title": "Why do I see different comments? (Explained Like You're 5)",
+   "subject": "Why do I see different comments?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "82mwOn2ul_Q",
+   "title": "Can Your PC Upscale with Kandinsky ImageSR 2.0? #Shorts",
+   "subject": "Can Your PC Upscale with Kandinsky ImageSR 2.0?",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 67,
+   "avg_seconds": 7,
+   "pct": 21.3,
+   "subs": 0
+  },
+  {
+   "id": "EbGzS4YKtMY",
+   "title": "Can Your PC Upscale with Kandinsky ImageSR 2.0?",
+   "subject": "Can Your PC Upscale with Kandinsky ImageSR 2.0?",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 21,
+   "avg_seconds": 76,
+   "pct": 23.4,
+   "subs": 1
+  },
+  {
+   "id": "884CU9nA8q4",
+   "title": "Bigger AI Models Across Your Own Devices: exo",
+   "subject": "Bigger AI Models Across Your Own Devices: exo",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 35,
+   "avg_seconds": 43,
+   "pct": 12.6,
+   "subs": 0
+  },
+  {
+   "id": "FEvnkjrocFg",
+   "title": "Bigger AI Models Across Your Own Devices: exo #Shorts",
+   "subject": "Bigger AI Models Across Your Own Devices: exo",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 151,
+   "avg_seconds": 15,
+   "pct": 47.6,
+   "subs": 0
+  },
+  {
+   "id": "NtKDvqjThMY",
+   "title": "Why does AI need so much memory? (Explained Like You're 5)",
+   "subject": "Why does AI need so much memory?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0
+  },
+  {
+   "id": "I9YIUnNk0qo",
+   "title": "Why does AI need so much memory? | Explained Like You're 5 #Shorts",
+   "subject": "Why does AI need so much memory?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 171,
+   "avg_seconds": 26,
+   "pct": 63.6,
+   "subs": 0
+  },
+  {
+   "id": "lOM4aIk5pcc",
+   "title": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 4,
+   "avg_seconds": 4,
+   "pct": 1.5,
+   "subs": 0
+  },
+  {
+   "id": "khaIwvGLkRQ",
+   "title": "How Text-to-Video AI Works, and Why It's So Heavy #Shorts",
+   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 168,
+   "avg_seconds": 13,
+   "pct": 43.4,
+   "subs": 1
+  },
   {
    "id": "9byf9733pXk",
    "title": "Why so few elevator mechanics? (Explained Like You're 5)",
@@ -21,33 +357,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
-   "id": "khaIwvGLkRQ",
-   "title": "How Text-to-Video AI Works, and Why It's So Heavy #Shorts",
-   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
-   "track": "explainer",
-   "short": true,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
-  },
-  {
-   "id": "lOM4aIk5pcc",
-   "title": "How Text-to-Video AI Works, and Why It's So Heavy",
-   "subject": "How Text-to-Video AI Works, and Why It's So Heavy",
-   "track": "explainer",
-   "short": false,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 190,
+   "avg_seconds": 14,
+   "pct": 38.5,
    "subs": 0
   },
   {
@@ -69,10 +381,10 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0
+   "views": 184,
+   "avg_seconds": 10,
+   "pct": 36.8,
+   "subs": 1
   },
   {
    "id": "oaGZOTKtIQs",
@@ -81,9 +393,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 40,
+   "avg_seconds": 13,
+   "pct": 42.3,
    "subs": 0
   },
   {
@@ -93,9 +405,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 6,
+   "avg_seconds": 132,
+   "pct": 37.5,
    "subs": 0
   },
   {
@@ -117,9 +429,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 25,
+   "avg_seconds": 7,
+   "pct": 21.6,
    "subs": 0
   },
   {
@@ -129,9 +441,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 10,
-   "avg_seconds": 24,
-   "pct": 75.0,
+   "views": 41,
+   "avg_seconds": 27,
+   "pct": 84.8,
    "subs": 0
   },
   {
@@ -141,9 +453,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 11,
+   "avg_seconds": 31,
+   "pct": 10.2,
    "subs": 0
   },
   {
@@ -153,7 +465,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 9,
+   "views": 5,
    "avg_seconds": 0,
    "pct": 0,
    "subs": 0
@@ -201,9 +513,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 19,
-   "avg_seconds": 14,
-   "pct": 45.6,
+   "views": 25,
+   "avg_seconds": 13,
+   "pct": 44.2,
    "subs": 0
   },
   {
@@ -213,9 +525,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 13,
-   "avg_seconds": 59,
-   "pct": 19.4,
+   "views": 22,
+   "avg_seconds": 84,
+   "pct": 27.8,
    "subs": 0
   },
   {
@@ -237,7 +549,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 7,
+   "views": 6,
    "avg_seconds": 51,
    "pct": 121.9,
    "subs": 0
@@ -249,7 +561,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 7,
+   "views": 9,
    "avg_seconds": 68,
    "pct": 23.5,
    "subs": 0
@@ -261,7 +573,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 19,
+   "views": 20,
    "avg_seconds": 8,
    "pct": 30.9,
    "subs": 0
@@ -297,9 +609,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 140,
+   "views": 167,
    "avg_seconds": 21,
-   "pct": 70.7,
+   "pct": 69.3,
    "subs": 2
   },
   {
@@ -309,9 +621,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 57,
-   "avg_seconds": 57,
-   "pct": 18.1,
+   "views": 69,
+   "avg_seconds": 62,
+   "pct": 19.9,
    "subs": 1
   },
   {
@@ -345,9 +657,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 96,
-   "avg_seconds": 51,
-   "pct": 15.4,
+   "views": 100,
+   "avg_seconds": 52,
+   "pct": 15.9,
    "subs": 1
   },
   {
@@ -357,7 +669,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 17,
+   "views": 19,
    "avg_seconds": 31,
    "pct": 109.7,
    "subs": 0
@@ -405,9 +717,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 8,
-   "pct": 34.4,
+   "views": 13,
+   "avg_seconds": 11,
+   "pct": 44.8,
    "subs": 0
   },
   {
@@ -429,9 +741,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 29,
-   "pct": 21.5,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -441,9 +753,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 27,
-   "pct": 8.7,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -453,9 +765,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -465,9 +777,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -489,9 +801,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 78,
-   "avg_seconds": 59,
-   "pct": 16.3,
+   "views": 97,
+   "avg_seconds": 52,
+   "pct": 14.3,
    "subs": 0
   },
   {
@@ -501,9 +813,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 41,
-   "avg_seconds": 22,
-   "pct": 77.5,
+   "views": 52,
+   "avg_seconds": 21,
+   "pct": 73.4,
    "subs": 0
   },
   {
@@ -513,9 +825,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 41,
-   "avg_seconds": 62,
-   "pct": 23.1,
+   "views": 43,
+   "avg_seconds": 58,
+   "pct": 21.3,
    "subs": 0
   },
   {
@@ -633,7 +945,7 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 3,
+   "views": 4,
    "avg_seconds": 51,
    "pct": 36.9,
    "subs": 1
@@ -657,9 +969,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 40,
-   "avg_seconds": 92,
-   "pct": 30.0,
+   "views": 55,
+   "avg_seconds": 72,
+   "pct": 23.5,
    "subs": 0
   },
   {
@@ -669,7 +981,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 18,
+   "views": 19,
    "avg_seconds": 22,
    "pct": 73.7,
    "subs": 0
@@ -741,9 +1053,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 239,
+   "views": 245,
    "avg_seconds": 58,
-   "pct": 17.4,
+   "pct": 17.2,
    "subs": 0
   },
   {
@@ -813,9 +1125,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -825,7 +1137,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 21,
+   "views": 22,
    "avg_seconds": 21,
    "pct": 71.5,
    "subs": 0
@@ -837,9 +1149,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 31,
-   "avg_seconds": 66,
-   "pct": 25.1,
+   "views": 35,
+   "avg_seconds": 63,
+   "pct": 24.3,
    "subs": 0
   },
   {
@@ -891,28 +1203,28 @@
    "subs": 1
   },
   {
-   "id": "T5tmkn_EQ00",
-   "title": "Why is AI a mystery to builders? | Explained Like You're 5 #Shorts",
-   "subject": "Why is AI a mystery to builders?",
-   "track": "kids",
-   "short": true,
+   "id": "l1XcqSEh55o",
+   "title": "AI Agents: How Language Models Write Code to Act",
+   "subject": "AI Agents: How Language Models Write Code to Act",
+   "track": "explainer",
+   "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 7,
+   "avg_seconds": 98,
+   "pct": 35.7,
    "subs": 0
   },
   {
-   "id": "UmKzmqBojuI",
-   "title": "Why is AI a mystery to builders? (Explained Like You're 5)",
-   "subject": "Why is AI a mystery to builders?",
-   "track": "kids",
-   "short": false,
+   "id": "6EBSBBFoX2U",
+   "title": "AI Agents: How Language Models Write Code to Act #Shorts",
+   "subject": "AI Agents: How Language Models Write Code to Act",
+   "track": "explainer",
+   "short": true,
    "privacy": "public",
-   "views": 3,
-   "avg_seconds": 24,
-   "pct": 17.8,
-   "subs": 0
+   "views": 24,
+   "avg_seconds": 32,
+   "pct": 95.6,
+   "subs": 1
   },
   {
    "id": "CqiQohN0y2s",
@@ -921,9 +1233,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 203,
+   "views": 212,
    "avg_seconds": 67,
-   "pct": 20.7,
+   "pct": 20.6,
    "subs": 2
   },
   {
@@ -933,9 +1245,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 181,
-   "avg_seconds": 66,
-   "pct": 229.8,
+   "views": 183,
+   "avg_seconds": 65,
+   "pct": 227.1,
    "subs": 2
   },
   {
@@ -945,9 +1257,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 46,
-   "pct": 33.2,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1005,9 +1317,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 15,
-   "avg_seconds": 36,
-   "pct": 90.2,
+   "views": 16,
+   "avg_seconds": 33,
+   "pct": 82.7,
    "subs": 0
   },
   {
@@ -1029,9 +1341,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 91,
+   "views": 94,
    "avg_seconds": 59,
-   "pct": 22.2,
+   "pct": 21.9,
    "subs": 0
   },
   {
@@ -1077,7 +1389,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 115,
+   "views": 118,
    "avg_seconds": 62,
    "pct": 20.6,
    "subs": 1
@@ -1113,9 +1425,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 29,
-   "avg_seconds": 21,
-   "pct": 72.8,
+   "views": 30,
+   "avg_seconds": 20,
+   "pct": 69.5,
    "subs": 0
   },
   {
@@ -1149,9 +1461,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 21,
-   "avg_seconds": 68,
-   "pct": 48.2,
+   "views": 22,
+   "avg_seconds": 80,
+   "pct": 56.0,
    "subs": 0
   },
   {
@@ -1161,7 +1473,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 39,
+   "views": 40,
    "avg_seconds": 17,
    "pct": 53.5,
    "subs": 0
@@ -1185,9 +1497,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 37,
-   "avg_seconds": 76,
-   "pct": 55.6,
+   "views": 45,
+   "avg_seconds": 78,
+   "pct": 57.5,
    "subs": 0
   },
   {
@@ -1209,9 +1521,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 126,
-   "avg_seconds": 108,
-   "pct": 35.6,
+   "views": 131,
+   "avg_seconds": 109,
+   "pct": 36.0,
    "subs": 2
   },
   {
@@ -1221,9 +1533,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 105,
-   "avg_seconds": 29,
-   "pct": 83.8,
+   "views": 109,
+   "avg_seconds": 30,
+   "pct": 85.9,
    "subs": 0
   },
   {
@@ -1245,9 +1557,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 22,
-   "pct": 15.4,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1305,7 +1617,7 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 85,
+   "views": 86,
    "avg_seconds": 13,
    "pct": 41.4,
    "subs": 0
@@ -1329,9 +1641,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 12,
-   "pct": 9.1,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -1353,9 +1665,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 111,
-   "avg_seconds": 109,
-   "pct": 34.6,
+   "views": 114,
+   "avg_seconds": 107,
+   "pct": 33.9,
    "subs": 0
   },
   {
@@ -1413,7 +1725,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 41,
+   "views": 43,
    "avg_seconds": 76,
    "pct": 25.4,
    "subs": 0
@@ -1545,9 +1857,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 636,
-   "avg_seconds": 81,
-   "pct": 32.9,
+   "views": 662,
+   "avg_seconds": 79,
+   "pct": 32.1,
    "subs": 2
   },
   {
@@ -1593,9 +1905,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 55,
-   "avg_seconds": 91,
-   "pct": 33.8,
+   "views": 56,
+   "avg_seconds": 92,
+   "pct": 34.3,
    "subs": 0
   },
   {
@@ -1641,9 +1953,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 169,
-   "avg_seconds": 87,
-   "pct": 30.5,
+   "views": 172,
+   "avg_seconds": 89,
+   "pct": 31.1,
    "subs": 0
   },
   {
@@ -1737,9 +2049,9 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 35,
-   "avg_seconds": 39,
-   "pct": 93.5,
+   "views": 38,
+   "avg_seconds": 44,
+   "pct": 105.8,
    "subs": 0
   },
   {
@@ -1749,9 +2061,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 26,
-   "avg_seconds": 73,
-   "pct": 21.6,
+   "views": 27,
+   "avg_seconds": 69,
+   "pct": 20.4,
    "subs": 0
   },
   {
@@ -1785,9 +2097,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 210,
+   "views": 220,
    "avg_seconds": 72,
-   "pct": 25.2,
+   "pct": 25.3,
    "subs": 0
   },
   {
@@ -1797,33 +2109,33 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 265,
+   "views": 266,
    "avg_seconds": 21,
    "pct": 58.3,
    "subs": 0
   },
   {
-   "id": "psSAqc-3e5k",
-   "title": "Run ComfyUI on a 6‑8 GB GPU",
-   "subject": "Run ComfyUI on a 6‑8 GB GPU",
-   "track": "explainer",
+   "id": "OkBggzMUVzo",
+   "title": "Why does AI need so much power? (Explained Like You're 5)",
+   "subject": "Why does AI need so much power?",
+   "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 210,
-   "avg_seconds": 72,
-   "pct": 25.2,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
-   "id": "o0t-R5r9z8I",
-   "title": "Run ComfyUI on a 6‑8 GB GPU #Shorts",
-   "subject": "Run ComfyUI on a 6‑8 GB GPU",
-   "track": "explainer",
+   "id": "TvT_meghRpU",
+   "title": "Why does AI need so much power? | Explained Like You're 5 #Shorts",
+   "subject": "Why does AI need so much power?",
+   "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 265,
-   "avg_seconds": 21,
-   "pct": 58.3,
+   "views": 19,
+   "avg_seconds": 13,
+   "pct": 44.3,
    "subs": 0
   },
   {
@@ -1857,9 +2169,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 26,
-   "pct": 22.3,
+   "views": 3,
+   "avg_seconds": 19,
+   "pct": 16.7,
    "subs": 0
   },
   {
@@ -1917,7 +2229,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 39,
+   "views": 40,
    "avg_seconds": 9,
    "pct": 36.5,
    "subs": 0
@@ -1929,7 +2241,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 60,
+   "views": 62,
    "avg_seconds": 71,
    "pct": 20.3,
    "subs": 0
@@ -1965,9 +2277,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 1,
-   "avg_seconds": 38,
-   "pct": 35,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2001,9 +2313,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 21,
-   "pct": 20.6,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2085,7 +2397,7 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 118,
+   "views": 119,
    "avg_seconds": 73,
    "pct": 23.0,
    "subs": 0
@@ -2109,9 +2421,9 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 7,
-   "pct": 23.0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2169,9 +2481,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 72,
-   "avg_seconds": 50,
-   "pct": 8.4,
+   "views": 73,
+   "avg_seconds": 49,
+   "pct": 8.3,
    "subs": 1
   },
   {
@@ -2181,7 +2493,7 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 31,
+   "views": 33,
    "avg_seconds": 26,
    "pct": 71.7,
    "subs": 0
@@ -2193,9 +2505,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2205,9 +2517,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 45,
-   "avg_seconds": 105,
-   "pct": 21.4,
+   "views": 48,
+   "avg_seconds": 110,
+   "pct": 22.4,
    "subs": 0
   },
   {
@@ -2241,9 +2553,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 1049,
-   "avg_seconds": 78,
-   "pct": 15.0,
+   "views": 1074,
+   "avg_seconds": 77,
+   "pct": 14.7,
    "subs": 2
   },
   {
@@ -2265,9 +2577,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 113,
-   "pct": 99.5,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2277,9 +2589,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 257,
-   "avg_seconds": 123,
-   "pct": 23.2,
+   "views": 279,
+   "avg_seconds": 120,
+   "pct": 22.6,
    "subs": 2
   },
   {
@@ -2313,9 +2625,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 119,
-   "avg_seconds": 93,
-   "pct": 14.8,
+   "views": 124,
+   "avg_seconds": 96,
+   "pct": 15.4,
    "subs": 1
   },
   {
@@ -2325,9 +2637,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 32,
-   "pct": 25.9,
+   "views": 7,
+   "avg_seconds": 27,
+   "pct": 22.1,
    "subs": 0
   },
   {
@@ -2349,9 +2661,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 127,
-   "avg_seconds": 90,
-   "pct": 17.4,
+   "views": 129,
+   "avg_seconds": 87,
+   "pct": 16.9,
    "subs": 1
   },
   {
@@ -2403,16 +2715,16 @@
    "subs": 0
   },
   {
-   "id": "k0b18hjiTWs",
-   "title": "Run ComfyUI Locally: Build AI Images with Node Graph",
-   "subject": "Run ComfyUI Locally: Build AI Images with Node Graph",
-   "track": "explainer",
-   "short": false,
+   "id": "RsfYUR-tTCA",
+   "title": "Why do things cost more? | Explained Like You're 5 #Shorts",
+   "subject": "Why do things cost more?",
+   "track": "kids",
+   "short": true,
    "privacy": "public",
-   "views": 90,
-   "avg_seconds": 43,
-   "pct": 7.9,
-   "subs": 1
+   "views": 11,
+   "avg_seconds": 11,
+   "pct": 30.7,
+   "subs": 0
   },
   {
    "id": "E88QHNjmBOM",
@@ -2457,9 +2769,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 133,
-   "avg_seconds": 69,
-   "pct": 12.3,
+   "views": 135,
+   "avg_seconds": 68,
+   "pct": 12.0,
    "subs": 0
   },
   {
@@ -2673,9 +2985,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2691,39 +3003,39 @@
    "subs": 0
   },
   {
-   "id": "-qEHprnSWoQ",
-   "title": "Why Does Borrowing Cost Extra? (Explained Like You're 5)",
-   "subject": "Why Does Borrowing Cost Extra?",
-   "track": "kids",
-   "short": false,
-   "privacy": "public",
-   "views": 1,
-   "avg_seconds": 85,
-   "pct": 78.7,
-   "subs": 0
-  },
-  {
-   "id": "TtpsQcoA3Tk",
-   "title": "How does broadband bring video to our homes? | Explained Like You're 5 #Shorts",
-   "subject": "How does broadband bring video to our homes?",
+   "id": "SCyvdBDLCVU",
+   "title": "How Does Artificial Intelligence Learn? | Explained Like You're 5 #Shorts",
+   "subject": "How Does Artificial Intelligence Learn?",
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 25,
-   "pct": 24.1,
+   "views": 4,
+   "avg_seconds": 4,
+   "pct": 3.8,
    "subs": 0
   },
   {
-   "id": "bdSl7s72Fak",
-   "title": "Why Does Borrowing Cost Extra? | Explained Like You're 5 #Shorts",
-   "subject": "Why Does Borrowing Cost Extra?",
+   "id": "woI0ijlXgU8",
+   "title": "What Is a Pension? | Explained Like You're 5 #Shorts",
+   "subject": "What Is a Pension?",
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 22,
+   "avg_seconds": 30,
+   "pct": 29.4,
+   "subs": 0
+  },
+  {
+   "id": "nFRRc2BmP0k",
+   "title": "How computers help farmers grow crops | Explained Like You're 5 #Shorts",
+   "subject": "How computers help farmers grow crops",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 13,
+   "avg_seconds": 13,
+   "pct": 11.9,
    "subs": 0
   },
   {
@@ -2733,9 +3045,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 2,
-   "avg_seconds": 74,
-   "pct": 65.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0
   },
   {
@@ -2757,9 +3069,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 76,
-   "avg_seconds": 133,
-   "pct": 24.1,
+   "views": 78,
+   "avg_seconds": 125,
+   "pct": 22.7,
    "subs": 0
   },
   {
@@ -2793,9 +3105,9 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 15,
-   "avg_seconds": 63,
-   "pct": 60.9,
+   "views": 16,
+   "avg_seconds": 65,
+   "pct": 62.5,
    "subs": 0
   },
   {
@@ -2805,9 +3117,9 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 7,
-   "avg_seconds": 28,
-   "pct": 5,
+   "views": 9,
+   "avg_seconds": 67,
+   "pct": 11.8,
    "subs": 0
   },
   {

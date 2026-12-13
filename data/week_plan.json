@@ -1,247 +1,85 @@
 {
- "made": "2026-12-05T17:43+00:00",
- "start": "2026-12-07",
+ "made": "2026-12-13T00:51+00:00",
+ "start": "2026-12-14",
  "writer": "claude (claude-opus-5-5)",
  "youtube_trends": [
   {
-   "title": "Large Language Models explained briefly",
-   "views": 8925519,
-   "channel": "3Blue1Brown"
+   "title": "Spirit v1.8 Is Now Open Source: Making Every Hour of Robot Training Data Count",
+   "views": 2374740,
+   "channel": "Spirit AI"
   },
   {
-   "title": "SIMPLEST Explanation of How Artificial Intelligence Works? No Jargon | What is AI? How AI works?",
-   "views": 2413691,
-   "channel": "Science Simplified 4 All"
+   "title": "This Laptop Can Run HUGE AI Models Locally! | ASUS ProArt RTX Spark",
+   "views": 747357,
+   "channel": "Venom's Tech"
   },
   {
-   "title": "What is generative AI and how does it work? – The Turing Lectures with Mirella Lapata",
-   "views": 1605528,
-   "channel": "The Royal Institution"
+   "title": "Switched from coding to electrical work | You finally picked a career AI can’t replace",
+   "views": 663230,
+   "channel": "Walaa Studio Code "
   },
   {
-   "title": "I tried Amazon&#39;s new open-weight model... can it beat China?",
-   "views": 932634,
-   "channel": "Fireship"
+   "title": "How Floyd Mayweather Lost $1 Billion, Explained Like You&#39;re 5",
+   "views": 564333,
+   "channel": "Backstory Scribbles"
   },
   {
-   "title": "What AI Insiders Actually Expect In 2027",
-   "views": 419070,
-   "channel": "TheAIGRID"
+   "title": "The Uncle Nearest Scandal Explained Like You&#39;re 5",
+   "views": 526257,
+   "channel": "Backstory Scribbles"
   },
   {
-   "title": "All AI Concepts in One Video (Animated) | Zero to Transformers &amp; LLMs",
-   "views": 381237,
-   "channel": "CodeWithHarry"
+   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "views": 435490,
+   "channel": "All-In Podcast"
   },
   {
-   "title": "AI Simply Explained In 12 Minutes",
-   "views": 360097,
-   "channel": "Future with Fawzi"
+   "title": "These 6 Cheap GPUs can NOW RUN Qwen 4 35B with 400k+ Context!",
+   "views": 433547,
+   "channel": "Weights & Wonders"
   },
   {
-   "title": "Nvidia Says NO SWITCH NEEDED… I Tested It",
-   "views": 332134,
+   "title": "Qwen 4, but 100% uncensored... it&#39;s insane",
+   "views": 431374,
+   "channel": "David Ondrej"
+  },
+  {
+   "title": "This 22 MB AI Can See Everything! (Mirage)",
+   "views": 355185,
+   "channel": "Better Stack"
+  },
+  {
+   "title": "How do AI Processors Work?",
+   "views": 313297,
+   "channel": "Branch Education"
+  },
+  {
+   "title": "Nano Banana 3: Built for creative work",
+   "views": 303445,
+   "channel": "Google DeepMind"
+  },
+  {
+   "title": "NVIDIA Just Gave the DGX Spark a Rival…",
+   "views": 221408,
    "channel": "Alex Ziskind"
   },
   {
-   "title": "How AI Works",
-   "views": 322039,
-   "channel": "CodeAI"
+   "title": "GPT-6.3 Astra HUGE Leak, DeepSeek V5 Incoming, Gemini 4 Max &amp; NEW Gemini Pixelbots! AI NEWS",
+   "views": 201035,
+   "channel": "WorldofAI"
   },
   {
-   "title": "AI COACHES CAMY IN 1V4 AND IT WORKS?! 😭💀",
-   "views": 251995,
-   "channel": "Camy"
+   "title": "New FREE local &quot;Nanobanana&quot; is here. 4K + precise editing",
+   "views": 196439,
+   "channel": "AI Search"
   },
   {
-   "title": "How Police AI Actually Work in GTA 6",
-   "views": 238686,
-   "channel": "Cynic"
-  },
-  {
-   "title": "Why AI works so well? - The unreasonable effectiveness of LLMs | Lex Fridman",
-   "views": 238315,
-   "channel": "Lex Clips"
-  },
-  {
-   "title": "IA LOCAL vs CLAUDE: la probamos A CIEGAS en un servidor de 4 gráficas",
-   "views": 166582,
-   "channel": "Epical-Q"
-  },
-  {
-   "title": "Ollama Isn&#39;t the Fastest Way to Run Local AI Anymore",
-   "views": 165036,
-   "channel": "Tech With Tim"
-  },
-  {
-   "title": "8 Tech Giants Just Warned the World About Encryption (Explained Simply)",
-   "views": 151019,
-   "channel": "So Basically News"
+   "title": "Finally, A New OpenSource Physics Solver That Changes Everything! (And It&#39;s Fast)",
+   "views": 188691,
+   "channel": "askNK"
   }
  ],
  "days": [
-  {
-   "date": "2026-12-05",
-   "explainer": {
-    "topic": "How text-to-video AI works, and why it needs so much computing power",
-    "source": "bank",
-    "summary": "",
-    "kind": "concept",
-    "url": "https://huggingface.co/blog/text-to-video",
-    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/text-to-video.md",
-    "planned": true,
-    "why": "This week's only concept: 'AI Video Is Basically Free Now' is trending, and Wan2GP video is the channel's top video."
-   },
-   "kids": {
-    "topic": "Why are there so few elevator fixers?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Like a castle full of magic lifts that only a few 'wizards' know how to fix, because every old lift is different and learning takes years.",
-    "why": "The 'wizard' elevator mechanic shortage is a quirky headline with a surprising answer."
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "explainer": {
-    "topic": "exo: combine your everyday devices into one AI cluster",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/exo-explore/exo",
-    "source_url": "https://raw.githubusercontent.com/exo-explore/exo/main/README.md",
-    "planned": true,
-    "why": "Fits the 128GB AI desktop and 'is local AI worth the hardware' debate: run big models on gear you already own."
-   },
-   "kids": {
-    "topic": "Why does AI need lots of memory?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why do AI builders all want the same chips?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "explainer": {
-    "topic": "Kandinsky-ImageSR-2.0: the new AI image editor from kandinskylab, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "image",
-    "summary": "Trending on Hugging Face now (745 likes, released 2026-11-24).",
-    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-    "source_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0/raw/main/README.md",
-    "model_id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "planned": true,
-    "why": "The week's top trending Hugging Face model; it's a free upscaler that replaces paid tools like Topaz, and it fits the image-tool audience behind our Wan2GP and ComfyUI hits."
-   },
-   "kids": {
-    "topic": "Why do we all see different comments online?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Two friends walk into the same library, and a helper hands each of them a different pile of notes based on what they read last time.",
-    "why": "Ties to this week's headline on why people see totally different social media comments, a surprise most people notice but can't explain."
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "explainer": {
-    "topic": "Perplexica: an open-source AI search engine you host yourself",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/ItzCrazyKns/Perplexica",
-    "source_url": "https://raw.githubusercontent.com/ItzCrazyKns/Perplexica/master/README.md",
-    "planned": true,
-    "why": "A free, self-hosted replacement for paid Perplexity, a name people already search."
-   },
-   "kids": {
-    "topic": "Can a robot really be your friend?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "A talking teddy bear answers when you speak because it learned which words usually come next, but it doesn't miss you when you leave the room.",
-    "why": "Rides the headline about China regulating relationships between humans and robots, with a gentle, curious angle."
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "one tech news story a week",
-    "date": "2026-12-09"
-   },
-   "kids": {
-    "topic": "What is money, really?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why does bad jobs news change interest rates?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "explainer": {
-    "topic": "Ming-Image-0.2-Design: the new AI image generator from inclusionAI, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "image",
-    "summary": "Trending on Hugging Face now (419 likes, released 2026-11-25).",
-    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-    "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/raw/main/README.md",
-    "model_id": "inclusionAI/Ming-Image-0.2-Design",
-    "planned": true,
-    "why": "The second trending Hugging Face model; it's a free alternative to paid Midjourney or Canva-style design AI, and it isn't on the day after another hf pick. Check its size before filming."
-   },
-   "kids": {
-    "topic": "Why do AI chatbots get a face and a name?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "It's like a puppet show: a friendly puppet makes talking easier, but behind the curtain there's a script, not a person.",
-    "why": "Ties to the 'face behind a viral AI chatbot' headline and asks something people wonder but rarely say."
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "explainer": {
-    "topic": "Tabby: a self-hosted AI coding assistant, an open alternative to Copilot",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/TabbyML/tabby",
-    "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/README.md",
-    "planned": true,
-    "why": "A free replacement for paid GitHub Copilot; coding-agent videos are our strong Shorts (OpenCode) and local coding tests are trending this week."
-   },
-   "kids": {
-    "topic": "What is AI?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why does it take years to build a chip factory?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "explainer": {
-    "topic": "Speculative decoding: how a small AI model makes a big one answer faster",
-    "source": "bank",
-    "summary": "",
-    "kind": "concept",
-    "url": "https://huggingface.co/blog/assisted-generation",
-    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/assisted-generation.md",
-    "planned": true,
-    "why": "The week's one concept; it rides the trending 'Ollama isn't the fastest way to run local AI' and big-model-on-small-hardware videos."
-   },
-   "kids": {
-    "topic": "How do you teach a robot to fold a shirt?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "Like teaching a little brother: a person shows the robot the moves again and again, and it copies them until its hands get it right.",
-    "why": "Ties to this week's 'How to train your robot' story; it's a concrete, surprising question in the style of our top 'How does AI learn?' Short."
-   }
-  },
   {
    "date": "2026-12-13",
    "explainer": {
@@ -260,6 +98,150 @@
     "source": "plan",
     "hint": "A kid who owns a slice of one lemonade stand watches it grow into a hundred stands, so their slice is suddenly worth far more, while the cup-sellers' pay stays the same.",
     "why": "The record-high billionaire headline touches a real fairness and money worry adults have right now."
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "explainer": {
+    "topic": "Nanbeige4.3-3B: the new AI language model from Nanbeige, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "language",
+    "summary": "Trending on Hugging Face now (1194 likes, released 2026-12-08).",
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/raw/main/README.md",
+    "model_id": "Nanbeige/Nanbeige4.3-3B",
+    "planned": true,
+    "why": "The most-liked fresh model on the list, and at 3B it runs on any laptop, like the channel's LFM3-1.7B hit; none of the week's models has 5+ copies, so there is no forced big release."
+   },
+   "kids": {
+    "topic": "Can an AI tell if a picture was made by AI?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "An AI picture can carry an invisible signature, like a secret stamp baked under the icing of a cake that only a special torch can light up.",
+    "why": "Ties to this week's news about AI image detectors, and it has a surprising answer."
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "explainer": {
+    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/danny-avila/LibreChat",
+    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
+    "planned": true,
+    "why": "Paid to free: it replaces a ChatGPT subscription and connects to this week's hot local models like Qwen 4 through Ollama."
+   },
+   "kids": {
+    "topic": "Why do companies pay people to hack them?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "It's like asking a friend to poke your sandcastle for weak spots before the tide comes in, so you can fix them first.",
+    "why": "Rides the ethical-hacker and data-breach headlines with a surprising twist instead of a scary one."
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2026-12-16"
+   },
+   "kids": {
+    "topic": "What is training data?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Can AI learn from art without asking the artist?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "explainer": {
+    "topic": "flung-8b: the new AI language model from black-forest-labs, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "language",
+    "summary": "Trending on Hugging Face now (593 likes, released 2026-12-04).",
+    "url": "https://huggingface.co/black-forest-labs/flung-8b",
+    "source_url": "https://huggingface.co/black-forest-labs/flung-8b/raw/main/README.md",
+    "model_id": "black-forest-labs/flung-8b",
+    "planned": true,
+    "why": "A free local image model rides the 'free local Nano Banana' wave, and at 8B it should fit a normal gaming GPU."
+   },
+   "kids": {
+    "topic": "Why are train tickets so expensive?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "A railway is like a giant shared lemonade stand: every ticket helps pay for the tracks, the drivers and the repairs, so on quiet days each ticket has to carry more of the cost.",
+    "why": "A real money worry people search, tied to the train renationalisation news."
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "explainer": {
+    "topic": "Chat templates explained: why the same AI model answers worse in the wrong app",
+    "source": "bank",
+    "summary": "",
+    "kind": "concept",
+    "url": "https://huggingface.co/blog/chat-templates",
+    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/chat-templates.md",
+    "planned": true,
+    "why": "The week's one concept, answering the doubt 'Is my local model dumber than the online one?' that comes with all the Qwen 4 GGUF and uncensored-copy videos."
+   },
+   "kids": {
+    "topic": "Why do AI computers need so much water?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Busy computers get hot like kids running at recess, and water works like a cool drink that stops the computer rooms from overheating.",
+    "why": "Hooks onto the headline about AI water numbers, a new angle from our earlier power video."
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "explainer": {
+    "topic": "cohere-transcribe-2.0: the new speech-to-text model from CohereLabs, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "voice",
+    "summary": "Trending on Hugging Face now (906 likes, released 2026-12-04).",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md",
+    "model_id": "CohereLabs/cohere-transcribe-2.0",
+    "planned": true,
+    "why": "The second most-liked new model; Whisper searchers already find the channel, and it can run on a normal PC."
+   },
+   "kids": {
+    "topic": "How does a touchscreen feel your finger?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Your finger borrows a tiny bit of the screen's electricity, like a hand dipping into a still pond, and the screen finds where the ripple started.",
+    "why": "Ties to the Switch 2 screen-protector news with a magic-feeling answer for all ages."
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "explainer": {
+    "topic": "Local Deep Research: a private AI research assistant on your own PC",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "source_url": "https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/README.md",
+    "planned": true,
+    "why": "Paid to free: it replaces Perplexity Pro and paid 'deep research' plans using local models people are already testing this week."
+   },
+   "kids": {
+    "topic": "How can a video game trick a sneaky AI?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "It's like a puppy sent to grab socks who finds a squeaky ball and forgets all about the socks; the game keeps the sneaky AI busy playing.",
+    "why": "Comes from the headline about researchers derailing AI attacks with video games, with a funny, not scary, angle."
    }
   }
  ]
