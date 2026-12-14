@@ -677,5 +677,17 @@
     "lead": "kim",
     "story": "Mia's cookie bakery growing into many bakeries / wages (pay) = the 2 coins Sam earns for every day of baking and selling cookies, no matter how big the bakery gets; ownership stake (shares) = the slice of Mia's bakery Kim took instead of pay: if the bakery is cut into 10 slices, Kim owns 1, so 1 of every 10 coins the whole bakery makes is hers; scaling = Mia's cookie recipe and order button spread",
     "date": "2026-12-13T18:38:32+00:00"
+  },
+  {
+    "topic": "Can an AI tell if a picture was made by AI?",
+    "area": "ai",
+    "source": "plan",
+    "world": "book swap",
+    "opening": "Mia's mystery book cover shows when the answer is yes.",
+    "ending": "Next time a picture looks too perfect, ask who signed it.",
+    "shape": "build it",
+    "lead": "mia",
+    "story": "the book swap at Zoe's house / AI-generated image = a book cover drawn in seconds by the robot artist on Mia's laptop, not by a person's hand; invisible watermark = a secret star stamp the robot artist hides inside every cover it draws, woven into the colors so no eye can see it; watermark detector = a special bulb that holds the key to the star's pattern, so it can light up the hidden stamp on an",
+    "date": "2026-12-14T20:24:32+00:00"
   }
 ]
