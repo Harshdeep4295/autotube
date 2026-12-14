@@ -484,5 +484,13 @@
     "timestamp": "2026-12-13T03:34:50.172140",
     "used_at": "2026-12-13T03:34:50.172140",
     "source": "bank"
+  },
+  {
+    "topic": "Nanbeige4.3-3B: the new AI language model from Nanbeige, and can you run it at home?",
+    "normalized_topic": "nanbeige433b the new ai language model f",
+    "timestamp": "2026-12-14T03:33:27.951015",
+    "used_at": "2026-12-14T03:33:27.951015",
+    "source": "trend",
+    "theme": "language"
   }
 ]
