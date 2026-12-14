@@ -492,5 +492,13 @@
     "used_at": "2026-12-14T03:33:27.951015",
     "source": "trend",
     "theme": "language"
+  },
+  {
+    "topic": "cohere-transcribe-2.0: the new speech-to-text model from CohereLabs, and can you run it at home?",
+    "normalized_topic": "coheretranscribe20 the new speechtotext ",
+    "timestamp": "2026-12-14T19:49:18.310779",
+    "used_at": "2026-12-14T19:49:18.310779",
+    "source": "trend",
+    "theme": "voice"
   }
 ]
