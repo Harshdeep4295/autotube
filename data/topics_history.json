@@ -500,5 +500,12 @@
     "used_at": "2026-12-14T19:49:18.310779",
     "source": "trend",
     "theme": "voice"
+  },
+  {
+    "topic": "faster-whisper: transcribe audio up to four times faster for free",
+    "normalized_topic": "fasterwhisper transcribe audio up to fou",
+    "timestamp": "2026-12-15T23:41:55.000708",
+    "used_at": "2026-12-15T23:41:55.000708",
+    "source": "bank"
   }
 ]
