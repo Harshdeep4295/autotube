@@ -81,11 +81,19 @@ def model_theme(m: Dict) -> str:
 
 
 def recent_themes(history: List[Dict], now: Optional[datetime] = None) -> set:
-    """Kinds of model covered by trend videos in the last TREND_THEME_DAYS days."""
+    """Kinds of model or tool (voice, coding, video...) covered in the last TREND_THEME_DAYS days, by
+    trend videos and by tool topics from the bank or the week plan (Cohere Transcribe then faster-whisper
+    were two speech-to-text videos on two days). A tool topic counts only when it names a kind: its
+    catch-all 'language' would block every chat tool. News stories don't count."""
     now = now or datetime.now(timezone.utc)
     out = set()
     for h in history:
-        if h.get("source") != "trend":
+        src = h.get("source")
+        if src == "trend":
+            pass
+        elif src in ("bank", "plan", "week_plan") and theme(str(h.get("topic", ""))) != "language":
+            pass
+        else:
             continue
         try:
             when = datetime.fromisoformat(str(h.get("used_at") or h.get("timestamp")))

@@ -57,7 +57,7 @@ def build(videos: List[Dict], report: Optional[Dict] = None) -> Dict:
             "id": v["id"], "title": title, "subject": subject(title), "track": track(title),
             "short": "#shorts" in title.lower(), "privacy": v.get("privacy", ""),
             "views": s.get("views", 0), "avg_seconds": s.get("avg_seconds"), "pct": s.get("pct"),
-            "subs": s.get("subs", 0),
+            "subs": s.get("subs", 0), "impressions": s.get("impressions"), "ctr": s.get("ctr"),
         })
     return {"built": datetime.now(timezone.utc).isoformat(timespec="minutes"),
             "data_through": ((report or {}).get("youtube") or {}).get("data_through"), "videos": items}
@@ -96,4 +96,18 @@ def summary(db: Dict, n: int = 8) -> str:
             if low:
                 lines.append("  Weakest:")
                 lines += [f"  {v['views']} views, {v['avg_seconds']}s, {v['pct']}% - {v['subject']}" for v in low]
+    lines += click_lines(vids)
     return "\n".join(lines)
+
+
+def click_lines(vids: List[Dict], n: int = 5, min_impressions: int = 300) -> List[str]:
+    """Explainer full videos YouTube showed often, by the share of people who clicked (Shorts are
+    judged on swipes, not clicks, so they are left out)."""
+    seen = [v for v in vids if v.get("track") == "explainer" and not v.get("short")
+            and (v.get("impressions") or 0) >= min_impressions and v.get("ctr") is not None]
+    if len(seen) < 2 * n:
+        return []
+    seen.sort(key=lambda v: -v["ctr"])
+    fmt = lambda v: f"  {v['ctr'] * 100:.1f}% of {v['impressions']} shown - {v['title']}"  # noqa: E731
+    return (["\nexplainer full videos by CLICK RATE (share of people shown it who clicked). Most clicked:"]
+            + [fmt(v) for v in seen[:n]] + ["  Least clicked:"] + [fmt(v) for v in seen[-n:]])

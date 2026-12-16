@@ -175,6 +175,11 @@ SEARCH FIRST: the channel's long-video views come from people searching a tool o
 named "tool" people can install, or an "hf" model that runs on a normal PC; at most one "concept"
 a week. Skip "hf" models over a trillion parameters (nobody can run them at home). A model with 5 or more
 copies is the week's big release: give it the first free day, whatever its kind.
+CLICKS: the CLICK RATE list above shows what makes people click. On this channel a topic with a
+visible result on modest hardware (free AI video on a low-VRAM GPU, a chatbot on your laptop, a 6-8 GB
+GPU) gets 7-12% of viewers to click; privacy alone ("chat with your files offline", "no-telemetry"),
+giant models nobody can run and news get under 1%. Prefer topics whose promise can be said as hardware
+or a result, and in "why" say that promise in a few words.
 DOUBT AND COMPARE: the niche's other big videos ask the doubt people have ("Is running AI locally
 safe?", "Ollama isn't the fastest way", "Can a 16GB laptop run a big model?"). Once a week, pick a tool
 or concept topic that answers one of these doubts, and say which in "why".

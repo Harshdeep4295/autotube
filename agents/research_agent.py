@@ -349,6 +349,11 @@ class ResearchAgent:
         if dup:
             logger.info(f"  – week plan topic is the same as '{dup[1][:50]}' ({dup[0]:.2f}), skipped")
             return None
+        from agents.trend_agent import recent_themes, theme
+        kind = theme(t["topic"])
+        if kind != "language" and kind in recent_themes(history) and not t.get("model_id"):
+            logger.info(f"  – week plan topic is a {kind} video like one this week, skipped: {t['topic'][:60]}")
+            return None
         if t.get("model_id"):
             from agents.trend_agent import covered
             if covered(t["model_id"], history):
@@ -383,7 +388,9 @@ class ResearchAgent:
         titles = channel_titles()
         from agents.topic_judge import same_as
         made = self._made(history)
-        picks = []
+        from agents.trend_agent import recent_themes, theme
+        recent = recent_themes(history) - {"language"}
+        picks, later = [], []
         # named tools first: search for tool names brings most long-video views; concepts get few
         for b in sorted(bank, key=lambda b: b.get("kind", "tool") == "concept"):
             if self._normalize(b["topic"]) in used:
@@ -395,9 +402,15 @@ class ResearchAgent:
             if dup:
                 logger.info(f"  – same as '{dup[1][:50]}' ({dup[0]:.2f}), skipped: {b['topic'][:60]}")
                 continue
+            kind = theme(b["topic"])
+            if kind in recent:   # same kind as a video this week: only if nothing else is left
+                logger.info(f"  – a {kind} video ran this week, later: {b['topic'][:60]}")
+                later.append(bank_topic(b))
+                continue
             picks.append(bank_topic(b))
             if len(picks) == count:
                 break
+        picks += later[:count - len(picks)]
         for p in picks:
             logger.info(f"  ✓ {p['topic'][:70]} (from the topic bank)")
         return picks
