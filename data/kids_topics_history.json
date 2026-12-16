@@ -689,5 +689,17 @@
     "lead": "mia",
     "story": "the book swap at Zoe's house / AI-generated image = a book cover drawn in seconds by the robot artist on Mia's laptop, not by a person's hand; invisible watermark = a secret star stamp the robot artist hides inside every cover it draws, woven into the colors so no eye can see it; watermark detector = a special bulb that holds the key to the star's pattern, so it can light up the hidden stamp on an",
     "date": "2026-12-14T20:24:32+00:00"
+  },
+  {
+    "topic": "Why do companies pay people to hack them?",
+    "area": "tech",
+    "source": "plan",
+    "world": "delivery truck",
+    "opening": "Stay with Leo's truck, and you'll see why it's money well spent.",
+    "ending": "That update nagging your phone? It may be a slip someone just fixed.",
+    "shape": "what if",
+    "lead": "leo",
+    "story": "Leo's delivery truck and its laptop lock / ethical hacker (a hacker paid to break in on purpose) = Zoe, whom Leo pays 2 coins each week to try every trick to open his truck's lock and then show him how she did it; vulnerability (a weak spot in a system) = the secret slip in Leo's lock: press the door switch twice fast and the back door pops open, no key needed; penetration test (a planned, allowed",
+    "date": "2026-12-16T00:02:27+00:00"
   }
 ]
