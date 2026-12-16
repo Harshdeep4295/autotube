@@ -35,8 +35,8 @@ Return JSON:
   "title": "40-60 characters, never more. {title_rule} Not 'Understanding' or 'A guide to'. Specific and honest. No clickbait.",
   "description": "120-180 words for YouTube. What the viewer will learn. No timestamps, no links.",
   "tags": ["10-15 search phrases"],
-  "thumbnail_text": "2-3 words, the core promise, in words the title does NOT use",
-  "thumbnail_subtext": "0-2 words, e.g. FREE, OFFLINE, 2026",
+  "thumbnail_text": "2-3 words naming the hardware it runs on or the result the viewer gets (ZERO GPU, 4 GB RAM, FREE AI VIDEO, ASK YOUR PDFS), in words the title does NOT use; never privacy words (private, offline, no cloud, stays home)",
+  "thumbnail_subtext": "0-2 words, e.g. FREE, OFFLINE, NO CLOUD",
   "thumbnail_icon": "one of: {icons}",
   "short_hook": "the Short's on-screen hook: at most 7 words, ending in a question mark, the most surprising TRUE fact of the video as a question (e.g. 'A 35B model on a 16GB laptop?'), words the title does not use",
   "chapters": [
@@ -131,10 +131,13 @@ HOOK_STYLES = [
 # daily trend check in agents/trend_agent.py).
 TITLE_RULES = {
     "tool": ("SEARCH WORDS FIRST, then the stake after a colon: 'Run <Tool> Locally: <what the viewer gets>', "
-             "e.g. 'Run Tabby Locally: A Free Copilot on Your PC', 'Run Perplexica Locally: Private AI Search', "
-             "'Run BitNet Locally: AI With No GPU at All'. The stake is what the viewer gets, saves or avoids: free "
-             "instead of a paid product it really replaces (name that product only if the tool does the same job), "
-             "private or offline, a small GPU or no GPU. Use the tool's exact name (people search for it)."),
+             "e.g. 'Run GPT4All: Private AI Chatbot on Your Laptop', 'Run Wan2GP: Free AI Video on Low-VRAM GPUs', "
+             "'Run ComfyUI on a 6-8 GB GPU', 'Run BitNet Locally: AI With No GPU at All'. The stake names something "
+             "concrete: the job it does in plain words (make video, ask your PDFs, write code) and the hardware it "
+             "runs on (your laptop, a 6 GB GPU, no GPU). Free instead of a paid product it really replaces is fine "
+             "(name that product only if the tool does the same job). Privacy alone ('Private AI Search', 'Fully "
+             "Offline') is not a stake: on this channel those titles got 0.5-1% clicks against 7-12% for hardware "
+             "and job titles. Use the tool's exact name (people search for it)."),
     "trend": ("SEARCH WORDS FIRST: the new model's plain name (no date stamp) with 'Run … Locally' or 'Can You Run … "
               "at Home?', then the stake. If the source has a MEASURED BY THIS CHANNEL block, put that number in the "
               "stake, e.g. 'Run <Name> Locally: 30B on an 8 GB GPU?'. Otherwise what it means for the viewer's own "
@@ -232,8 +235,11 @@ Write a complete ~{minutes}-minute explainer video script (about {words} words o
 TOPIC: {topic}
 
 {kind_note}TITLE: 40-60 characters, never more. {title_rule} Not 'Understanding' or 'A guide to'. No clickbait.
-THUMBNAIL: thumbnail_text is 2-3 words, the core promise, in words the title does NOT use;
-thumbnail_subtext is 0-2 words; thumbnail_icon is one of: {icons}.
+THUMBNAIL: thumbnail_text is 2-3 words naming the hardware it runs on or the result the viewer gets
+(ZERO GPU, 4 GB RAM, FREE AI VIDEO, ASK YOUR PDFS), in words the title does NOT use. Never privacy words
+there (private, offline, no cloud, stays home): on this channel those thumbnails get 0.5-1% of viewers to click,
+hardware and result thumbnails 7-12%. Privacy may go in thumbnail_subtext (0-2 words, e.g. OFFLINE, NO CLOUD);
+thumbnail_icon is one of: {icons}.
 SHORT HOOK: short_hook is the Short's on-screen hook: at most 7 words, ending in a question mark, the most surprising TRUE fact of the video as a question (e.g. 'A 35B model on a 16GB laptop?'), words the title does not use; it must be backed by the SOURCE.
 DESCRIPTION: 120-180 words for YouTube, what the viewer will learn, no timestamps or links.
 TAGS: 10-15 search phrases a real person would type.

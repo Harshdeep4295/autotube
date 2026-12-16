@@ -17,6 +17,13 @@ def content_words(text: str) -> List[str]:
     return [w for w in re.findall(r"[a-z0-9']+", str(text).lower()) if w not in STOP and len(w) > 1]
 
 
+# Channel click-rate data (Sep-Dec 2026): thumbnails selling privacy ("DATA STAYS HOME", "CODE STAYS
+# HOME", "NO CLOUD") got 0.5-1% of viewers to click; ones naming the hardware or the result ("ZERO GPU",
+# "HD VIDEO ANYWHERE") got 7-12%. Privacy may be the small subtext, never the thumbnail's big words.
+PRIVACY_THUMB = re.compile(r"\b(stays? (home|local|yours|private)|no cloud|private|privacy|offline|telemetry|"
+                           r"your data|data stays|no tracking|no spying)\b", re.I)
+
+
 def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORDS, kind: str = "") -> List[str]:
     out = []
     if len(title) > TITLE_MAX:
@@ -24,6 +31,9 @@ def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORD
     n = len(str(thumb).split())
     if n > thumb_words:
         out.append(f"thumbnail_text has {n} words; the limit is {thumb_words}")
+    if kind and PRIVACY_THUMB.search(str(thumb)):
+        out.append(f"thumbnail_text '{thumb}' sells privacy, which few people click; name the hardware or the "
+                   "result instead (ZERO GPU, 4 GB RAM, FREE AI VIDEO, ASK YOUR PDFS) and put privacy in the subtext")
     shared = sorted(set(content_words(title)) & set(content_words(thumb)))
     if len(shared) >= 2:
         out.append(f"thumbnail_text repeats the title ({', '.join(shared)}); use different words for the same promise")
