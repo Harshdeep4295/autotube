@@ -701,5 +701,17 @@
     "lead": "leo",
     "story": "Leo's delivery truck and its laptop lock / ethical hacker (a hacker paid to break in on purpose) = Zoe, whom Leo pays 2 coins each week to try every trick to open his truck's lock and then show him how she did it; vulnerability (a weak spot in a system) = the secret slip in Leo's lock: press the door switch twice fast and the back door pops open, no key needed; penetration test (a planned, allowed",
     "date": "2026-12-16T00:02:27+00:00"
+  },
+  {
+    "topic": "What is training data?",
+    "area": "ai",
+    "source": "bank",
+    "world": "apple tree",
+    "opening": "Zoe's grumpy robot and its sour apples will make it click for you.",
+    "ending": "A robot can only be as good as the apples you show it.",
+    "shape": "problem and fix",
+    "lead": "zoe",
+    "story": "Zoe's apple tree and her new picking robot / training data = the hundred apples Zoe shows her robot before it ever picks alone: big, small, red, green, spotted and smooth, so it can learn what a ready apple looks like; labels = the jar each example apple goes into, one marked READY and one marked NOT YET, so the robot knows the right answer for every apple it studies; model (what the AI learned) =",
+    "date": "2026-12-16T15:03:05+00:00"
   }
 ]
