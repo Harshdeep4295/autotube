@@ -507,5 +507,13 @@
     "timestamp": "2026-12-15T23:41:55.000708",
     "used_at": "2026-12-15T23:41:55.000708",
     "source": "bank"
+  },
+  {
+    "topic": "flung-8b: the new AI language model from black-forest-labs, and can you run it at home?",
+    "normalized_topic": "flung8b the new ai language model from b",
+    "timestamp": "2026-12-17T03:39:34.083339",
+    "used_at": "2026-12-17T03:39:34.083339",
+    "source": "trend",
+    "theme": "language"
   }
 ]
