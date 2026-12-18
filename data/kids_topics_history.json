@@ -713,5 +713,17 @@
     "lead": "zoe",
     "story": "Zoe's apple tree and her new picking robot / training data = the hundred apples Zoe shows her robot before it ever picks alone: big, small, red, green, spotted and smooth, so it can learn what a ready apple looks like; labels = the jar each example apple goes into, one marked READY and one marked NOT YET, so the robot knows the right answer for every apple it studies; model (what the AI learned) =",
     "date": "2026-12-16T15:03:05+00:00"
+  },
+  {
+    "topic": "Why do AI computers need so much water?",
+    "area": "ai",
+    "source": "plan",
+    "world": "rocket club",
+    "opening": "By the end, you'll know where Sam's missing water went.",
+    "ending": "Somewhere, a roof tray just lost a little water.",
+    "shape": "mystery",
+    "lead": "sam",
+    "story": "the rocket club's mission server / data center (AI server room) = the back room of the rocket club, where a tall server runs the AI that answers everyone's launch questions all day; heat from computer chips = the warmth the server's chips give off as they do millions of tiny sums for every answer, getting hotter the busier the AI gets; liquid cooling = thin water pipes that run past the hot chips,",
+    "date": "2026-12-18T03:56:18+00:00"
   }
 ]
