@@ -515,5 +515,12 @@
     "used_at": "2026-12-17T03:39:34.083339",
     "source": "trend",
     "theme": "language"
+  },
+  {
+    "topic": "Chat templates explained: why the same AI model answers worse in the wrong app",
+    "normalized_topic": "chat templates explained why the same ai",
+    "timestamp": "2026-12-18T03:33:33.156757",
+    "used_at": "2026-12-18T03:33:33.156757",
+    "source": "bank"
   }
 ]
