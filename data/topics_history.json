@@ -522,5 +522,13 @@
     "timestamp": "2026-12-18T03:33:33.156757",
     "used_at": "2026-12-18T03:33:33.156757",
     "source": "bank"
+  },
+  {
+    "topic": "NemoChonk-Nano-95B-A7B-Preview: the new AI model that reads images and text from mistralai, and can you run it at home?",
+    "normalized_topic": "nemochonknano95ba7bpreview the new ai mo",
+    "timestamp": "2026-12-19T03:40:02.141353",
+    "used_at": "2026-12-19T03:40:02.141353",
+    "source": "trend",
+    "theme": "vision"
   }
 ]
