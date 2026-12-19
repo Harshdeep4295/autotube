@@ -725,5 +725,17 @@
     "lead": "sam",
     "story": "the rocket club's mission server / data center (AI server room) = the back room of the rocket club, where a tall server runs the AI that answers everyone's launch questions all day; heat from computer chips = the warmth the server's chips give off as they do millions of tiny sums for every answer, getting hotter the busier the AI gets; liquid cooling = thin water pipes that run past the hot chips,",
     "date": "2026-12-18T03:56:18+00:00"
+  },
+  {
+    "topic": "How does a touchscreen feel your finger?",
+    "area": "tech",
+    "source": "plan",
+    "world": "robot workshop",
+    "opening": "One robot race explains the glass you tap all day.",
+    "ending": "Every swipe today, your fingertip briefly becomes part of the screen.",
+    "shape": "race",
+    "lead": "ava",
+    "story": "Zoe's robot workshop, steering a robot through a maze / capacitive touchscreen (the kind on phones) = the new phone panel Ava uses to steer the robot, which feels her finger with a light touch and no push at all; electrode grid holding a small electric charge = a hidden net of thin wires under the glass, rows one way and columns the other, each holding a tiny, calm bit of battery electricity; your",
+    "date": "2026-12-19T03:57:02+00:00"
   }
 ]
