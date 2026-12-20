@@ -737,5 +737,17 @@
     "lead": "ava",
     "story": "Zoe's robot workshop, steering a robot through a maze / capacitive touchscreen (the kind on phones) = the new phone panel Ava uses to steer the robot, which feels her finger with a light touch and no push at all; electrode grid holding a small electric charge = a hidden net of thin wires under the glass, rows one way and columns the other, each holding a tiny, calm bit of battery electricity; your",
     "date": "2026-12-19T03:57:02+00:00"
+  },
+  {
+    "topic": "How can a video game trick a sneaky AI?",
+    "area": "ai",
+    "source": "plan",
+    "world": "letters to grandma",
+    "opening": "Follow Grandma's vanishing letters, and it will all make sense.",
+    "ending": "The easiest prize to grab is sometimes the one built to catch.",
+    "shape": "build it",
+    "lead": "raj",
+    "story": "letters sent to Grandma's house / AI bot (an AI program sent to do a job on its own) = the sneaky robot a stranger sends at night to grab the letters from Grandma's mailbox; it chases whatever looks most like its goal; honeypot (a fake target that looks like the real prize) = the shiny second mailbox Raj builds by the gate, signed GRANDMA, closer and easier to open than the real one; tarpit / endl",
+    "date": "2026-12-20T03:57:40+00:00"
   }
 ]
