@@ -530,5 +530,12 @@
     "used_at": "2026-12-19T03:40:02.141353",
     "source": "trend",
     "theme": "vision"
+  },
+  {
+    "topic": "Local Deep Research: a private AI research assistant on your own PC",
+    "normalized_topic": "local deep research a private ai researc",
+    "timestamp": "2026-12-20T03:33:05.953361",
+    "used_at": "2026-12-20T03:33:05.953361",
+    "source": "bank"
   }
 ]
