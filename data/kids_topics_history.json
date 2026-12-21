@@ -749,5 +749,17 @@
     "lead": "raj",
     "story": "letters sent to Grandma's house / AI bot (an AI program sent to do a job on its own) = the sneaky robot a stranger sends at night to grab the letters from Grandma's mailbox; it chases whatever looks most like its goal; honeypot (a fake target that looks like the real prize) = the shiny second mailbox Raj builds by the gate, signed GRANDMA, closer and easier to open than the real one; tarpit / endl",
     "date": "2026-12-20T03:57:40+00:00"
+  },
+  {
+    "topic": "Can AI make a whole video game by itself?",
+    "area": "ai",
+    "source": "plan",
+    "world": "toy shop",
+    "opening": "Kim's robot tries it, and you get to judge the result.",
+    "ending": "The next game that hooks you? A person chose that goal on purpose.",
+    "shape": "what if",
+    "lead": "kim",
+    "story": "Leo's toy shop selling Kim's laptop games / generative AI = the robot helper at Kim's laptop that can draw any game piece you ask for, a coin, a star, a door, in seconds; game assets = the pieces a game is built from: the shiny coins, the stars, the doors and the puzzle blocks the robot draws; game design = Kim's job: choosing the goal, the rules, and why reaching that goal feels fun, like 'find t",
+    "date": "2026-12-21T03:55:48+00:00"
   }
 ]
