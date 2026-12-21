@@ -537,5 +537,13 @@
     "timestamp": "2026-12-20T03:33:05.953361",
     "used_at": "2026-12-20T03:33:05.953361",
     "source": "bank"
+  },
+  {
+    "topic": "Ideogram-4.6-dev-Comfy: the new AI image editor from ideogram-ai, and can you run it at home?",
+    "normalized_topic": "ideogram46devcomfy the new ai image edit",
+    "timestamp": "2026-12-21T03:33:31.842990",
+    "used_at": "2026-12-21T03:33:31.842990",
+    "source": "trend",
+    "theme": "image"
   }
 ]
