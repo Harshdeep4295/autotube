@@ -761,5 +761,17 @@
     "lead": "kim",
     "story": "Leo's toy shop selling Kim's laptop games / generative AI = the robot helper at Kim's laptop that can draw any game piece you ask for, a coin, a star, a door, in seconds; game assets = the pieces a game is built from: the shiny coins, the stars, the doors and the puzzle blocks the robot draws; game design = Kim's job: choosing the goal, the rules, and why reaching that goal feels fun, like 'find t",
     "date": "2026-12-21T03:55:48+00:00"
+  },
+  {
+    "topic": "Why do banks pay interest?",
+    "area": "finance",
+    "source": "bank",
+    "world": "piggy bank",
+    "opening": "Follow Mia's 10 coins, and you'll see who pays the extra.",
+    "ending": "It's your share of what borrowers pay.",
+    "shape": "problem and fix",
+    "lead": "mia",
+    "story": "the piggy bank in Leo's house / deposit (money you put in a bank) = the 10 coins Mia moves out of the piggy bank at Leo's house and hands to the bank to look after; loan (money borrowed and paid back later) = the 10 coins the bank lends Sam so he can buy seeds for his apple trees now, and pay back after the harvest; interest (the extra paid for using someone else's money) = the 2 extra coins Sam p",
+    "date": "2026-12-22T03:56:27+00:00"
   }
 ]
