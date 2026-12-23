@@ -167,13 +167,13 @@ RULES
 Explainer: pick each day's topic by ref: "bank:N", "hf:<model id>" from the lists above, or
 "repo:<owner>/<name>" for an open-source tool on GitHub that this week's YouTube list shows people
 want and the bank lacks (only repos you are sure exist; give the topic in the bank's style,
-"<Tool>: <what you can do with it>"). At most 3 "hf" days, never two in a row. Alternate tool and
-concept topics on the other days. Prefer topics close to what is getting views this week and to
+"<Tool>: <what you can do with it>"). At most 3 "hf" days, never two in a row. Use tool topics on the
+other days. Prefer topics close to what is getting views this week and to
 the channel's own best videos.
 SEARCH FIRST: the channel's long-video views come from people searching a tool or model by name
 (wan2gp, ollama, comfyui, gpt4all); concept videos get few views. So on non-story days prefer a
-named "tool" people can install, or an "hf" model that runs on a normal PC; at most one "concept"
-a week. Skip "hf" models over a trillion parameters (nobody can run them at home). A model with 5 or more
+named "tool" people can install, or an "hf" model that runs on a normal PC. Never pick a "concept"
+topic: on this channel they get almost no views (Chat Templates: 1 view in 5 days). Skip "hf" models over a trillion parameters (nobody can run them at home). A model with 5 or more
 copies is the week's big release: give it the first free day, whatever its kind.
 CLICKS: the CLICK RATE list above shows what makes people click. On this channel a topic with a
 visible result on modest hardware (free AI video on a low-VRAM GPU, a chatbot on your laptop, a 6-8 GB
@@ -268,11 +268,14 @@ def build_plan(dates: List[str], raw: Dict, ctx: Dict) -> List[Dict]:
         if pick:
             ex = resolve(pick, bank, models)
             why = check.explainer_ok(ex) if ex else "unknown ref or repo"
+            if not why and ex.get("kind") == "concept":
+                why = "concept topics get almost no views"
             if why:
                 note = f"Claude's pick {pick.get('ref')} rejected: {why}"
                 ex = None
         if ex is None:
-            for b in sorted(spare_bank, key=lambda b: b["kind"] == "concept"):   # tools first
+            # tools first; a concept only when no tool is left
+            for b in sorted(spare_bank, key=lambda b: b["kind"] == "concept"):
                 t = bank_topic(b["entry"])
                 if not check.explainer_ok(t):
                     ex = t
@@ -313,6 +316,19 @@ def keep_other_days(days: List[Dict], today: str) -> List[Dict]:
     new = {d["date"] for d in days}
     kept = [d for d in load().get("days", []) if d.get("date", "") >= today and d["date"] not in new]
     return sorted(kept + days, key=lambda d: d["date"])
+
+
+def take_kept_days(check: "Checker", dates: List[str], today: str) -> None:
+    """Days of the current plan that stay (not replanned, not made yet) count as taken, so a new pick
+    never repeats one of them (Local Deep Research was planned for Dec 20 and again for Dec 26)."""
+    from agents.week_plan import load
+    for d in load().get("days", []):
+        if d.get("date", "") >= today and d["date"] not in dates:
+            ex, kid = d.get("explainer") or {}, d.get("kids") or {}
+            if ex.get("topic") and not ex.get("slot"):
+                check.take_explainer(ex)
+            if kid.get("topic"):
+                check.take_kids(kid["topic"])
 
 
 def start_date(text: str, today: Optional[date] = None) -> date:
@@ -380,6 +396,7 @@ def main() -> int:
     except Exception:  # noqa: BLE001
         heads = []
     check = Checker(explainer_history, ex_subjects, titles, kids_history, kids_subjects)
+    take_kept_days(check, dates, datetime.now(timezone.utc).date().isoformat())
 
     # 4. picks
     raw, writer = {}, "topic banks"

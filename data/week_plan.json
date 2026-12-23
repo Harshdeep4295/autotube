@@ -205,14 +205,14 @@
   {
    "date": "2026-12-25",
    "explainer": {
-    "topic": "LoRA explained: how to teach an AI model new tricks cheaply",
+    "topic": "llmfit: find out which AI models your own PC can really run",
     "source": "bank",
     "summary": "",
-    "kind": "concept",
-    "url": "https://huggingface.co/blog/lora",
-    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/lora.md",
+    "kind": "tool",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "source_url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md",
     "planned": true,
-    "why": "This is the week's one concept; 'Here's how to actually train one' is trending, and LoRA promises teaching a model on one home GPU."
+    "why": "Answers 'what can my 16 GB PC run?', the hook that won for NemoChonk ('Not on 16 GB', 199 views in 4 days); set by hand, replaces LoRA (concept)."
    },
    "kids": {
     "topic": "How do game characters decide what to do?",
@@ -225,14 +225,14 @@
   {
    "date": "2026-12-26",
    "explainer": {
-    "topic": "Local Deep Research: a private AI research assistant on your own PC",
+    "topic": "Fish Speech: clone a voice with free local AI",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/LearningCircuit/local-deep-research",
-    "source_url": "https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/README.md",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "source_url": "https://raw.githubusercontent.com/fishaudio/fish-speech/main/README.md",
     "planned": true,
-    "why": "It is a free replacement for Perplexity and paid ChatGPT deep research, giving you cited reports from a local model."
+    "why": "Free instead of paid voice cloning, runs on a consumer GPU; set by hand, the plan repeated Local Deep Research."
    },
    "kids": {
     "topic": "Why are things so cheap right after Christmas?",
@@ -245,14 +245,14 @@
   {
    "date": "2026-12-27",
    "explainer": {
-    "topic": "vLLM explained: how to serve an open AI model fast",
+    "topic": "WebLLM: run an AI chatbot inside your web browser, no install",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/vllm-project/vllm",
-    "source_url": "https://raw.githubusercontent.com/vllm-project/vllm/main/README.md",
+    "url": "https://github.com/mlc-ai/web-llm",
+    "source_url": "https://raw.githubusercontent.com/mlc-ai/web-llm/main/README.md",
     "planned": true,
-    "why": "This answers the doubt 'Ollama isn't the fastest way': the same GPU gives many more answers per second."
+    "why": "A chatbot on a normal PC with nothing to install, a visible result; set by hand, replaces vLLM (server tool)."
    },
    "kids": {
     "topic": "How can AI make a song?",

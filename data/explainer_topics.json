@@ -486,6 +486,11 @@
    "url": "https://huggingface.co/blog/optimize-llm",
    "source_url": "https://raw.githubusercontent.com/huggingface/blog/main/optimize-llm.md",
    "kind": "concept"
+  },
+  {
+   "topic": "llmfit: find out which AI models your own PC can really run",
+   "repo": "AlexsJones/llmfit",
+   "branch": "main"
   }
  ]
 }

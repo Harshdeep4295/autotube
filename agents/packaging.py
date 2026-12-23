@@ -24,6 +24,13 @@ PRIVACY_THUMB = re.compile(r"\b(stays? (home|local|yours|private)|no cloud|priva
                            r"your data|data stays|no tracking|no spying)\b", re.I)
 
 
+# "Can You Run X at Home?" titles: the ones that answer with hardware got clicks ("Not on 16 GB": 3.6%,
+# 199 views in 4 days); "The Honest Answer" got 10 views. The answer must be the hardware.
+CAN_RUN = re.compile(r"\bcan (you|your (pc|laptop|computer|gpu|mac))\b.{0,40}?\brun\b", re.I)
+HARDWARE = re.compile(r"\b\d+(\.\d+)?\s?(gb|tb)\b|\b(no|zero|one|1|a single|any|your) (gpu|graphics card|cpu)s?\b|"
+                      r"\b(cpu|gpu|laptop|phone|mac|raspberry pi|data cent(er|re)|server)s?\b", re.I)
+
+
 def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORDS, kind: str = "") -> List[str]:
     out = []
     if len(title) > TITLE_MAX:
@@ -34,6 +41,9 @@ def packaging_problems(title: str, thumb: str, thumb_words: int = THUMB_MAX_WORD
     if kind and PRIVACY_THUMB.search(str(thumb)):
         out.append(f"thumbnail_text '{thumb}' sells privacy, which few people click; name the hardware or the "
                    "result instead (ZERO GPU, 4 GB RAM, FREE AI VIDEO, ASK YOUR PDFS) and put privacy in the subtext")
+    if kind and (m := CAN_RUN.search(str(title))) and not HARDWARE.search(str(title)[m.end():]):
+        out.append(f"the title '{title}' asks 'can you run it' but names no hardware; end it "
+                   "with the answer the source supports, e.g. 'Not on 16 GB', 'Yes, on an 8 GB GPU', 'Only on a Data Center GPU', never 'The Honest Answer' or 'What It Can Do'")
     shared = sorted(set(content_words(title)) & set(content_words(thumb)))
     if len(shared) >= 2:
         out.append(f"thumbnail_text repeats the title ({', '.join(shared)}); use different words for the same promise")

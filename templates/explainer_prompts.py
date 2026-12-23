@@ -142,7 +142,10 @@ TITLE_RULES = {
               "at Home?', then the stake. If the source has a MEASURED BY THIS CHANNEL block, put that number in the "
               "stake, e.g. 'Run <Name> Locally: 30B on an 8 GB GPU?'. Otherwise what it means for the viewer's own "
               "computer, e.g. 'Run <Name> Locally: <what it does>, Free on Your PC'. A giant model is a 'Can You "
-              "Run <Name> at Home?' video. Never claim a number the source does not give."),
+              "Run <Name> at Home?' video, and the title ends with the hardware answer, e.g. 'Can You Run "
+              "<Name> at Home? Not on 16 GB' or '… Yes, on an 8 GB GPU' or '… Only on Data Center GPUs' (on this "
+              "channel that shape got 199 views in 4 days; '… The Honest Answer' got 10). Never a vague ending "
+              "('The Honest Answer', 'What It Can Do'). Never claim a number the source does not give."),
     "concept": ("Names the idea and promises the understanding, e.g. 'Mixture of Experts: Why Huge AI Models "
                 "Run Fast' or 'How AI Picks Its Next Word'."),
     "story": ("Names what happened in plain words and the question it raises, e.g. 'Why a Rocket Failure Just "
