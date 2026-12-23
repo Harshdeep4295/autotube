@@ -552,5 +552,12 @@
     "timestamp": "2026-12-22T03:39:29.541859",
     "used_at": "2026-12-22T03:39:29.541859",
     "source": "bank"
+  },
+  {
+    "topic": "SpaceX recovers an entire Starship, booster and ship, for the first time: how does a giant rocket land itself, and why does full reuse matter for cheaper spaceflight?",
+    "normalized_topic": "spacex recovers an entire starship boost",
+    "timestamp": "2026-12-23T03:38:02.633279",
+    "used_at": "2026-12-23T03:38:02.633279",
+    "source": "story"
   }
 ]
