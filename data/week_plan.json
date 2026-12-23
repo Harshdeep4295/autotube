@@ -205,14 +205,14 @@
   {
    "date": "2026-12-25",
    "explainer": {
-    "topic": "llmfit: find out which AI models your own PC can really run",
+    "topic": "llamafile: a whole AI model in one file that runs anywhere",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/AlexsJones/llmfit",
-    "source_url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md",
+    "url": "https://github.com/Mozilla-Ocho/llamafile",
+    "source_url": "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/README.md",
     "planned": true,
-    "why": "Answers 'what can my 16 GB PC run?', the hook that won for NemoChonk ('Not on 16 GB', 199 views in 4 days); set by hand, replaces LoRA (concept)."
+    "why": "Run an AI model from one file on a normal PC, nothing to install; set by hand because llmfit went out early (Dec 23, 19:00 UTC)."
    },
    "kids": {
     "topic": "How do game characters decide what to do?",

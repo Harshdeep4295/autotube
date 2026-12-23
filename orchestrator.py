@@ -95,7 +95,9 @@ class Orchestrator:
             info = requests.get(f"https://huggingface.co/api/models/{model_id}", timeout=30).json()
             topics = [to_topic(info)]
         elif topic_override:
-            topics = [{"topic": topic_override, "source": "manual_override", "url": ""}]
+            from agents.research_agent import bank_entry, bank_topic
+            entry = bank_entry(topic_override)   # a topic-bank topic keeps its source (README / article)
+            topics = [bank_topic(entry) if entry else {"topic": topic_override, "source": "manual_override", "url": ""}]
         else:
             self.logger.info("Step 1/5: Researching topics…")
             topics = self.research.get_topics(count, record=False)

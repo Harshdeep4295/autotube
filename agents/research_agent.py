@@ -62,6 +62,17 @@ def bank_topic(b: Dict, source: str = "bank") -> Dict:
     }
 
 
+def bank_entry(topic: str) -> Optional[Dict]:
+    """The topic-bank entry with exactly this topic text (case and spacing ignored), or None."""
+    try:
+        with open(config.EXPLAINER_TOPICS_FILE) as f:
+            bank = json.load(f).get("topics", [])
+    except (OSError, json.JSONDecodeError):
+        return None
+    key = " ".join(topic.lower().split())
+    return next((b for b in bank if " ".join(b["topic"].lower().split()) == key), None)
+
+
 class ResearchAgent:
     """Discovers trending topics from free sources with composite scoring."""
 
