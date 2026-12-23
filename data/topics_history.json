@@ -559,5 +559,12 @@
     "timestamp": "2026-12-23T03:38:02.633279",
     "used_at": "2026-12-23T03:38:02.633279",
     "source": "story"
+  },
+  {
+    "topic": "llmfit: find out which AI models your own PC can really run",
+    "normalized_topic": "llmfit find out which ai models your own",
+    "timestamp": "2026-12-23T08:05:23.612387",
+    "used_at": "2026-12-23T08:05:23.612387",
+    "source": "bank"
   }
 ]
