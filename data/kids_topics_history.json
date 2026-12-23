@@ -773,5 +773,17 @@
     "lead": "mia",
     "story": "the piggy bank in Leo's house / deposit (money you put in a bank) = the 10 coins Mia moves out of the piggy bank at Leo's house and hands to the bank to look after; loan (money borrowed and paid back later) = the 10 coins the bank lends Sam so he can buy seeds for his apple trees now, and pay back after the harvest; interest (the extra paid for using someone else's money) = the 2 extra coins Sam p",
     "date": "2026-12-22T03:56:27+00:00"
+  },
+  {
+    "topic": "How does an app know what keeps you watching?",
+    "area": "ai",
+    "source": "plan",
+    "world": "book swap",
+    "opening": "Leo's quick visits last till bedtime, and the same trick works on you.",
+    "ending": "Every minute you gave the last one helped choose it.",
+    "shape": "mystery",
+    "lead": "leo",
+    "story": "the book swap at Zoe's house / engagement data (watch time) = the laptop by the BOOKS shelf quietly noting every book Leo picks up, and how long he keeps reading before he puts it down; recommendation algorithm = the set of steps the laptop follows to pick which books go in the front box: find what held Leo longest, add what similar readers also loved, and put those first; feedback loop = every ex",
+    "date": "2026-12-23T03:55:08+00:00"
   }
 ]
