@@ -50,3 +50,10 @@ def test_planner_rejects_concepts_and_counts_kept_days(monkeypatch):
                         {"checker": c, "bank": bank, "models": [], "areas": ["ai"], "kids_bank": []})
     assert days[0]["explainer"]["topic"] == "Piper: offline voice"
     assert "concept" in days[0]["explainer"]["why"]
+
+
+def test_a_forced_bank_topic_keeps_its_source():
+    from agents.research_agent import bank_entry, bank_topic
+    e = bank_entry("llmfit:  find out which AI models your own PC can REALLY run")
+    assert e and bank_topic(e)["source_url"].endswith("AlexsJones/llmfit/main/README.md")
+    assert bank_entry("something not in the bank") is None
