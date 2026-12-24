@@ -566,5 +566,12 @@
     "timestamp": "2026-12-23T08:05:23.612387",
     "used_at": "2026-12-23T08:05:23.612387",
     "source": "bank"
+  },
+  {
+    "topic": "BitNet: run a 1-bit AI model on your CPU, no GPU needed",
+    "normalized_topic": "bitnet run a 1bit ai model on your cpu n",
+    "timestamp": "2026-12-24T03:45:39.597060",
+    "used_at": "2026-12-24T03:45:39.597060",
+    "source": "bank"
   }
 ]
