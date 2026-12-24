@@ -785,5 +785,17 @@
     "lead": "leo",
     "story": "the book swap at Zoe's house / engagement data (watch time) = the laptop by the BOOKS shelf quietly noting every book Leo picks up, and how long he keeps reading before he puts it down; recommendation algorithm = the set of steps the laptop follows to pick which books go in the front box: find what held Leo longest, add what similar readers also loved, and put those first; feedback loop = every ex",
     "date": "2026-12-23T03:55:08+00:00"
+  },
+  {
+    "topic": "How can a TV cheat on a test?",
+    "area": "tech",
+    "source": "plan",
+    "world": "delivery truck",
+    "opening": "A sneaky delivery truck shows you exactly how it's done.",
+    "ending": "A label is only as honest as the test behind it.",
+    "shape": "race",
+    "lead": "zoe",
+    "story": "Leo's delivery truck and a battery race / energy test (a standard test every device must take) = the one official test route Zoe drives with every delivery truck: same road, same 3 boxes, same stops, so each truck's battery score is fair to compare; energy label = the star sticker Zoe puts on each truck's door after the test: more stars means the truck uses less battery; defeat device (hidden soft",
+    "date": "2026-12-24T03:56:09+00:00"
   }
 ]
