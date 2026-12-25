@@ -797,5 +797,17 @@
     "lead": "zoe",
     "story": "Leo's delivery truck and a battery race / energy test (a standard test every device must take) = the one official test route Zoe drives with every delivery truck: same road, same 3 boxes, same stops, so each truck's battery score is fair to compare; energy label = the star sticker Zoe puts on each truck's door after the test: more stars means the truck uses less battery; defeat device (hidden soft",
     "date": "2026-12-24T03:56:09+00:00"
+  },
+  {
+    "topic": "How do game characters decide what to do?",
+    "area": "ai",
+    "source": "plan",
+    "world": "rocket club",
+    "opening": "Sam's frozen robot holds the whole answer, and you'll crack it.",
+    "ending": "A short list, checked fast, can look a lot like thinking.",
+    "shape": "build it",
+    "lead": "sam",
+    "story": "a guard robot in the rocket club's laptop game / game AI (the code that makes characters act on their own) = the robot guard in Sam's rocket club laptop game, who acts without anyone steering it; if-then rules (a condition and the action it triggers) = the rule cards Sam writes for the robot, like 'if you hear a noise, go look' and 'if you see the hero, shout'; states, or a state machine (a charac",
+    "date": "2026-12-25T03:52:56+00:00"
   }
 ]
