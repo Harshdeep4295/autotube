@@ -573,5 +573,13 @@
     "timestamp": "2026-12-24T03:45:39.597060",
     "used_at": "2026-12-24T03:45:39.597060",
     "source": "bank"
+  },
+  {
+    "topic": "Nemotron-Labs-Cascade-3-30B-A3B: the new AI language model from nvidia, and can you run it at home?",
+    "normalized_topic": "nemotronlabscascade330ba3b the new ai la",
+    "timestamp": "2026-12-25T03:37:20.850423",
+    "used_at": "2026-12-25T03:37:20.850423",
+    "source": "trend",
+    "theme": "language"
   }
 ]
