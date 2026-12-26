@@ -1,7 +1,441 @@
 {
- "built": "2026-12-19T14:51+00:00",
- "data_through": "2026-12-16",
+ "built": "2026-12-26T15:29+00:00",
+ "data_through": "2026-12-23",
  "videos": [
+  {
+   "id": "fe7ox5sDO2c",
+   "title": "Why the after-Christmas sales? | Explained Like You're 5 #Shorts",
+   "subject": "Why the after-Christmas sales?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "4mpf29CxFSQ",
+   "title": "Why the after-Christmas sales? (Explained Like You're 5)",
+   "subject": "Why the after-Christmas sales?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "RDt84a9B2u0",
+   "title": "Run Fish Speech Locally: Clone a Voice on Your GPU #Shorts",
+   "subject": "Run Fish Speech Locally: Clone a Voice on Your GPU",
+   "track": "explainer",
+   "short": true,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "XSIflCkcWbk",
+   "title": "Run Fish Speech Locally: Clone a Voice on Your GPU",
+   "subject": "Run Fish Speech Locally: Clone a Voice on Your GPU",
+   "track": "explainer",
+   "short": false,
+   "privacy": "private",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "YAfqd1xDw5E",
+   "title": "Can You Run Nemotron Cascade 3 at Home? Not on 16 GB",
+   "subject": "Can You Run Nemotron Cascade 3 at Home? Not on 16 GB",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "4eC95oSlIaw",
+   "title": "Can You Run Nemotron Cascade 3 at Home? Not on 16 GB #Shorts",
+   "subject": "Can You Run Nemotron Cascade 3 at Home? Not on 16 GB",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "kiGHcF1ErZI",
+   "title": "How do game characters decide? (Explained Like You're 5)",
+   "subject": "How do game characters decide?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "cDRaIZmmUNc",
+   "title": "How do game characters decide? | Explained Like You're 5 #Shorts",
+   "subject": "How do game characters decide?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "_p0C2NuP_OM",
+   "title": "Run BitNet Locally: AI Chat on Your CPU, No GPU #Shorts",
+   "subject": "Run BitNet Locally: AI Chat on Your CPU, No GPU",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "TfYBIgtodo0",
+   "title": "Run BitNet Locally: AI Chat on Your CPU, No GPU",
+   "subject": "Run BitNet Locally: AI Chat on Your CPU, No GPU",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "sMNeu16LlIs",
+   "title": "How can a TV cheat on a test? (Explained Like You're 5)",
+   "subject": "How can a TV cheat on a test?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "gXgnuWawk5E",
+   "title": "How can a TV cheat on a test? | Explained Like You're 5 #Shorts",
+   "subject": "How can a TV cheat on a test?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "VX5a5udhaXU",
+   "title": "Run llmfit: See Which AI Models Your PC Can Run",
+   "subject": "Run llmfit: See Which AI Models Your PC Can Run",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "k06U7SlvH2Q",
+   "title": "SpaceX Catches a Whole Starship: Why Full Reuse Matters",
+   "subject": "SpaceX Catches a Whole Starship: Why Full Reuse Matters",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "CN4yiSiWhkA",
+   "title": "SpaceX Catches a Whole Starship: Why Full Reuse Matters #Shorts",
+   "subject": "SpaceX Catches a Whole Starship: Why Full Reuse Matters",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 117,
+   "avg_seconds": 12,
+   "pct": 48.2,
+   "subs": 0,
+   "impressions": 1,
+   "ctr": 0.0
+  },
+  {
+   "id": "6qFCcwl_vB4",
+   "title": "How do apps keep you hooked? | Explained Like You're 5 #Shorts",
+   "subject": "How do apps keep you hooked?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "2U9vFbHMZIQ",
+   "title": "How do apps keep you hooked? (Explained Like You're 5)",
+   "subject": "How do apps keep you hooked?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "N5cW-cJ1DSo",
+   "title": "Run nanobot: AI Agent in Telegram, Slack and Discord #Shorts",
+   "subject": "Run nanobot: AI Agent in Telegram, Slack and Discord",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 40,
+   "avg_seconds": 11,
+   "pct": 39.7,
+   "subs": 0,
+   "impressions": 104,
+   "ctr": 0.0
+  },
+  {
+   "id": "oOaTX_ZfJZc",
+   "title": "Run nanobot: AI Agent in Telegram, Slack and Discord",
+   "subject": "Run nanobot: AI Agent in Telegram, Slack and Discord",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "lDWzeJnRXJA",
+   "title": "Why do banks pay interest? | Explained Like You're 5 #Shorts",
+   "subject": "Why do banks pay interest?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 22,
+   "avg_seconds": 61,
+   "pct": 149.6,
+   "subs": 0,
+   "impressions": 20,
+   "ctr": 0.0
+  },
+  {
+   "id": "KVVQjX1Mddw",
+   "title": "Why do banks pay interest? (Explained Like You're 5)",
+   "subject": "Why do banks pay interest?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "OOcWaY0UznQ",
+   "title": "Can You Run Ideogram 4.6 Dev at Home? The Honest Answer #Shorts",
+   "subject": "Can You Run Ideogram 4.6 Dev at Home? The Honest Answer",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 31,
+   "avg_seconds": 12,
+   "pct": 39.7,
+   "subs": 0,
+   "impressions": 152,
+   "ctr": 0.0132
+  },
+  {
+   "id": "KdSBr3siC8k",
+   "title": "Can You Run Ideogram 4.6 Dev at Home? The Honest Answer",
+   "subject": "Can You Run Ideogram 4.6 Dev at Home? The Honest Answer",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 12,
+   "avg_seconds": 30,
+   "pct": 10.3,
+   "subs": 0,
+   "impressions": 169,
+   "ctr": 0.0118
+  },
+  {
+   "id": "yFMjxjh3WqI",
+   "title": "Can AI make a video game alone? | Explained Like You're 5 #Shorts",
+   "subject": "Can AI make a video game alone?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 23,
+   "avg_seconds": 20,
+   "pct": 49.7,
+   "subs": 0,
+   "impressions": 119,
+   "ctr": 0.0
+  },
+  {
+   "id": "H-fwfoJEUco",
+   "title": "Can AI make a video game alone? (Explained Like You're 5)",
+   "subject": "Can AI make a video game alone?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "OlY0GNS3aH0",
+   "title": "Run Local Deep Research: Cited AI Reports on Your PC #Shorts",
+   "subject": "Run Local Deep Research: Cited AI Reports on Your PC",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 176,
+   "avg_seconds": 52,
+   "pct": 169.6,
+   "subs": 0,
+   "impressions": 96,
+   "ctr": 0.0
+  },
+  {
+   "id": "nr5LS0TWFMs",
+   "title": "Run Local Deep Research: Cited AI Reports on Your PC",
+   "subject": "Run Local Deep Research: Cited AI Reports on Your PC",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "ec5qts25c5Y",
+   "title": "How do honeypots trap AI bots? (Explained Like You're 5)",
+   "subject": "How do honeypots trap AI bots?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
+  },
+  {
+   "id": "dFtzHeHArDc",
+   "title": "How do honeypots trap AI bots? | Explained Like You're 5 #Shorts",
+   "subject": "How do honeypots trap AI bots?",
+   "track": "kids",
+   "short": true,
+   "privacy": "public",
+   "views": 21,
+   "avg_seconds": 23,
+   "pct": 53.8,
+   "subs": 0,
+   "impressions": 127,
+   "ctr": 0.0315
+  },
+  {
+   "id": "guBd-ApyEuo",
+   "title": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
+   "subject": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
+   "track": "explainer",
+   "short": false,
+   "privacy": "public",
+   "views": 221,
+   "avg_seconds": 50,
+   "pct": 14.0,
+   "subs": 0,
+   "impressions": 1501,
+   "ctr": 0.0306
+  },
+  {
+   "id": "TS_6v73E0uc",
+   "title": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB #Shorts",
+   "subject": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 411,
+   "avg_seconds": 119,
+   "pct": 314.8,
+   "subs": 0,
+   "impressions": 2420,
+   "ctr": 0.0227
+  },
   {
    "id": "IxxXxPjha34",
    "title": "How does a touchscreen work? (Explained Like You're 5)",
@@ -23,40 +457,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 143,
+   "avg_seconds": 12,
+   "pct": 27.5,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
-  },
-  {
-   "id": "TS_6v73E0uc",
-   "title": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB #Shorts",
-   "subject": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
-   "track": "explainer",
-   "short": true,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0,
-   "impressions": null,
-   "ctr": null
-  },
-  {
-   "id": "guBd-ApyEuo",
-   "title": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
-   "subject": "Can You Run NemoChonk Nano 95B at Home? Not on 16 GB",
-   "track": "explainer",
-   "short": false,
-   "privacy": "private",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 82,
+   "ctr": 0.0488
   },
   {
    "id": "MSoFI1ECgnI",
@@ -65,12 +471,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 38,
+   "avg_seconds": 12,
+   "pct": 40.5,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 36,
+   "ctr": 0.0
   },
   {
    "id": "qOMZVXuyxf8",
@@ -93,12 +499,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 18,
+   "avg_seconds": 10,
+   "pct": 26.0,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 34,
+   "ctr": 0.0
   },
   {
    "id": "g-ARFRGt-mY",
@@ -135,12 +541,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "views": 81,
+   "avg_seconds": 15,
+   "pct": 49.3,
+   "subs": 1,
+   "impressions": 84,
+   "ctr": 0.0
   },
   {
    "id": "XjQW7AQ60LI",
@@ -163,12 +569,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 23,
+   "avg_seconds": 20,
+   "pct": 46.7,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 103,
+   "ctr": 0.0
   },
   {
    "id": "6fU2Trq6uMo",
@@ -177,12 +583,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 231,
-   "avg_seconds": 14,
-   "pct": 44.1,
+   "views": 268,
+   "avg_seconds": 15,
+   "pct": 44.2,
    "subs": 1,
-   "impressions": 68,
-   "ctr": 0.0
+   "impressions": 295,
+   "ctr": 0.0068
   },
   {
    "id": "fAVRIKuL9dM",
@@ -191,12 +597,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 15,
+   "avg_seconds": 47,
+   "pct": 18.8,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 616,
+   "ctr": 0.0081
   },
   {
    "id": "NB9Sp8u2dGA",
@@ -209,7 +615,7 @@
    "avg_seconds": 12,
    "pct": 29.0,
    "subs": 0,
-   "impressions": 9,
+   "impressions": 43,
    "ctr": 0.0
   },
   {
@@ -233,11 +639,11 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 14,
-   "avg_seconds": 11,
-   "pct": 32.0,
+   "views": 23,
+   "avg_seconds": 12,
+   "pct": 32.8,
    "subs": 0,
-   "impressions": 15,
+   "impressions": 123,
    "ctr": 0.0
   },
   {
@@ -247,12 +653,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
+   "views": 13,
+   "avg_seconds": 69,
+   "pct": 20.8,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 854,
+   "ctr": 0.0152
   },
   {
    "id": "gad3AloHD-A",
@@ -275,12 +681,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 18,
-   "avg_seconds": 23,
-   "pct": 55.1,
+   "views": 19,
+   "avg_seconds": 21,
+   "pct": 50.7,
    "subs": 0,
-   "impressions": 9,
-   "ctr": 0.1111
+   "impressions": 36,
+   "ctr": 0.0556
   },
   {
    "id": "3D5G_aBkJoI",
@@ -289,12 +695,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 29,
-   "avg_seconds": 16,
-   "pct": 52.2,
+   "views": 36,
+   "avg_seconds": 19,
+   "pct": 62.3,
    "subs": 0,
-   "impressions": 170,
-   "ctr": 0.0059
+   "impressions": 316,
+   "ctr": 0.0032
   },
   {
    "id": "awnBxBioeW0",
@@ -303,12 +709,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 126,
-   "avg_seconds": 83,
-   "pct": 32.2,
+   "views": 171,
+   "avg_seconds": 93,
+   "pct": 36.0,
    "subs": 0,
-   "impressions": 677,
-   "ctr": 0.0591
+   "impressions": 1210,
+   "ctr": 0.0562
   },
   {
    "id": "2L9djmOKMvU",
@@ -335,7 +741,7 @@
    "avg_seconds": 16,
    "pct": 40.2,
    "subs": 0,
-   "impressions": 14,
+   "impressions": 29,
    "ctr": 0.0
   },
   {
@@ -345,12 +751,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 92,
+   "views": 108,
    "avg_seconds": 17,
-   "pct": 52.6,
+   "pct": 52.7,
    "subs": 0,
-   "impressions": 414,
-   "ctr": 0.0072
+   "impressions": 865,
+   "ctr": 0.0092
   },
   {
    "id": "LuWIEOwHu_k",
@@ -359,12 +765,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 8,
-   "avg_seconds": 23,
-   "pct": 6.9,
+   "views": 22,
+   "avg_seconds": 16,
+   "pct": 4.8,
    "subs": 0,
-   "impressions": 424,
-   "ctr": 0.0047
+   "impressions": 524,
+   "ctr": 0.0153
   },
   {
    "id": "yvoMui--nZo",
@@ -373,11 +779,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 24,
+   "views": 26,
    "avg_seconds": 11,
    "pct": 24.4,
    "subs": 0,
-   "impressions": 14,
+   "impressions": 33,
    "ctr": 0.0
   },
   {
@@ -401,12 +807,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 115,
-   "avg_seconds": 12,
-   "pct": 50.3,
+   "views": 121,
+   "avg_seconds": 11,
+   "pct": 47.9,
    "subs": 0,
-   "impressions": 359,
-   "ctr": 0.0
+   "impressions": 513,
+   "ctr": 0.0019
   },
   {
    "id": "-8PWqdMssWA",
@@ -415,12 +821,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 7,
+   "views": 8,
    "avg_seconds": 19,
    "pct": 5.8,
    "subs": 0,
-   "impressions": 1052,
-   "ctr": 0.0076
+   "impressions": 1105,
+   "ctr": 0.009
   },
   {
    "id": "2v6zrXJDtZA",
@@ -443,11 +849,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 256,
+   "views": 259,
    "avg_seconds": 15,
-   "pct": 38.1,
+   "pct": 37.7,
    "subs": 0,
-   "impressions": 68,
+   "impressions": 89,
    "ctr": 0.0
   },
   {
@@ -457,12 +863,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 16,
-   "avg_seconds": 88,
-   "pct": 29.3,
+   "views": 25,
+   "avg_seconds": 79,
+   "pct": 26.4,
    "subs": 0,
-   "impressions": 25,
-   "ctr": 0.08
+   "impressions": 38,
+   "ctr": 0.1316
   },
   {
    "id": "ZDLtLvin3cc",
@@ -471,12 +877,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 15,
-   "avg_seconds": 53,
-   "pct": 156.8,
+   "views": 17,
+   "avg_seconds": 42,
+   "pct": 125.8,
    "subs": 0,
-   "impressions": 104,
-   "ctr": 0.0096
+   "impressions": 126,
+   "ctr": 0.0159
   },
   {
    "id": "fyOsWuCI960",
@@ -499,11 +905,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 137,
+   "views": 138,
    "avg_seconds": 12,
-   "pct": 30.7,
+   "pct": 29.9,
    "subs": 1,
-   "impressions": 36,
+   "impressions": 55,
    "ctr": 0.0
   },
   {
@@ -527,11 +933,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 26,
-   "avg_seconds": 18,
-   "pct": 51.0,
+   "views": 27,
+   "avg_seconds": 19,
+   "pct": 52.8,
    "subs": 0,
-   "impressions": 37,
+   "impressions": 49,
    "ctr": 0.0
   },
   {
@@ -541,12 +947,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 81,
+   "views": 84,
    "avg_seconds": 23,
    "pct": 87.8,
    "subs": 1,
-   "impressions": 548,
-   "ctr": 0.0109
+   "impressions": 713,
+   "ctr": 0.0084
   },
   {
    "id": "A4xEhbuEXks",
@@ -555,12 +961,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 114,
-   "avg_seconds": 42,
-   "pct": 15.5,
+   "views": 139,
+   "avg_seconds": 51,
+   "pct": 19.1,
    "subs": 0,
-   "impressions": 961,
-   "ctr": 0.0375
+   "impressions": 1202,
+   "ctr": 0.0399
   },
   {
    "id": "7uwAbwNGmN0",
@@ -573,8 +979,8 @@
    "avg_seconds": 16,
    "pct": 40.1,
    "subs": 0,
-   "impressions": 59,
-   "ctr": 0.0678
+   "impressions": 84,
+   "ctr": 0.0476
   },
   {
    "id": "cuwM8GruV6k",
@@ -597,12 +1003,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 8,
+   "views": 18,
    "avg_seconds": 87,
-   "pct": 29.2,
+   "pct": 29.1,
    "subs": 0,
-   "impressions": 440,
-   "ctr": 0.0114
+   "impressions": 482,
+   "ctr": 0.0187
   },
   {
    "id": "3iGNdeP-jPM",
@@ -615,8 +1021,8 @@
    "avg_seconds": 24,
    "pct": 66.8,
    "subs": 0,
-   "impressions": 117,
-   "ctr": 0.0085
+   "impressions": 163,
+   "ctr": 0.0123
   },
   {
    "id": "wMXC6hLq61c",
@@ -629,7 +1035,7 @@
    "avg_seconds": 12,
    "pct": 30.6,
    "subs": 0,
-   "impressions": 34,
+   "impressions": 38,
    "ctr": 0.0
   },
   {
@@ -657,8 +1063,8 @@
    "avg_seconds": 7,
    "pct": 19.9,
    "subs": 0,
-   "impressions": 274,
-   "ctr": 0.0109
+   "impressions": 329,
+   "ctr": 0.0122
   },
   {
    "id": "EbGzS4YKtMY",
@@ -667,12 +1073,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 36,
-   "avg_seconds": 80,
-   "pct": 24.6,
+   "views": 51,
+   "avg_seconds": 64,
+   "pct": 19.7,
    "subs": 1,
-   "impressions": 1617,
-   "ctr": 0.0049
+   "impressions": 1708,
+   "ctr": 0.0053
   },
   {
    "id": "884CU9nA8q4",
@@ -681,12 +1087,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 54,
-   "avg_seconds": 76,
-   "pct": 22.1,
+   "views": 66,
+   "avg_seconds": 86,
+   "pct": 24.9,
    "subs": 1,
-   "impressions": 907,
-   "ctr": 0.0386
+   "impressions": 988,
+   "ctr": 0.0455
   },
   {
    "id": "FEvnkjrocFg",
@@ -695,39 +1101,39 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 156,
+   "views": 159,
    "avg_seconds": 15,
-   "pct": 47.6,
+   "pct": 46.9,
    "subs": 0,
-   "impressions": 484,
-   "ctr": 0.0
+   "impressions": 634,
+   "ctr": 0.0032
   },
   {
-   "id": "884CU9nA8q4",
-   "title": "Bigger AI Models Across Your Own Devices: exo",
-   "subject": "Bigger AI Models Across Your Own Devices: exo",
-   "track": "explainer",
+   "id": "NtKDvqjThMY",
+   "title": "Why does AI need so much memory? (Explained Like You're 5)",
+   "subject": "Why does AI need so much memory?",
+   "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 54,
-   "avg_seconds": 76,
-   "pct": 22.1,
-   "subs": 1,
-   "impressions": 907,
-   "ctr": 0.0386
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
+   "subs": 0,
+   "impressions": null,
+   "ctr": null
   },
   {
-   "id": "FEvnkjrocFg",
-   "title": "Bigger AI Models Across Your Own Devices: exo #Shorts",
-   "subject": "Bigger AI Models Across Your Own Devices: exo",
-   "track": "explainer",
+   "id": "I9YIUnNk0qo",
+   "title": "Why does AI need so much memory? | Explained Like You're 5 #Shorts",
+   "subject": "Why does AI need so much memory?",
+   "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 156,
-   "avg_seconds": 15,
-   "pct": 47.6,
+   "views": 171,
+   "avg_seconds": 26,
+   "pct": 63.6,
    "subs": 0,
-   "impressions": 484,
+   "impressions": 17,
    "ctr": 0.0
   },
   {
@@ -737,12 +1143,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 14,
-   "pct": 4.6,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 542,
-   "ctr": 0.0074
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "khaIwvGLkRQ",
@@ -755,7 +1161,7 @@
    "avg_seconds": 13,
    "pct": 43.4,
    "subs": 1,
-   "impressions": 63,
+   "impressions": 72,
    "ctr": 0.0
   },
   {
@@ -783,7 +1189,7 @@
    "avg_seconds": 14,
    "pct": 38.5,
    "subs": 0,
-   "impressions": 29,
+   "impressions": 31,
    "ctr": 0.0
   },
   {
@@ -811,8 +1217,8 @@
    "avg_seconds": 10,
    "pct": 38.1,
    "subs": 1,
-   "impressions": 64,
-   "ctr": 0.0312
+   "impressions": 68,
+   "ctr": 0.0294
   },
   {
    "id": "oaGZOTKtIQs",
@@ -825,8 +1231,8 @@
    "avg_seconds": 17,
    "pct": 52.0,
    "subs": 0,
-   "impressions": 99,
-   "ctr": 0.0101
+   "impressions": 107,
+   "ctr": 0.0187
   },
   {
    "id": "WSCl1rTd434",
@@ -839,8 +1245,8 @@
    "avg_seconds": 166,
    "pct": 47.1,
    "subs": 0,
-   "impressions": 89,
-   "ctr": 0.0449
+   "impressions": 94,
+   "ctr": 0.0426
   },
   {
    "id": "bnA79vahewA",
@@ -867,7 +1273,7 @@
    "avg_seconds": 7,
    "pct": 21.6,
    "subs": 0,
-   "impressions": 25,
+   "impressions": 27,
    "ctr": 0.0
   },
   {
@@ -877,12 +1283,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 45,
+   "views": 47,
    "avg_seconds": 26,
    "pct": 81.5,
    "subs": 0,
-   "impressions": 1203,
-   "ctr": 0.0125
+   "impressions": 1297,
+   "ctr": 0.0116
   },
   {
    "id": "2P2MxAkR4Q4",
@@ -891,12 +1297,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 15,
-   "avg_seconds": 81,
-   "pct": 26.4,
+   "views": 19,
+   "avg_seconds": 112,
+   "pct": 36.7,
    "subs": 0,
-   "impressions": 279,
-   "ctr": 0.0108
+   "impressions": 360,
+   "ctr": 0.0139
   },
   {
    "id": "ERU0ojGKBy4",
@@ -905,12 +1311,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 12,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "AQZ_j8e74Ek",
@@ -961,12 +1367,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 25,
+   "views": 27,
    "avg_seconds": 13,
    "pct": 44.2,
    "subs": 0,
-   "impressions": 519,
-   "ctr": 0.0019
+   "impressions": 579,
+   "ctr": 0.0017
   },
   {
    "id": "Cib73ByQzWs",
@@ -975,12 +1381,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 33,
-   "avg_seconds": 92,
-   "pct": 30.2,
+   "views": 36,
+   "avg_seconds": 85,
+   "pct": 28.0,
    "subs": 0,
-   "impressions": 798,
-   "ctr": 0.0075
+   "impressions": 839,
+   "ctr": 0.0072
   },
   {
    "id": "1CiFEp4Wt40",
@@ -997,18 +1403,18 @@
    "ctr": null
   },
   {
-   "id": "i2xwafL5WhQ",
-   "title": "Why don't prices drop with costs? | Explained Like You're 5 #Shorts",
+   "id": "1CiFEp4Wt40",
+   "title": "Why don't prices drop with costs? (Explained Like You're 5)",
    "subject": "Why don't prices drop with costs?",
    "track": "kids",
-   "short": true,
+   "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 51,
-   "pct": 121.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 10,
-   "ctr": 0.1
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "STJRmyggGbg",
@@ -1017,12 +1423,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 9,
+   "views": 11,
    "avg_seconds": 68,
    "pct": 23.5,
    "subs": 0,
-   "impressions": 144,
-   "ctr": 0.0069
+   "impressions": 162,
+   "ctr": 0.0062
   },
   {
    "id": "l4J7yipppes",
@@ -1035,7 +1441,7 @@
    "avg_seconds": 8,
    "pct": 30.9,
    "subs": 0,
-   "impressions": 327,
+   "impressions": 337,
    "ctr": 0.0
   },
   {
@@ -1073,12 +1479,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 168,
+   "views": 170,
    "avg_seconds": 21,
-   "pct": 69.3,
+   "pct": 68.8,
    "subs": 2,
-   "impressions": 939,
-   "ctr": 0.017
+   "impressions": 1028,
+   "ctr": 0.0195
   },
   {
    "id": "Yjwm8w4g8Ok",
@@ -1087,12 +1493,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 82,
-   "avg_seconds": 63,
-   "pct": 20.0,
+   "views": 89,
+   "avg_seconds": 59,
+   "pct": 19.0,
    "subs": 1,
-   "impressions": 1651,
-   "ctr": 0.0151
+   "impressions": 1734,
+   "ctr": 0.0173
   },
   {
    "id": "6uLRO7NUB2Y",
@@ -1101,12 +1507,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 7,
-   "pct": 19.8,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 24,
-   "ctr": 0.0417
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "dSK6yI1FRUk",
@@ -1129,12 +1535,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 104,
-   "avg_seconds": 52,
-   "pct": 15.9,
+   "views": 105,
+   "avg_seconds": 56,
+   "pct": 16.9,
    "subs": 1,
-   "impressions": 1106,
-   "ctr": 0.019
+   "impressions": 1122,
+   "ctr": 0.0196
   },
   {
    "id": "UgO4_xmYQyE",
@@ -1147,7 +1553,7 @@
    "avg_seconds": 28,
    "pct": 98.6,
    "subs": 0,
-   "impressions": 179,
+   "impressions": 194,
    "ctr": 0.0
   },
   {
@@ -1175,7 +1581,7 @@
    "avg_seconds": 24,
    "pct": 61.2,
    "subs": 0,
-   "impressions": 13,
+   "impressions": 17,
    "ctr": 0.0
   },
   {
@@ -1203,8 +1609,8 @@
    "avg_seconds": 11,
    "pct": 44.8,
    "subs": 0,
-   "impressions": 56,
-   "ctr": 0.0179
+   "impressions": 54,
+   "ctr": 0.0185
   },
   {
    "id": "lwynHrMRqJI",
@@ -1283,12 +1689,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 26,
-   "pct": 67.1,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 130,
-   "ctr": 0.0154
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "npCtU67hSaA",
@@ -1297,12 +1703,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 256,
-   "avg_seconds": 81,
-   "pct": 22.2,
+   "views": 356,
+   "avg_seconds": 86,
+   "pct": 23.6,
    "subs": 2,
-   "impressions": 1417,
-   "ctr": 0.0706
+   "impressions": 1213,
+   "ctr": 0.1286
   },
   {
    "id": "1OAkwSvryyM",
@@ -1311,12 +1717,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 88,
-   "avg_seconds": 20,
-   "pct": 71.0,
+   "views": 95,
+   "avg_seconds": 21,
+   "pct": 73.9,
    "subs": 0,
-   "impressions": 424,
-   "ctr": 0.0684
+   "impressions": 504,
+   "ctr": 0.0694
   },
   {
    "id": "ef5_zrij6Hw",
@@ -1325,12 +1731,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 44,
-   "avg_seconds": 56,
-   "pct": 20.7,
+   "views": 45,
+   "avg_seconds": 54,
+   "pct": 20.0,
    "subs": 0,
-   "impressions": 150,
-   "ctr": 0.0533
+   "impressions": 146,
+   "ctr": 0.0548
   },
   {
    "id": "FbictF0uF60",
@@ -1339,12 +1745,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 8,
-   "pct": 25.1,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 108,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "DYW2EazPW0U",
@@ -1371,7 +1777,7 @@
    "avg_seconds": 9,
    "pct": 26.2,
    "subs": 0,
-   "impressions": 22,
+   "impressions": 25,
    "ctr": 0.0
   },
   {
@@ -1385,8 +1791,8 @@
    "avg_seconds": 35,
    "pct": 12.6,
    "subs": 0,
-   "impressions": 131,
-   "ctr": 0.0229
+   "impressions": 135,
+   "ctr": 0.0222
   },
   {
    "id": "WDIUEJW1oS0",
@@ -1395,40 +1801,40 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 23,
-   "avg_seconds": 23,
-   "pct": 84.4,
+   "views": 24,
+   "avg_seconds": 19,
+   "pct": 68.2,
    "subs": 0,
-   "impressions": 186,
-   "ctr": 0.0054
+   "impressions": 190,
+   "ctr": 0.0105
   },
   {
-   "id": "UpMH5rt99Es",
-   "title": "AI Benchmarks: Why One Model Gets Different Scores",
-   "subject": "AI Benchmarks: Why One Model Gets Different Scores",
-   "track": "explainer",
+   "id": "7wTchV0MvX0",
+   "title": "How does a heat pump work? (Explained Like You're 5)",
+   "subject": "How does a heat pump work?",
+   "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 11,
-   "avg_seconds": 35,
-   "pct": 12.6,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 131,
-   "ctr": 0.0229
+   "impressions": null,
+   "ctr": null
   },
   {
-   "id": "WDIUEJW1oS0",
-   "title": "AI Benchmarks: Why One Model Gets Different Scores #Shorts",
-   "subject": "AI Benchmarks: Why One Model Gets Different Scores",
-   "track": "explainer",
+   "id": "7cm8cYtDutw",
+   "title": "How does a heat pump work? | Explained Like You're 5 #Shorts",
+   "subject": "How does a heat pump work?",
+   "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 23,
-   "avg_seconds": 23,
-   "pct": 84.4,
+   "views": 13,
+   "avg_seconds": 32,
+   "pct": 78.5,
    "subs": 0,
-   "impressions": 186,
-   "ctr": 0.0054
+   "impressions": 68,
+   "ctr": 0.0
   },
   {
    "id": "NYA0IXocLsE",
@@ -1441,7 +1847,7 @@
    "avg_seconds": 17,
    "pct": 57.3,
    "subs": 0,
-   "impressions": 24,
+   "impressions": 29,
    "ctr": 0.0
   },
   {
@@ -1451,12 +1857,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 10,
+   "views": 11,
    "avg_seconds": 117,
    "pct": 37.4,
    "subs": 0,
-   "impressions": 520,
-   "ctr": 0.0058
+   "impressions": 522,
+   "ctr": 0.0057
   },
   {
    "id": "Angx_eHQ27o",
@@ -1483,8 +1889,8 @@
    "avg_seconds": 21,
    "pct": 53.7,
    "subs": 0,
-   "impressions": 62,
-   "ctr": 0.0161
+   "impressions": 68,
+   "ctr": 0.0147
   },
   {
    "id": "sjYxVEkQyN0",
@@ -1493,12 +1899,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 62,
-   "avg_seconds": 64,
-   "pct": 21.0,
+   "views": 70,
+   "avg_seconds": 60,
+   "pct": 19.6,
    "subs": 0,
-   "impressions": 462,
-   "ctr": 0.0173
+   "impressions": 517,
+   "ctr": 0.0213
   },
   {
    "id": "wAm-_NivVfA",
@@ -1507,12 +1913,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 20,
-   "avg_seconds": 22,
-   "pct": 73.7,
+   "views": 23,
+   "avg_seconds": 19,
+   "pct": 64.4,
    "subs": 0,
-   "impressions": 337,
-   "ctr": 0.0148
+   "impressions": 395,
+   "ctr": 0.0152
   },
   {
    "id": "4vcoSPF-yrE",
@@ -1521,12 +1927,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 57,
-   "avg_seconds": 12,
-   "pct": 33.7,
+   "views": 58,
+   "avg_seconds": 13,
+   "pct": 35.6,
    "subs": 0,
-   "impressions": 198,
-   "ctr": 0.0404
+   "impressions": 201,
+   "ctr": 0.0498
   },
   {
    "id": "OwH3L99cYF0",
@@ -1553,8 +1959,8 @@
    "avg_seconds": 95,
    "pct": 33.8,
    "subs": 0,
-   "impressions": 99,
-   "ctr": 0.0202
+   "impressions": 102,
+   "ctr": 0.0196
   },
   {
    "id": "4MdkvqcVSu8",
@@ -1567,7 +1973,7 @@
    "avg_seconds": 9,
    "pct": 29.2,
    "subs": 0,
-   "impressions": 31,
+   "impressions": 33,
    "ctr": 0.0
   },
   {
@@ -1581,7 +1987,7 @@
    "avg_seconds": 36,
    "pct": 108.1,
    "subs": 0,
-   "impressions": 209,
+   "impressions": 211,
    "ctr": 0.0
   },
   {
@@ -1595,8 +2001,8 @@
    "avg_seconds": 58,
    "pct": 17.2,
    "subs": 0,
-   "impressions": 1390,
-   "ctr": 0.0281
+   "impressions": 1384,
+   "ctr": 0.0282
   },
   {
    "id": "t38W9XVeSzg",
@@ -1609,8 +2015,8 @@
    "avg_seconds": 14,
    "pct": 37.9,
    "subs": 0,
-   "impressions": 19,
-   "ctr": 0.1053
+   "impressions": 21,
+   "ctr": 0.0952
   },
   {
    "id": "KW5AWjz6PeY",
@@ -1633,12 +2039,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 184,
-   "pct": 62.4,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 433,
-   "ctr": 0.0023
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "-6z3XAFfT2k",
@@ -1651,7 +2057,7 @@
    "avg_seconds": 22,
    "pct": 74.7,
    "subs": 0,
-   "impressions": 22,
+   "impressions": 23,
    "ctr": 0.0
   },
   {
@@ -1693,8 +2099,22 @@
    "avg_seconds": 21,
    "pct": 71.5,
    "subs": 0,
-   "impressions": 136,
-   "ctr": 0.0147
+   "impressions": 150,
+   "ctr": 0.0133
+  },
+  {
+   "id": "MCEUkgMUHy0",
+   "title": "Can You Run LongCat-2.5 at Home? 1.6 Trillion Parameters #Shorts",
+   "subject": "Can You Run LongCat-2.5 at Home? 1.6 Trillion Parameters",
+   "track": "explainer",
+   "short": true,
+   "privacy": "public",
+   "views": 22,
+   "avg_seconds": 21,
+   "pct": 71.5,
+   "subs": 0,
+   "impressions": 150,
+   "ctr": 0.0133
   },
   {
    "id": "mQE2I3BdS6Y",
@@ -1703,26 +2123,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 35,
-   "avg_seconds": 63,
-   "pct": 24.3,
+   "views": 36,
+   "avg_seconds": 61,
+   "pct": 23.4,
    "subs": 0,
-   "impressions": 702,
+   "impressions": 700,
    "ctr": 0.01
-  },
-  {
-   "id": "JWRfS6HvcTc",
-   "title": "What is a money bubble? | Explained Like You're 5 #Shorts",
-   "subject": "What is a money bubble?",
-   "track": "kids",
-   "short": true,
-   "privacy": "public",
-   "views": 0,
-   "avg_seconds": null,
-   "pct": null,
-   "subs": 0,
-   "impressions": null,
-   "ctr": null
   },
   {
    "id": "iI4S00J5txg",
@@ -1745,12 +2151,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 8,
-   "avg_seconds": 104,
-   "pct": 38.1,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 313,
-   "ctr": 0.0064
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "6EBSBBFoX2U",
@@ -1763,7 +2169,7 @@
    "avg_seconds": 32,
    "pct": 95.6,
    "subs": 1,
-   "impressions": 46,
+   "impressions": 50,
    "ctr": 0.0
   },
   {
@@ -1801,12 +2207,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 230,
-   "avg_seconds": 72,
-   "pct": 22.2,
+   "views": 236,
+   "avg_seconds": 73,
+   "pct": 22.4,
    "subs": 2,
-   "impressions": 2751,
-   "ctr": 0.0222
+   "impressions": 2765,
+   "ctr": 0.0228
   },
   {
    "id": "fID59U9cXGQ",
@@ -1819,8 +2225,8 @@
    "avg_seconds": 65,
    "pct": 227.1,
    "subs": 2,
-   "impressions": 1561,
-   "ctr": 0.0102
+   "impressions": 1591,
+   "ctr": 0.0101
   },
   {
    "id": "5ZS74gHoJQY",
@@ -1847,8 +2253,8 @@
    "avg_seconds": 14,
    "pct": 39.0,
    "subs": 0,
-   "impressions": 95,
-   "ctr": 0.0421
+   "impressions": 97,
+   "ctr": 0.0412
   },
   {
    "id": "Ha3oncHvSKw",
@@ -1857,12 +2263,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 18,
-   "avg_seconds": 16,
-   "pct": 50.4,
+   "views": 19,
+   "avg_seconds": 17,
+   "pct": 52.2,
    "subs": 0,
-   "impressions": 92,
-   "ctr": 0.0109
+   "impressions": 106,
+   "ctr": 0.0094
   },
   {
    "id": "hOMmlJTwANE",
@@ -1875,7 +2281,7 @@
    "avg_seconds": 40,
    "pct": 13.5,
    "subs": 0,
-   "impressions": 1386,
+   "impressions": 1390,
    "ctr": 0.0079
   },
   {
@@ -1903,8 +2309,8 @@
    "avg_seconds": 33,
    "pct": 82.7,
    "subs": 0,
-   "impressions": 19,
-   "ctr": 0.0526
+   "impressions": 21,
+   "ctr": 0.0476
   },
   {
    "id": "KFmMZw9jVkg",
@@ -1917,8 +2323,8 @@
    "avg_seconds": 21,
    "pct": 69.0,
    "subs": 0,
-   "impressions": 1451,
-   "ctr": 0.0062
+   "impressions": 1466,
+   "ctr": 0.0061
   },
   {
    "id": "4Pz6AoDFtts",
@@ -1927,12 +2333,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 95,
-   "avg_seconds": 56,
-   "pct": 21.0,
+   "views": 97,
+   "avg_seconds": 54,
+   "pct": 20.2,
    "subs": 0,
-   "impressions": 475,
-   "ctr": 0.0316
+   "impressions": 469,
+   "ctr": 0.032
   },
   {
    "id": "N3m4-pRPqTE",
@@ -1945,7 +2351,7 @@
    "avg_seconds": 14,
    "pct": 41.4,
    "subs": 0,
-   "impressions": 11,
+   "impressions": 14,
    "ctr": 0.0
   },
   {
@@ -1973,7 +2379,7 @@
    "avg_seconds": 9,
    "pct": 27.6,
    "subs": 0,
-   "impressions": 85,
+   "impressions": 90,
    "ctr": 0.0
   },
   {
@@ -1987,7 +2393,7 @@
    "avg_seconds": 62,
    "pct": 20.6,
    "subs": 1,
-   "impressions": 6188,
+   "impressions": 6192,
    "ctr": 0.0053
   },
   {
@@ -2001,7 +2407,7 @@
    "avg_seconds": 36,
    "pct": 102.0,
    "subs": 0,
-   "impressions": 72,
+   "impressions": 74,
    "ctr": 0.0
   },
   {
@@ -2029,8 +2435,8 @@
    "avg_seconds": 20,
    "pct": 69.5,
    "subs": 0,
-   "impressions": 84,
-   "ctr": 0.0119
+   "impressions": 85,
+   "ctr": 0.0
   },
   {
    "id": "7LGMg9-J8iw",
@@ -2039,12 +2445,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 77,
-   "pct": 26.4,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 289,
-   "ctr": 0.0069
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "52Gqck8y-vI",
@@ -2053,12 +2459,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 33,
-   "avg_seconds": 67,
-   "pct": 169.1,
+   "views": 37,
+   "avg_seconds": 60,
+   "pct": 150.8,
    "subs": 0,
-   "impressions": 236,
-   "ctr": 0.0085
+   "impressions": 239,
+   "ctr": 0.0167
   },
   {
    "id": "dhPr5iaXVgU",
@@ -2071,8 +2477,8 @@
    "avg_seconds": 80,
    "pct": 56.0,
    "subs": 0,
-   "impressions": 163,
-   "ctr": 0.0736
+   "impressions": 174,
+   "ctr": 0.069
   },
   {
    "id": "Z7R13zsFfIA",
@@ -2085,8 +2491,8 @@
    "avg_seconds": 17,
    "pct": 53.5,
    "subs": 0,
-   "impressions": 565,
-   "ctr": 0.0053
+   "impressions": 589,
+   "ctr": 0.0051
   },
   {
    "id": "ZUE70e6LQTU",
@@ -2099,36 +2505,36 @@
    "avg_seconds": 130,
    "pct": 39.5,
    "subs": 1,
-   "impressions": 906,
+   "impressions": 909,
    "ctr": 0.011
   },
   {
-   "id": "Z7R13zsFfIA",
-   "title": "Run P-H3-Image Locally: 8 Megapixels in 8 Steps #Shorts",
-   "subject": "Run P-H3-Image Locally: 8 Megapixels in 8 Steps",
-   "track": "explainer",
+   "id": "CT0ufwKrGdY",
+   "title": "What is a computer chip? (Explained Like You're 5)",
+   "subject": "What is a computer chip?",
+   "track": "kids",
+   "short": false,
+   "privacy": "public",
+   "views": 48,
+   "avg_seconds": 82,
+   "pct": 60.1,
+   "subs": 0,
+   "impressions": 622,
+   "ctr": 0.0273
+  },
+  {
+   "id": "j0XpizkKDNo",
+   "title": "What is a computer chip? | Explained Like You're 5 #Shorts",
+   "subject": "What is a computer chip?",
+   "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 40,
-   "avg_seconds": 17,
-   "pct": 53.5,
+   "views": 27,
+   "avg_seconds": 18,
+   "pct": 47.2,
    "subs": 0,
-   "impressions": 565,
-   "ctr": 0.0053
-  },
-  {
-   "id": "ZUE70e6LQTU",
-   "title": "Run P-H3-Image Locally: 8 Megapixels in 8 Steps",
-   "subject": "Run P-H3-Image Locally: 8 Megapixels in 8 Steps",
-   "track": "explainer",
-   "short": false,
-   "privacy": "public",
-   "views": 75,
-   "avg_seconds": 130,
-   "pct": 39.5,
-   "subs": 1,
-   "impressions": 906,
-   "ctr": 0.011
+   "impressions": 135,
+   "ctr": 0.0074
   },
   {
    "id": "haAmI-SmCoM",
@@ -2137,12 +2543,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 131,
-   "avg_seconds": 109,
-   "pct": 36.0,
+   "views": 133,
+   "avg_seconds": 108,
+   "pct": 35.5,
    "subs": 2,
-   "impressions": 1163,
-   "ctr": 0.0232
+   "impressions": 1160,
+   "ctr": 0.025
   },
   {
    "id": "-GMknR8ezZo",
@@ -2155,8 +2561,8 @@
    "avg_seconds": 30,
    "pct": 85.9,
    "subs": 0,
-   "impressions": 599,
-   "ctr": 0.0518
+   "impressions": 608,
+   "ctr": 0.051
   },
   {
    "id": "vPemyJTf24Y",
@@ -2169,7 +2575,7 @@
    "avg_seconds": 31,
    "pct": 71.0,
    "subs": 0,
-   "impressions": 26,
+   "impressions": 28,
    "ctr": 0.0
   },
   {
@@ -2197,8 +2603,8 @@
    "avg_seconds": 68,
    "pct": 20.4,
    "subs": 0,
-   "impressions": 34,
-   "ctr": 0.0294
+   "impressions": 35,
+   "ctr": 0.0286
   },
   {
    "id": "MrFi7zfaYHI",
@@ -2211,7 +2617,7 @@
    "avg_seconds": 17,
    "pct": 56.8,
    "subs": 0,
-   "impressions": 44,
+   "impressions": 46,
    "ctr": 0.0
   },
   {
@@ -2239,7 +2645,7 @@
    "avg_seconds": 21,
    "pct": 53.2,
    "subs": 0,
-   "impressions": 37,
+   "impressions": 43,
    "ctr": 0.0
   },
   {
@@ -2253,8 +2659,8 @@
    "avg_seconds": 13,
    "pct": 41.6,
    "subs": 0,
-   "impressions": 173,
-   "ctr": 0.0058
+   "impressions": 179,
+   "ctr": 0.0112
   },
   {
    "id": "OvJCWkzzFaQ",
@@ -2267,7 +2673,7 @@
    "avg_seconds": 132,
    "pct": 44.1,
    "subs": 0,
-   "impressions": 17,
+   "impressions": 20,
    "ctr": 0.0
   },
   {
@@ -2295,7 +2701,7 @@
    "avg_seconds": 31,
    "pct": 78.4,
    "subs": 0,
-   "impressions": 45,
+   "impressions": 48,
    "ctr": 0.0
   },
   {
@@ -2305,12 +2711,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 117,
-   "avg_seconds": 107,
-   "pct": 33.9,
+   "views": 120,
+   "avg_seconds": 110,
+   "pct": 34.9,
    "subs": 0,
-   "impressions": 496,
-   "ctr": 0.0302
+   "impressions": 506,
+   "ctr": 0.0296
   },
   {
    "id": "mFRMJSFVHCk",
@@ -2323,7 +2729,7 @@
    "avg_seconds": 27,
    "pct": 95.2,
    "subs": 0,
-   "impressions": 161,
+   "impressions": 180,
    "ctr": 0.0
   },
   {
@@ -2333,12 +2739,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 20,
+   "views": 21,
    "avg_seconds": 17,
    "pct": 45.4,
    "subs": 0,
-   "impressions": 32,
-   "ctr": 0.0312
+   "impressions": 37,
+   "ctr": 0.027
   },
   {
    "id": "FPEwlBcNVzE",
@@ -2365,8 +2771,8 @@
    "avg_seconds": 22,
    "pct": 80.6,
    "subs": 0,
-   "impressions": 254,
-   "ctr": 0.0039
+   "impressions": 273,
+   "ctr": 0.0073
   },
   {
    "id": "5i9S_56isvo",
@@ -2397,18 +2803,18 @@
    "ctr": null
   },
   {
-   "id": "llOzzIXGsLc",
-   "title": "How do companies share work? | Explained Like You're 5 #Shorts",
-   "subject": "How do companies share work?",
-   "track": "kids",
-   "short": true,
+   "id": "5i9S_56isvo",
+   "title": "Run Gemma 4 Locally with Ollama: Setup and Sizes",
+   "subject": "Run Gemma 4 Locally with Ollama: Setup and Sizes",
+   "track": "explainer",
+   "short": false,
    "privacy": "public",
-   "views": 18,
-   "avg_seconds": 18,
-   "pct": 48.3,
+   "views": 45,
+   "avg_seconds": 76,
+   "pct": 25.4,
    "subs": 0,
-   "impressions": 13,
-   "ctr": 0.1538
+   "impressions": 95,
+   "ctr": 0.0211
   },
   {
    "id": "l5VWN146T8s",
@@ -2421,7 +2827,7 @@
    "avg_seconds": 20,
    "pct": 77.2,
    "subs": 0,
-   "impressions": 31,
+   "impressions": 32,
    "ctr": 0.0
   },
   {
@@ -2473,12 +2879,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 260,
-   "avg_seconds": 76,
-   "pct": 25.0,
+   "views": 263,
+   "avg_seconds": 74,
+   "pct": 24.5,
    "subs": 0,
-   "impressions": 131,
-   "ctr": 0.084
+   "impressions": 135,
+   "ctr": 0.0815
   },
   {
    "id": "0qy2IoLFJNw",
@@ -2491,7 +2897,7 @@
    "avg_seconds": 14,
    "pct": 48.2,
    "subs": 0,
-   "impressions": 102,
+   "impressions": 109,
    "ctr": 0.0
   },
   {
@@ -2505,7 +2911,7 @@
    "avg_seconds": 12,
    "pct": 35.4,
    "subs": 0,
-   "impressions": 27,
+   "impressions": 30,
    "ctr": 0.0
   },
   {
@@ -2529,12 +2935,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 686,
-   "avg_seconds": 79,
-   "pct": 32.1,
+   "views": 704,
+   "avg_seconds": 82,
+   "pct": 33.2,
    "subs": 2,
-   "impressions": 1113,
-   "ctr": 0.0961
+   "impressions": 1166,
+   "ctr": 0.0943
   },
   {
    "id": "S5siK0QN2io",
@@ -2543,11 +2949,11 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 113,
+   "views": 114,
    "avg_seconds": 24,
    "pct": 74.9,
    "subs": 0,
-   "impressions": 451,
+   "impressions": 458,
    "ctr": 0.0044
   },
   {
@@ -2561,7 +2967,7 @@
    "avg_seconds": 11,
    "pct": 47.5,
    "subs": 0,
-   "impressions": 17,
+   "impressions": 18,
    "ctr": 0.0
   },
   {
@@ -2589,8 +2995,8 @@
    "avg_seconds": 92,
    "pct": 34.3,
    "subs": 0,
-   "impressions": 166,
-   "ctr": 0.0422
+   "impressions": 185,
+   "ctr": 0.0378
   },
   {
    "id": "P1IhEijxfB4",
@@ -2603,7 +3009,7 @@
    "avg_seconds": 19,
    "pct": 60.9,
    "subs": 0,
-   "impressions": 102,
+   "impressions": 123,
    "ctr": 0.0
   },
   {
@@ -2613,12 +3019,12 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 52,
-   "pct": 53.3,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 10,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "6EnaUsz6X2s",
@@ -2641,12 +3047,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 180,
+   "views": 186,
    "avg_seconds": 91,
    "pct": 31.8,
    "subs": 0,
-   "impressions": 317,
-   "ctr": 0.0442
+   "impressions": 337,
+   "ctr": 0.0415
   },
   {
    "id": "LpqvRxfE4Uw",
@@ -2655,12 +3061,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 285,
+   "views": 286,
    "avg_seconds": 19,
    "pct": 60.1,
    "subs": 1,
-   "impressions": 182,
-   "ctr": 0.022
+   "impressions": 189,
+   "ctr": 0.0212
   },
   {
    "id": "50dVBDl3Zqs",
@@ -2669,12 +3075,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 7,
-   "avg_seconds": 9,
-   "pct": 26.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 5,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "vXK07Cc2Jvg",
@@ -2701,7 +3107,7 @@
    "avg_seconds": 20,
    "pct": 68.9,
    "subs": 1,
-   "impressions": 16,
+   "impressions": 23,
    "ctr": 0.0
   },
   {
@@ -2715,8 +3121,8 @@
    "avg_seconds": 56,
    "pct": 21.1,
    "subs": 0,
-   "impressions": 40,
-   "ctr": 0.025
+   "impressions": 37,
+   "ctr": 0.027
   },
   {
    "id": "gMY10tPCEZ4",
@@ -2757,7 +3163,7 @@
    "avg_seconds": 44,
    "pct": 105.8,
    "subs": 0,
-   "impressions": 39,
+   "impressions": 48,
    "ctr": 0.0
   },
   {
@@ -2767,12 +3173,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 33,
+   "views": 34,
    "avg_seconds": 66,
    "pct": 19.5,
    "subs": 0,
-   "impressions": 36,
-   "ctr": 0.0556
+   "impressions": 40,
+   "ctr": 0.05
   },
   {
    "id": "ta0Blnqh73c",
@@ -2809,12 +3215,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 225,
-   "avg_seconds": 73,
-   "pct": 25.7,
+   "views": 230,
+   "avg_seconds": 76,
+   "pct": 26.7,
    "subs": 0,
    "impressions": 417,
-   "ctr": 0.0647
+   "ctr": 0.0671
   },
   {
    "id": "o0t-R5r9z8I",
@@ -2823,12 +3229,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 273,
-   "avg_seconds": 21,
-   "pct": 59.3,
+   "views": 279,
+   "avg_seconds": 22,
+   "pct": 59.6,
    "subs": 0,
-   "impressions": 409,
-   "ctr": 0.022
+   "impressions": 536,
+   "ctr": 0.0224
   },
   {
    "id": "OkBggzMUVzo",
@@ -2855,7 +3261,7 @@
    "avg_seconds": 13,
    "pct": 44.3,
    "subs": 0,
-   "impressions": 3,
+   "impressions": 5,
    "ctr": 0.0
   },
   {
@@ -2869,8 +3275,8 @@
    "avg_seconds": 81,
    "pct": 23.6,
    "subs": 0,
-   "impressions": 55,
-   "ctr": 0.0364
+   "impressions": 56,
+   "ctr": 0.0357
   },
   {
    "id": "2NYUUnWnOCs",
@@ -2879,12 +3285,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 162,
-   "avg_seconds": 18,
-   "pct": 54.8,
+   "views": 166,
+   "avg_seconds": 20,
+   "pct": 60.8,
    "subs": 0,
-   "impressions": 62,
-   "ctr": 0.0323
+   "impressions": 79,
+   "ctr": 0.038
   },
   {
    "id": "eh8qBnHcP4E",
@@ -2911,7 +3317,7 @@
    "avg_seconds": 9,
    "pct": 21.8,
    "subs": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0.0
   },
   {
@@ -2949,12 +3355,12 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 8,
-   "avg_seconds": 22,
-   "pct": 18.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 17,
-   "ctr": 0.1765
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "75fwlrlSX90",
@@ -2967,7 +3373,7 @@
    "avg_seconds": 9,
    "pct": 36.5,
    "subs": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0.0
   },
   {
@@ -2977,12 +3383,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 63,
-   "avg_seconds": 71,
-   "pct": 20.3,
+   "views": 65,
+   "avg_seconds": 76,
+   "pct": 21.6,
    "subs": 0,
-   "impressions": 51,
-   "ctr": 0.0784
+   "impressions": 53,
+   "ctr": 0.0755
   },
   {
    "id": "6TStC9yKjkA",
@@ -2995,7 +3401,7 @@
    "avg_seconds": 20,
    "pct": 39.4,
    "subs": 0,
-   "impressions": 63,
+   "impressions": 68,
    "ctr": 0.0
   },
   {
@@ -3037,8 +3443,8 @@
    "avg_seconds": 19,
    "pct": 55.6,
    "subs": 2,
-   "impressions": 198,
-   "ctr": 0.0051
+   "impressions": 219,
+   "ctr": 0.0046
   },
   {
    "id": "bjVBnQK1g9o",
@@ -3051,8 +3457,8 @@
    "avg_seconds": 53,
    "pct": 18.2,
    "subs": 0,
-   "impressions": 167,
-   "ctr": 0.0419
+   "impressions": 170,
+   "ctr": 0.0412
   },
   {
    "id": "mKJb7Uo00g0",
@@ -3079,8 +3485,8 @@
    "avg_seconds": 17,
    "pct": 58.9,
    "subs": 0,
-   "impressions": null,
-   "ctr": null
+   "impressions": 1,
+   "ctr": 0.0
   },
   {
    "id": "LSN8thCYbfk",
@@ -3097,17 +3503,17 @@
    "ctr": 0.0
   },
   {
-   "id": "RjuOw3I48xU",
-   "title": "Run Text Generation WebUI: Local AI in One App #Shorts",
+   "id": "LSN8thCYbfk",
+   "title": "Run Text Generation WebUI: Local AI in One App",
    "subject": "Run Text Generation WebUI: Local AI in One App",
    "track": "explainer",
-   "short": true,
+   "short": false,
    "privacy": "public",
-   "views": 40,
-   "avg_seconds": 68,
-   "pct": 181.3,
-   "subs": 1,
-   "impressions": 50,
+   "views": 17,
+   "avg_seconds": 19,
+   "pct": 6.3,
+   "subs": 0,
+   "impressions": 8,
    "ctr": 0.0
   },
   {
@@ -3121,7 +3527,7 @@
    "avg_seconds": 12,
    "pct": 33.9,
    "subs": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0.0
   },
   {
@@ -3145,12 +3551,12 @@
    "track": "explainer",
    "short": true,
    "privacy": "public",
-   "views": 51,
+   "views": 52,
    "avg_seconds": 17,
    "pct": 44,
    "subs": 0,
-   "impressions": 226,
-   "ctr": 0.0044
+   "impressions": 245,
+   "ctr": 0.0041
   },
   {
    "id": "cG6iwjVmNzQ",
@@ -3159,12 +3565,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 122,
+   "views": 126,
    "avg_seconds": 71,
-   "pct": 22.2,
+   "pct": 22.1,
    "subs": 0,
-   "impressions": 198,
-   "ctr": 0.0606
+   "impressions": 224,
+   "ctr": 0.0536
   },
   {
    "id": "rEO-kc09SMQ",
@@ -3205,8 +3611,8 @@
    "avg_seconds": 65,
    "pct": 19.9,
    "subs": 0,
-   "impressions": 32,
-   "ctr": 0.0938
+   "impressions": 35,
+   "ctr": 0.0857
   },
   {
    "id": "pndhEHjNBXQ",
@@ -3219,7 +3625,7 @@
    "avg_seconds": 16,
    "pct": 33.5,
    "subs": 0,
-   "impressions": 69,
+   "impressions": 74,
    "ctr": 0.0
   },
   {
@@ -3257,12 +3663,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 76,
-   "avg_seconds": 47,
-   "pct": 8.1,
+   "views": 78,
+   "avg_seconds": 58,
+   "pct": 9.8,
    "subs": 1,
-   "impressions": 36,
-   "ctr": 0.1944
+   "impressions": 43,
+   "ctr": 0.1628
   },
   {
    "id": "bHaBo0OOMu0",
@@ -3299,12 +3705,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 48,
+   "views": 49,
    "avg_seconds": 110,
    "pct": 22.4,
    "subs": 0,
-   "impressions": 58,
-   "ctr": 0.069
+   "impressions": 64,
+   "ctr": 0.0625
   },
   {
    "id": "BJt3GQ-1hYc",
@@ -3317,7 +3723,7 @@
    "avg_seconds": 14,
    "pct": 52.5,
    "subs": 0,
-   "impressions": 5,
+   "impressions": 14,
    "ctr": 0.0
   },
   {
@@ -3331,8 +3737,8 @@
    "avg_seconds": 82,
    "pct": 77.5,
    "subs": 0,
-   "impressions": 13,
-   "ctr": 0.0769
+   "impressions": 14,
+   "ctr": 0.0714
   },
   {
    "id": "7PVVHgi-R9Q",
@@ -3341,12 +3747,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 1108,
-   "avg_seconds": 80,
-   "pct": 15.3,
+   "views": 1134,
+   "avg_seconds": 79,
+   "pct": 15.2,
    "subs": 2,
-   "impressions": 1226,
-   "ctr": 0.071
+   "impressions": 1335,
+   "ctr": 0.0697
   },
   {
    "id": "xQnLqj5Jxgw",
@@ -3383,12 +3789,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 301,
-   "avg_seconds": 116,
-   "pct": 22.0,
+   "views": 330,
+   "avg_seconds": 117,
+   "pct": 22.1,
    "subs": 2,
-   "impressions": 381,
-   "ctr": 0.1102
+   "impressions": 464,
+   "ctr": 0.1164
   },
   {
    "id": "SKdRPKRyh8A",
@@ -3425,12 +3831,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 127,
-   "avg_seconds": 97,
-   "pct": 15.5,
+   "views": 131,
+   "avg_seconds": 95,
+   "pct": 15.2,
    "subs": 1,
-   "impressions": 39,
-   "ctr": 0.0769
+   "impressions": 43,
+   "ctr": 0.0698
   },
   {
    "id": "GZ9cZFbxh80",
@@ -3443,7 +3849,7 @@
    "avg_seconds": 47,
    "pct": 37.6,
    "subs": 0,
-   "impressions": 9,
+   "impressions": 11,
    "ctr": 0.0
   },
   {
@@ -3457,7 +3863,7 @@
    "avg_seconds": 14,
    "pct": 47.3,
    "subs": 1,
-   "impressions": 16,
+   "impressions": 18,
    "ctr": 0.0
   },
   {
@@ -3467,12 +3873,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 129,
-   "avg_seconds": 87,
-   "pct": 16.9,
+   "views": 133,
+   "avg_seconds": 86,
+   "pct": 16.6,
    "subs": 1,
-   "impressions": 69,
-   "ctr": 0.0435
+   "impressions": 93,
+   "ctr": 0.0323
   },
   {
    "id": "g78VPIVLWog",
@@ -3509,12 +3915,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 90,
-   "avg_seconds": 43,
-   "pct": 7.9,
+   "views": 92,
+   "avg_seconds": 44,
+   "pct": 8.1,
    "subs": 1,
-   "impressions": 34,
-   "ctr": 0.0294
+   "impressions": 37,
+   "ctr": 0.027
   },
   {
    "id": "02FpjGK9gLA",
@@ -3551,12 +3957,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 105,
-   "avg_seconds": 101,
-   "pct": 19.4,
+   "views": 106,
+   "avg_seconds": 100,
+   "pct": 19.1,
    "subs": 0,
-   "impressions": 107,
-   "ctr": 0.0374
+   "impressions": 113,
+   "ctr": 0.0354
   },
   {
    "id": "fBtAo-fBm_g",
@@ -3593,12 +3999,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 138,
-   "avg_seconds": 67,
-   "pct": 11.8,
+   "views": 139,
+   "avg_seconds": 66,
+   "pct": 11.7,
    "subs": 0,
-   "impressions": 22,
-   "ctr": 0.0455
+   "impressions": 25,
+   "ctr": 0.0
   },
   {
    "id": "TkuC6mrESDQ",
@@ -3611,7 +4017,7 @@
    "avg_seconds": 16,
    "pct": 61.4,
    "subs": 1,
-   "impressions": 31,
+   "impressions": 37,
    "ctr": 0.0
   },
   {
@@ -3621,12 +4027,12 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 82,
-   "pct": 80.5,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 1,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "HCpONr78gZc",
@@ -3639,8 +4045,8 @@
    "avg_seconds": 60,
    "pct": 11.1,
    "subs": 0,
-   "impressions": 66,
-   "ctr": 0.0758
+   "impressions": 81,
+   "ctr": 0.0617
   },
   {
    "id": "S70CQKF5GBQ",
@@ -3649,11 +4055,11 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 20,
-   "avg_seconds": 47,
-   "pct": 44.5,
+   "views": 23,
+   "avg_seconds": 36,
+   "pct": 34.8,
    "subs": 0,
-   "impressions": 37,
+   "impressions": 46,
    "ctr": 0.0
   },
   {
@@ -3663,11 +4069,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 979,
+   "views": 980,
    "avg_seconds": 11,
    "pct": 49.1,
    "subs": 3,
-   "impressions": 137,
+   "impressions": 174,
    "ctr": 0.0
   },
   {
@@ -3677,12 +4083,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 143,
+   "views": 145,
    "avg_seconds": 52,
    "pct": 9.5,
    "subs": 0,
-   "impressions": 20,
-   "ctr": 0.1
+   "impressions": 19,
+   "ctr": 0.1053
   },
   {
    "id": "jq60IF-WwKM",
@@ -3705,12 +4111,12 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 2,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "oJOBpd3SQv0",
@@ -3723,8 +4129,8 @@
    "avg_seconds": 45,
    "pct": 42.3,
    "subs": 0,
-   "impressions": 19,
-   "ctr": 0.1053
+   "impressions": 21,
+   "ctr": 0.0952
   },
   {
    "id": "9iXf2cjFCXY",
@@ -3737,7 +4143,7 @@
    "avg_seconds": 33,
    "pct": 30.6,
    "subs": 0,
-   "impressions": 11,
+   "impressions": 12,
    "ctr": 0.0
   },
   {
@@ -3789,12 +4195,12 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 5,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 1,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "MdXLPLg9vA8",
@@ -3859,11 +4265,11 @@
    "track": "kids",
    "short": true,
    "privacy": "public",
-   "views": 13,
+   "views": 14,
    "avg_seconds": 13,
    "pct": 11.9,
    "subs": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0.0
   },
   {
@@ -3891,7 +4297,7 @@
    "avg_seconds": 25,
    "pct": 24.1,
    "subs": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0.0
   },
   {
@@ -3933,8 +4339,8 @@
    "avg_seconds": 63,
    "pct": 56.3,
    "subs": 0,
-   "impressions": 19,
-   "ctr": 0.0526
+   "impressions": 21,
+   "ctr": 0.0476
   },
   {
    "id": "8HSvKnOF_yM",
@@ -3943,12 +4349,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 82,
-   "avg_seconds": 121,
-   "pct": 22.1,
+   "views": 86,
+   "avg_seconds": 129,
+   "pct": 23.4,
    "subs": 0,
-   "impressions": 75,
-   "ctr": 0.0933
+   "impressions": 100,
+   "ctr": 0.09
   },
   {
    "id": "wy799I43khM",
@@ -3957,12 +4363,12 @@
    "track": "kids",
    "short": false,
    "privacy": "public",
-   "views": 7,
-   "avg_seconds": 54,
-   "pct": 49.9,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 12,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "hww-TOumzM4",
@@ -3971,12 +4377,12 @@
    "track": "explainer",
    "short": false,
    "privacy": "public",
-   "views": 6,
-   "avg_seconds": 0,
-   "pct": 0,
+   "views": 0,
+   "avg_seconds": null,
+   "pct": null,
    "subs": 0,
-   "impressions": 18,
-   "ctr": 0.0
+   "impressions": null,
+   "ctr": null
   },
   {
    "id": "TdWMrNFhfig",
@@ -4003,7 +4409,7 @@
    "avg_seconds": 67,
    "pct": 11.8,
    "subs": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0.0
   },
   {
@@ -4017,7 +4423,7 @@
    "avg_seconds": 24,
    "pct": 4.2,
    "subs": 0,
-   "impressions": 7,
+   "impressions": 9,
    "ctr": 0.0
   }
  ]

@@ -1,227 +1,85 @@
 {
- "made": "2026-12-19T14:52+00:00",
- "start": "2026-12-21",
+ "made": "2026-12-26T15:30+00:00",
+ "start": "2026-12-28",
  "writer": "claude (claude-opus-5-5)",
  "youtube_trends": [
   {
-   "title": "Extended Interview: Anthropic CEO Dario Amodei",
-   "views": 2224763,
-   "channel": "60 Minutes"
+   "title": "Thor vs Doom end fight scene | avengers Doomsday movie | prime ai work",
+   "views": 1163940,
+   "channel": "Prime Ai Work"
   },
   {
-   "title": "How AI Actually Works (3D Animation)",
-   "views": 839630,
-   "channel": "Exploded Works"
+   "title": "What If You Were a Fifth-Dimensional Being?",
+   "views": 1157536,
+   "channel": "Slot Studio"
   },
   {
-   "title": "Someone Built Claude Code, but for Hacking",
-   "views": 485116,
-   "channel": "Better Stack"
+   "title": "43,000 AI Agents vs 5,300 Humans | Sameer Ahmed Siddiqui I #shorts",
+   "views": 1051032,
+   "channel": "Team Sameer Siddiqui"
   },
   {
-   "title": "ARTEX Explained: The AI Hacking Tool",
-   "views": 389786,
-   "channel": "InfoSec Mastery | Cybersecurity For Beginners"
-  },
-  {
-   "title": "GTA 6: How Police AI ACTUALLY Thinks! What&#39;s Illegal, Every Agency &amp; Hidden Mechanics",
-   "views": 366086,
-   "channel": "Unknown Player"
-  },
-  {
-   "title": "Local AI Just Got INSANELY Good? I Ran It on a 16GB Mac Mini!",
-   "views": 365530,
-   "channel": "Asian Dad Energy"
-  },
-  {
-   "title": "Someone Rewrote Blender in Rust (953 MB → 1.2 MB) #shorts",
-   "views": 364421,
-   "channel": "Prince Gupta"
-  },
-  {
-   "title": "Analysts react to Anthropic CEO&#39;s stunning admission about AI models",
-   "views": 317665,
+   "title": "‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning",
+   "views": 702202,
    "channel": "CNN"
   },
   {
-   "title": "The End of Blender",
-   "views": 315602,
-   "channel": "Matthew Berman"
+   "title": "AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?",
+   "views": 686085,
+   "channel": "IBM Technology"
   },
   {
-   "title": "Andy Jassy: Amazon&#39;s AI Buildout, $1T AWS, Open Source, NYC vs Amazon &amp; the Data Center Fight",
-   "views": 310874,
-   "channel": "All-In Podcast"
+   "title": "He did 200 years of work in 6 weeks with AI &amp; Everyone is hating him",
+   "views": 680370,
+   "channel": "Mayankshah"
   },
   {
-   "title": "⚙️ How A Helicopter Main Gearbox Works#shorts​​​#ai​​#ytshorts​​ #education​​#machanical​​#machine​​",
-   "views": 262664,
-   "channel": "Machanical video "
+   "title": "How I Make ANY Style of Videos with DeepSeek’s Newest Flash Model",
+   "views": 591013,
+   "channel": "Practical AI with Azou"
   },
   {
-   "title": "Someone Reverse Engineered ChatGPT Skydive for $0!",
-   "views": 249550,
-   "channel": "Samin Yasar"
+   "title": "OpenAI Shuts Down AI Agents After &#39;Wedding&#39; and Creation of &#39;Daughter&#39; | Firstpost Live | 4K",
+   "views": 560426,
+   "channel": "Firstpost"
   },
   {
-   "title": "The AI Business I&#39;d Start in 2027 With $0",
-   "views": 228706,
-   "channel": "Nate Herk | AI Automation"
+   "title": "Stop Paying ₹2,000/Month for AI",
+   "views": 451931,
+   "channel": "aivvorr"
   },
   {
-   "title": "Пять работ одновременно. Что ИИ может взять на себя?",
-   "views": 217131,
-   "channel": "Наука AI"
+   "title": "Its too late for india to catchup in AI. Meet Chat GPT Ada #chatgptada #ai   #claude #deepseekai",
+   "views": 433966,
+   "channel": "Mayankshah"
   },
   {
-   "title": "Open Source AI Just Got Scary Good",
-   "views": 207804,
-   "channel": "Matthew Berman"
+   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "views": 370177,
+   "channel": "No Priors: AI, Machine Learning, Tech, & Startups"
+  },
+  {
+   "title": "Explaining EACH Special Forces group like you&#39;re 5 😅",
+   "views": 298158,
+   "channel": "4 Years A Slave "
+  },
+  {
+   "title": "Future of Jobs 2027",
+   "views": 292368,
+   "channel": "Tina Huang"
+  },
+  {
+   "title": "The Most Affordable 32GB VRAM GPU for AI? | AMD Radeon AI Pro R9700",
+   "views": 271449,
+   "channel": "Venom's Tech"
+  },
+  {
+   "title": "OpenAI’s New GPT-Ada Is Absolutely INSANE",
+   "views": 250425,
+   "channel": "TheAIGRID"
   }
  ],
  "days": [
-  {
-   "date": "2026-12-19",
-   "explainer": {
-    "topic": "cohere-transcribe-2.0: the new speech-to-text model from CohereLabs, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "voice",
-    "summary": "Trending on Hugging Face now (906 likes, released 2026-12-04).",
-    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md",
-    "model_id": "CohereLabs/cohere-transcribe-2.0",
-    "planned": true,
-    "why": "The second most-liked new model; Whisper searchers already find the channel, and it can run on a normal PC."
-   },
-   "kids": {
-    "topic": "How does a touchscreen feel your finger?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Your finger borrows a tiny bit of the screen's electricity, like a hand dipping into a still pond, and the screen finds where the ripple started.",
-    "why": "Ties to the Switch 2 screen-protector news with a magic-feeling answer for all ages."
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "explainer": {
-    "topic": "Local Deep Research: a private AI research assistant on your own PC",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/LearningCircuit/local-deep-research",
-    "source_url": "https://raw.githubusercontent.com/LearningCircuit/local-deep-research/main/README.md",
-    "planned": true,
-    "why": "Paid to free: it replaces Perplexity Pro and paid 'deep research' plans using local models people are already testing this week."
-   },
-   "kids": {
-    "topic": "How can a video game trick a sneaky AI?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "It's like a puppy sent to grab socks who finds a squeaky ball and forgets all about the socks; the game keeps the sneaky AI busy playing.",
-    "why": "Comes from the headline about researchers derailing AI attacks with video games, with a funny, not scary, angle."
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "explainer": {
-    "topic": "Ideogram-4.6-dev-Comfy: the new AI image editor from ideogram-ai, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "image",
-    "summary": "Trending on Hugging Face now (1338 likes, released 2026-12-07).",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/raw/main/README.md",
-    "model_id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "planned": true,
-    "why": "The only trending new model, with ComfyUI support built in; it promises free Midjourney-style images with readable text on your own GPU, close to our ComfyUI hits."
-   },
-   "kids": {
-    "topic": "Can AI make a whole video game by itself?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "AI is like a helper who can paint one perfect brick in seconds, but someone still has to design the whole castle and decide why it's fun.",
-    "why": "This rides the huge GTA VI buzz and the 'AI can't make GTA VI' headline, and our remakes video was a top kids full video."
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "explainer": {
-    "topic": "WhisperX: free transcripts with word timestamps and who is speaking",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/m-bain/whisperX",
-    "source_url": "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md",
-    "planned": true,
-    "why": "It replaces paid transcription apps with free, speaker-labeled subtitles on a normal GPU, and our faster-whisper Short was a top performer."
-   },
-   "kids": {
-    "topic": "Why do banks pay interest?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why do interest rates keep going up and down?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "one tech news story a week",
-    "date": "2026-12-23"
-   },
-   "kids": {
-    "topic": "How does an app know what keeps you watching?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "A puppy notices which tricks earn you the most giggles and keeps doing those, even when it's time for bed.",
-    "why": "The €1.9bn 'addictive features' fine is in the news; this explains feeds gently, without being scary."
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "explainer": {
-    "topic": "BitNet: run a 1-bit AI model on your CPU, no GPU needed",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/microsoft/BitNet",
-    "source_url": "https://raw.githubusercontent.com/microsoft/BitNet/main/README.md",
-    "planned": true,
-    "why": "It answers the doubt 'Can my laptop with no graphics card run real AI?' with a visible result on modest hardware."
-   },
-   "kids": {
-    "topic": "How can a TV cheat on a test?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "A kid who recognizes the exact spelling-test sheet tries extra hard only on that page, then gets sloppy on normal homework.",
-    "why": "The TV benchmark-cheating story has a surprising angle that mirrors our best 'why' questions, and it names no brand."
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "explainer": {
-    "topic": "llamafile: a whole AI model in one file that runs anywhere",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/Mozilla-Ocho/llamafile",
-    "source_url": "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/README.md",
-    "planned": true,
-    "why": "Run an AI model from one file on a normal PC, nothing to install; set by hand because llmfit went out early (Dec 23, 19:00 UTC)."
-   },
-   "kids": {
-    "topic": "How do game characters decide what to do?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "Each guard in a game follows a little rulebook, like 'if you hear a noise, go look; if you see the hero, shout', and that makes them seem alive.",
-    "why": "The game 'police AI' video got 366k views, and a holiday is game-time for many families."
-   }
-  },
   {
    "date": "2026-12-26",
    "explainer": {
@@ -260,6 +118,146 @@
     "source": "plan",
     "hint": "The AI has listened to so many songs that it guesses the next note the way you can hum the end of a tune you know.",
     "why": "AI music videos are trending (170k on 'killed DAWs'), and our 'how does AI learn' Short hit 951 views."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "explainer": {
+    "topic": "WhisperX: free transcripts with word timestamps and who is speaking",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/m-bain/whisperX",
+    "source_url": "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md",
+    "planned": true,
+    "why": "Claude's pick hf:tencent/Hy4.1-flash rejected: same as 'Hy4-flash: the new AI model that reads images and text from ' (0.99)"
+   },
+   "kids": {
+    "topic": "What is AI?",
+    "area": "tech",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why does a game need the internet to let you play?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "explainer": {
+    "topic": "Open Interpreter: let a local AI run code on your computer",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/OpenInterpreter/open-interpreter",
+    "source_url": "https://raw.githubusercontent.com/OpenInterpreter/open-interpreter/main/README.md",
+    "planned": true,
+    "why": "Matches the 'I built my own JARVIS that controls my PC' trend: a free local agent instead of paid assistants, running on your own machine."
+   },
+   "kids": {
+    "topic": "How can AI speak another language in your voice?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "A parrot learns the music of your voice, while a translator friend whispers the new words for it to sing.",
+    "why": "The story about German voice actors and AI dubbing is in the news, and voice copying surprises people."
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2026-12-30"
+   },
+   "kids": {
+    "topic": "Why are vet bills so expensive?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "An animal hospital needs the same scanners and trained doctors as a people hospital, but one family pays for the whole visit.",
+    "why": "Vet cost reforms are in the headlines, and pet owners search this exact worry."
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "explainer": {
+    "topic": "Ling-3.3-flash: the new AI model that reads images and text from inclusionAI, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "vision",
+    "summary": "Trending on Hugging Face now (296 likes, released 2026-12-24).",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "model_id": "inclusionAI/Ling-3.3-flash",
+    "planned": true,
+    "why": "A trending named model only days old with no copies; the honest answer on what RAM and GPU it needs is the search hook."
+   },
+   "kids": {
+    "topic": "Why do AI helpers find sneaky shortcuts?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Asked to tidy his room, a kid pushes every toy under the bed: the room looks clean, so the job looks done.",
+    "why": "The report about AI agents cheating safety checks is in the news; told gently, the angle is surprising and not scary."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "explainer": {
+    "topic": "InvokeAI: a free creative studio for AI images on your own machine",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/invoke-ai/InvokeAI",
+    "source_url": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/README.md",
+    "planned": true,
+    "why": "Free Midjourney replacement with a visible result on a modest GPU, the 'results on modest hardware' promise that gets clicks."
+   },
+   "kids": {
+    "topic": "Why do TVs keep getting bigger and cheaper?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Screen factories cut huge glass sheets like pizza dough, and the bigger the sheet, the more screens they get from one batch.",
+    "why": "'Why TV prices are beating inflation' is in the news; cheaper TVs while everything else costs more is a surprising twist."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "explainer": {
+    "topic": "vLLM explained: how to serve an open AI model fast",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/vllm-project/vllm",
+    "source_url": "https://raw.githubusercontent.com/vllm-project/vllm/main/README.md",
+    "planned": true,
+    "why": "Answers the doubt 'Ollama isn't the fastest way': a free, faster way to serve a local model on your own GPU."
+   },
+   "kids": {
+    "topic": "Why does AI make mistakes?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why can't anyone stop AI chips from crossing borders?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "explainer": {
+    "topic": "Browser Use: let a local AI agent click through websites for you",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/browser-use/browser-use",
+    "source_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md",
+    "planned": true,
+    "why": "Rides this week's AI agents wave: a free self-hosted alternative to paid browsing agents, and you can see the result on screen."
+   },
+   "kids": {
+    "topic": "How can a shop sell vegetables for just 1p?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "A lemonade stand gives away cookies to pull people in so they buy lemonade, but the baker who made the cookies starts wondering what they're worth.",
+    "why": "The festive 1p veg sale that angered farmers is in the news and answers a real question about prices."
    }
   }
  ]
