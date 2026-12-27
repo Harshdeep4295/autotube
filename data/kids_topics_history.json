@@ -821,5 +821,17 @@
     "lead": "ava",
     "story": "Mia's cookie bakery the day after Christmas / seasonal demand (how much people want something at a certain time of year) = the rush for Ava's star-shaped Christmas cookie boxes, which stops the moment Christmas is over; holding cost (what it costs to keep unsold stuff around) = the shelf space the 10 leftover boxes take up, and the freshness they lose every day they sit there; clearance sale (sell",
     "date": "2026-12-26T03:55:11+00:00"
+  },
+  {
+    "topic": "How can AI make a song?",
+    "area": "ai",
+    "source": "plan",
+    "world": "robot workshop",
+    "opening": "Raj's robot learns it from scratch, and so will you.",
+    "ending": "Hum any tune you know, and notice your brain guessing the next note.",
+    "shape": "problem and fix",
+    "lead": "raj",
+    "story": "Zoe's robot workshop and a music robot / generative AI (an AI that makes something new, like a song) = the music robot in Zoe's workshop that Raj wants to write a brand-new song for the workshop party; training (letting the AI study lots of examples) = Raj playing every song on his laptop to the robot, so its chip can store which notes tend to follow which; next-note prediction (guessing the most ",
+    "date": "2026-12-27T03:55:36+00:00"
   }
 ]
