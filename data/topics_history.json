@@ -588,5 +588,13 @@
     "timestamp": "2026-12-26T03:35:11.760575",
     "used_at": "2026-12-26T03:35:11.760575",
     "source": "bank"
+  },
+  {
+    "topic": "NemoChonk-Flash-422B-A24B-Preview: the new AI model that reads images and text from mistralai, and can you run it at home?",
+    "normalized_topic": "nemochonkflash422ba24bpreview the new ai",
+    "timestamp": "2026-12-27T03:38:07.244251",
+    "used_at": "2026-12-27T03:38:07.244251",
+    "source": "trend",
+    "theme": "vision"
   }
 ]
