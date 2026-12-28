@@ -833,5 +833,17 @@
     "lead": "raj",
     "story": "Zoe's robot workshop and a music robot / generative AI (an AI that makes something new, like a song) = the music robot in Zoe's workshop that Raj wants to write a brand-new song for the workshop party; training (letting the AI study lots of examples) = Raj playing every song on his laptop to the robot, so its chip can store which notes tend to follow which; next-note prediction (guessing the most ",
     "date": "2026-12-27T03:55:36+00:00"
+  },
+  {
+    "topic": "What is AI?",
+    "area": "tech",
+    "source": "bank",
+    "world": "pizza shop",
+    "opening": "One cheese slice, set out too early, holds your whole answer.",
+    "ending": "And a smart guess is still just a guess.",
+    "shape": "mystery",
+    "lead": "kim",
+    "story": "Mia's pizza shop and its counter robot / AI (artificial intelligence: a computer that learns from examples instead of only following steps a person wrote) = the counter robot in Mia's pizza shop, which starts setting out slices for people before they order, though nobody ever told it to; learning from data (studying lots of past examples) = the robot reading its laptop's long list of every order: ",
+    "date": "2026-12-28T03:54:50+00:00"
   }
 ]
