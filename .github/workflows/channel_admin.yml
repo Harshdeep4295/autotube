@@ -61,7 +61,7 @@ jobs:
           IN_TITLE: ${{ inputs.title }}
         run: |
           args=("$IN_ACTION")
-          if [ -n "$IN_VIDEO" ]; then args+=(--video "$IN_VIDEO"); fi
+          if [ -n "$IN_VIDEO" ]; then args+=("--video=$IN_VIDEO"); fi   # = form: IDs can start with a dash
           if [ -n "$IN_PLAYLIST" ]; then args+=(--playlist "$IN_PLAYLIST"); fi
           if [ "$IN_ACTION" = "playlist-fill" ]; then args+=(--track "${IN_TRACK:-explainer}"); fi
           if [ "$IN_ACTION" = "retitle" ]; then args+=(--title "$IN_TITLE"); fi
