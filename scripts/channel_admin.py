@@ -21,6 +21,9 @@ Shorts) that is not in the playlist yet, oldest first.
 each). It prints each title first, refuses a video that is not on this channel, and does nothing unless
 N equals the number of IDs. With --dry-run it only lists them.
 
+`retitle --video ID --title "New title"` renames one of the channel's videos and keeps its description,
+tags and category. It prints the old title so it can be put back. With --dry-run it only prints.
+
 `reach-job` starts YouTube's daily reach report (thumbnail impressions and click rate).
 
 `status` only reads. The others change the channel and say what they did.
@@ -213,14 +216,37 @@ def delete(yt, ids: list, confirm: int, dry_run: bool) -> None:
         print(f"  deleted {vid}: {title}")
 
 
+def retitle(yt, vid: str, title: str, dry_run: bool) -> None:
+    title = title.strip()
+    if not vid or not title or len(title) > 100 or "<" in title or ">" in title:
+        sys.exit("retitle needs --video and a --title of 1-100 characters without < or >")
+    mine = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    items = yt.videos().list(part="snippet", id=vid).execute().get("items", [])
+    if not items or items[0]["snippet"]["channelId"] != mine:
+        sys.exit(f"retitle: {vid} is not a video on this channel")
+    sn = items[0]["snippet"]
+    print(f"  old title: {sn['title']}")
+    print(f"  new title: {title}")
+    if dry_run or sn["title"] == title:
+        return
+    body = {"id": vid, "snippet": {"title": title, "categoryId": sn["categoryId"],
+                                   "description": sn.get("description", ""), "tags": sn.get("tags", [])}}
+    for keep in ("defaultLanguage", "defaultAudioLanguage"):
+        if sn.get(keep):
+            body["snippet"][keep] = sn[keep]
+    yt.videos().update(part="snippet", body=body).execute()
+    print(f"  renamed {vid}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("action", choices=["status", "playlist-add", "home-section", "home-first", "playlist-fill",
-                                       "topic-fill", "home-remove", "reach-job", "delete"])
+                                       "topic-fill", "home-remove", "reach-job", "delete", "retitle"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--video", default="")
     ap.add_argument("--playlist", default="")
     ap.add_argument("--track", default="explainer", choices=["explainer", "kids"])
+    ap.add_argument("--title", default="")
     ap.add_argument("--confirm", type=int, default=0, help="delete: the number of videos, typed again")
     a = ap.parse_args()
     agent = UploadAgent()
@@ -238,6 +264,8 @@ def main() -> None:
         topic_fill(agent, a.dry_run)
     elif a.action == "delete":
         delete(agent.youtube, [v.strip() for v in a.video.split(",") if v.strip()], a.confirm, a.dry_run)
+    elif a.action == "retitle":
+        retitle(agent.youtube, a.video, a.title, a.dry_run)
     elif a.action == "reach-job":
         reach_job(agent)
     elif a.action == "home-remove":

@@ -208,6 +208,10 @@ LAST_RULE = ("This is the LAST chapter: exactly ONE shot uses the cta_end scene,
              "payoff out loud and starts \"That is how\" or \"Now you know\" (\"That is how you run Whisper on your own PC: "
              "install it, pick a model, transcribe.\").")
 MIDDLE_RULE = "This is a middle chapter: do not greet or say goodbye."
+# Only ~7% reach the final shot; about a third are still watching at the end of chapter 2 (Wan2GP retention).
+SUBSCRIBE_RULE = ("This is a middle chapter: do not greet or say goodbye. Its LAST shot is one short line, at most "
+                  "14 words, inviting viewers who like running AI on their own computer to subscribe for a new free "
+                  "tool every day; never beg, never mention likes or bells.")
 
 REPAIR_USER = """Your previous answer could not be used: {error}
 Return the corrected JSON only, following the same format and rules."""

@@ -261,12 +261,29 @@ def earlier_videos(limit: int = 3, skip_url: str = "") -> list:
     return [{"title": v["title"].split(" (")[0], "url": v["url"]} for v in kids[-limit:][::-1]]
 
 
+def latest_tool_video() -> Optional[Dict]:
+    """The newest full 'Run X' tool video in the posted log: kids viewers get one step towards the videos that
+    bring subscribers (3 per 1,000 views against about 1 for kids)."""
+    try:
+        log = json.loads(Path(config.POSTED_FILE).read_text())
+    except (OSError, json.JSONDecodeError):
+        return None
+    for v in reversed(log if isinstance(log, list) else []):
+        t = v.get("title", "")
+        if v.get("url") and t.lower().startswith("run ") and "#shorts" not in t.lower():
+            return {"title": t, "url": v["url"]}
+    return None
+
+
 def description_for(script: Dict, skip_url: str = "") -> str:
     body = script.get("description", "").strip()
     question = str(script.get("title", "")).split(" (")[0].strip()
     if question.endswith("?") and question.lower() not in body[:160].lower():
         body = f"{question} {body}"
     parts = [body]
+    tool = latest_tool_video()
+    if tool:
+        parts.append(f"Try AI on your own computer, free: {tool['title']} {tool['url']}")
     amap = (script.get("analogy") or {}).get("map") or []
     if amap:
         parts.append("Key terms in this video:\n" + "\n".join(

@@ -165,8 +165,20 @@ def short_meta(full: Dict, full_url: str) -> Dict:
     title = str(full.get("title", "")).strip()
     first_para = str(full.get("description", "")).strip().split("\n\n")[0]
     desc = f"Watch the full video: {full_url}\n\n{first_para}\n\n#Shorts" if full_url else f"{first_para}\n\n#Shorts"
-    return {"title": f"{title[:90]} #Shorts", "description": desc[:4900].replace("<", "").replace(">", ""),
-            "tags": full.get("tags", [])}
+    return {"title": short_title(title, str(full.get("short_hook", ""))), "tags": full.get("tags", []),
+            "description": desc[:4900].replace("<", "").replace(">", "")}
+
+
+def short_title(title: str, hook: str) -> str:
+    """The Short's own title, so the channel page does not show every video twice: the hook question plus
+    the tool's name ('One tool reads emails, ebooks, even video? Docling #Shorts'). No hook → the old title."""
+    tool = title.split(":")[0]
+    tool = re.sub(r"^(run|install|use|try)\s+|\s+(locally|offline)$", "", tool.strip(), flags=re.I).strip()
+    hook = hook.strip()
+    if not hook:
+        return f"{title[:90]} #Shorts"
+    name = "" if tool.lower() in hook.lower() else f" {tool}"
+    return f"{hook[:80 - len(name)]}{name} #Shorts"
 
 
 if __name__ == "__main__":

@@ -272,7 +272,8 @@ class ExplainerScriptAgent:
         ch = chs[idx]
         target = int(ch["target_words"])
         n_shots = max(4, round(target / WORDS_PER_SHOT))
-        position = P.first_rule(self.hook_style, self.kind) if idx == 0 else P.LAST_RULE if idx == len(chs) - 1 else P.MIDDLE_RULE
+        position = P.first_rule(self.hook_style, self.kind) if idx == 0 else P.LAST_RULE if idx == len(chs) - 1 else \
+            P.SUBSCRIBE_RULE if idx == 1 and len(chs) >= 4 and self.kind != "story" else P.MIDDLE_RULE
         base = dict(
             index=idx + 1, count=len(chs), title=outline["title"],
             chapter_titles=" | ".join(c.get("title", "") for c in chs), chapter_title=ch.get("title", ""),
