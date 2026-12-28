@@ -206,7 +206,7 @@ class ExplainerAgent:
         thumb_png = out / "thumbnail.png"
         self._remotion(["still", "src/index.ts", "Thumbnail", str(thumb_png), "--props=" + json.dumps({
             "text": safe.get("thumbnail_text") or safe.get("title", "")[:30],
-            "subtext": safe.get("thumbnail_subtext", ""),
+            "subtext": safe_subtext(safe.get("thumbnail_subtext", "")),
             "icon": safe.get("thumbnail_icon", "lightbulb"),
             "channel": config.CHANNEL_NAME,
         })], 300)
@@ -293,11 +293,52 @@ def hashtags_for(title: str, repo: str = "") -> str:
     return " ".join(tags + ["#LocalAI", "#OpenSource"])
 
 
+FILLER = re.compile(r"\s*(This video (explains|shows|covers)[^.]*\.|[^.]*using only what the project (itself )?documents\.)",
+                    re.I)
+
+
+def clean_description(description: str) -> str:
+    """Drop filler sentences that waste the two lines shown above '...more'."""
+    return FILLER.sub("", description.strip()).strip()
+
+
+def search_lead(title: str, repo: str = "") -> str:
+    """The two lines above '...more' (the search snippet): what the video gives, in the words people type,
+    then the project link. 'Run Docling Locally: …' + 'docling-project/docling' →
+    'How to install and run Docling on your own computer: free, open source, no cloud.\nDocling on GitHub: …'."""
+    tool = tool_label(title, repo)
+    if not tool or not repo:
+        return ""
+    device = "phone" if re.search(r"\b(phone|android|iphone)\b", title, re.I) else "computer"
+    return (f"How to install and run {tool} on your own {device}: free, open source, no cloud.\n"
+            f"{tool} on GitHub: https://github.com/{repo.strip('/')}")
+
+
+def tool_label(title: str, repo: str = "") -> str:
+    """The tool's name as the title spells it ('Run Docling Locally: …' → 'Docling')."""
+    name = repo.strip("/").split("/")[-1] if repo else ""
+    head = re.sub(r"^(run|install|use|understanding|build|try)\s+", "", title.split(":")[0].strip(), flags=re.I)
+    head = re.sub(r"\s+(locally|offline|at home|on your (own )?(pc|computer|laptop|gpu))\b.*$", "", head, flags=re.I)
+    if name and _alnum(name).lower() in _alnum(head).lower():
+        return head.strip()
+    return name
+
+
+BAD_SUBTEXT = re.compile(r"non.?commercial|limited|slow|paid|beta|preview|license|licence|not\b|no gpu needed\?", re.I)
+
+
+def safe_subtext(text: str) -> str:
+    """Thumbnail subtext sells the video; a drawback ('NON-COMMERCIAL', 'SLOW') is dropped."""
+    text = str(text or "").strip()
+    return "" if BAD_SUBTEXT.search(text) else text
+
+
 def description_with_chapters(description: str, chapters: List[Dict], sources: List[Dict], title: str = "",
                               repo: str = "") -> str:
     """Append chapter timestamps, sources and three hashtags to the YouTube description."""
-    head, _, rest = description.strip().partition("\n\n")
-    parts = [head, f"Subscribe for a new local AI video every day: {config.CHANNEL_URL}?sub_confirmation=1"
+    head, _, rest = clean_description(description).partition("\n\n")
+    lead = search_lead(title, repo)
+    parts = [lead, head, f"Subscribe for a new local AI video every day: {config.CHANNEL_URL}?sub_confirmation=1"
              if config.CHANNEL_URL else "", rest]
     if chapters:
         parts.append("Chapters:\n" + "\n".join(f"{fmt_ts(c['t'])} {c['title']}" for c in chapters))

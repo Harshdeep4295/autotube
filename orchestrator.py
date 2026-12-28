@@ -179,7 +179,8 @@ class Orchestrator:
                 if rendered.get("short_path"):
                     from agents.explainer_short import short_meta as explainer_short_meta
                     result["short"] = self._upload_short(
-                        uploader, rendered["short_path"], explainer_short_meta(upload_script, up.get("url", "")),
+                        uploader, rendered["short_path"], explainer_short_meta(dict(upload_script, short_hook=script.get("short_hook", "")),
+                                                                 up.get("url", "")),
                         config.EXPLAINER_SHORT_PUBLISH_AT_UTC or config.EXPLAINER_PUBLISH_AT_UTC, publish_at)
             result["success"] = True
         except Exception as e:  # noqa: BLE001 — one failed video must not stop the run

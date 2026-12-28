@@ -143,7 +143,7 @@ Rules:
 | `tests.yml` | every push / PR | pytest, scene overflow tests + `tsc`, end-to-end fixture render + QA |
 | `explainer.yml` | daily 03:17 UTC + manual | Scheduled runs **upload** unless repo variable `SCHEDULED_DRY_RUN=true`. Manual `dry_run` defaults to true. 90 min timeout |
 | `kids_explainer.yml` | daily 03:47 UTC + manual | Scheduled runs **upload** because repo variable `KIDS_SCHEDULED_DRY_RUN=false` is set (the workflow default is dry). 45 min timeout |
-| `channel_admin.yml` | manual | `status` (read-only), `playlist-add`, `playlist-fill` (all public videos of one track), `home-section` on the YouTube channel; `delete` (comma-separated IDs, `confirm` = their count, no undo) |
+| `channel_admin.yml` | manual | `status` (read-only), `playlist-add`, `playlist-fill` (all public videos of one track), `home-section` on the YouTube channel; `delete` (comma-separated IDs, `confirm` = their count, no undo); `retitle` (one video, keeps description and tags) |
 | `link_comments.yml` | daily 19:17 UTC + manual | Comments "▶ Full video: <link>" from the channel on each public Short that lacks one. Manual `dry_run` defaults to true |
 | `post_reels.yml` | manual | Posts the Short of an earlier kids run (by run ID) to Instagram and/or Facebook |
 | `youtube_stats.yml` | manual | Read-only YouTube Analytics (per-video views, watch time, share watched, traffic sources) printed in the run log |
