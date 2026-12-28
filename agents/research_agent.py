@@ -22,7 +22,7 @@ import json
 import logging
 import os
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import List, Dict, Optional
@@ -230,8 +230,13 @@ class ResearchAgent:
                 # (known lab, TREND_BIG_LIKES+) gets another, else a how-it-works / tool topic.
                 # With a week plan for today, only a big release replaces the planned topic.
                 after_trend = config.TREND_ALTERNATE and bool(history) and history[-1].get("source") == "trend"
-                from agents.trend_agent import trending_topic
-                trend = trending_topic(history, big_only=after_trend or planned is not None)
+                from agents.trend_agent import trending_topic, within
+                now = datetime.now(timezone.utc)
+                trend_lately = any(h.get("source") == "trend" and within(h, now, config.TREND_OVER_PLAN_DAYS)
+                                   for h in history)
+                # a planned day gives way to at most one trend a week (three "Not on 16 GB" videos in 9 days)
+                trend = None if (planned and trend_lately) else \
+                    trending_topic(history, big_only=after_trend or planned is not None)
                 if trend:
                     logger.info(f"  ✓ {trend['topic'][:70]} (trending now)")
                     if record:
@@ -356,13 +361,14 @@ class ResearchAgent:
             logger.info(f"  – week plan topic already made, skipped: {t['topic'][:70]}")
             return None
         from agents.topic_judge import same_as
-        dup = same_as(t["topic"], self._made(history), "explainer")
+        locked = bool(t.get("locked"))   # checked by hand against the channel: only the hard rules apply
+        dup = same_as(t["topic"], self._made(history), "explainer", use_judge=not locked)
         if dup:
             logger.info(f"  – week plan topic is the same as '{dup[1][:50]}' ({dup[0]:.2f}), skipped")
             return None
         from agents.trend_agent import recent_themes, theme
         kind = theme(t["topic"])
-        if kind != "language" and kind in recent_themes(history) and not t.get("model_id"):
+        if not locked and kind != "language" and kind in recent_themes(history) and not t.get("model_id"):
             logger.info(f"  – week plan topic is a {kind} video like one this week, skipped: {t['topic'][:60]}")
             return None
         if t.get("model_id"):

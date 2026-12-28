@@ -30,5 +30,8 @@ def for_today(track: str, today: Optional[str] = None) -> Optional[Dict]:
     today = today or datetime.now(timezone.utc).date().isoformat()
     for day in load().get("days", []):
         if day.get("date") == today and day.get(track):
-            return dict(day[track])
+            entry = dict(day[track])
+            if day.get("locked"):        # set on the day; the checks read it from the entry
+                entry["locked"] = True
+            return entry
     return None

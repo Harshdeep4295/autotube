@@ -64,7 +64,10 @@ def explainer_bank(history: List[Dict], titles: List[str]) -> List[Dict]:
 
 
 def hf_models(history: List[Dict]) -> List[Dict]:
-    from agents.trend_agent import HF_TRENDING, age_days, rank
+    from agents.trend_agent import HF_TRENDING, age_days, paused, rank
+    if paused():
+        logger.info(f"Trend videos paused until {config.TREND_PAUSE_UNTIL}: no models offered to the planner")
+        return []
     try:
         r = requests.get(HF_TRENDING, timeout=20, headers={"User-Agent": "AutoTube/1.0"})
         r.raise_for_status()
@@ -331,6 +334,13 @@ def take_kept_days(check: "Checker", dates: List[str], today: str) -> None:
                 check.take_kids(kid["topic"])
 
 
+def locked_days() -> set:
+    """Days of the current plan marked "locked": true (a plan checked and set by hand, e.g. the 30 days from
+    2026-12-29): the Saturday run plans around them and never replaces them."""
+    from agents.week_plan import load
+    return {d["date"] for d in load().get("days", []) if d.get("locked") and d.get("date")}
+
+
 def start_date(text: str, today: Optional[date] = None) -> date:
     today = today or datetime.now(timezone.utc).date()
     if text == "tomorrow":
@@ -359,6 +369,13 @@ def main() -> int:
     a = ap.parse_args()
     start = start_date(a.start)
     dates = [(start + timedelta(days=i)).isoformat() for i in range(a.days)]
+    locked = locked_days()
+    if locked & set(dates):
+        logger.info(f"Kept as set by hand (locked): {', '.join(sorted(locked & set(dates)))}")
+    dates = [d for d in dates if d not in locked]
+    if not dates:
+        logger.info("Every day of this range is locked — nothing to plan")
+        return 0
 
     # 1. content database
     videos, yt = [], None

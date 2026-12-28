@@ -3,10 +3,12 @@
 from agents import trend_agent as T
 
 
-def test_giant_models_are_skipped_but_big_famous_ones_pass():
+def test_only_models_that_fit_a_home_pc_pass():
     assert not T.runs_at_home({"safetensors": {"total": 1_779_752_648_320}})   # LongCat-2.5
-    assert T.runs_at_home({"safetensors": {"total": 763_205_315_794}})        # DeepSeek-V4.1-Flash
+    assert not T.runs_at_home({"safetensors": {"total": 763_205_315_794}})    # DeepSeek-V4.1-Flash: "no" again
     assert T.runs_at_home({"safetensors": {"total": 27_800_000_000}})
+    assert not T.runs_at_home({"id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"})   # size from the name
+    assert T.runs_at_home({"id": "org/Small-8B-Instruct"})
     assert T.runs_at_home({})                                                   # size unknown
 
 

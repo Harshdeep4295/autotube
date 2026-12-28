@@ -164,11 +164,11 @@ class KidsTopicAgent:
         area = self.next_area(hist)
         from agents.topic_judge import same_as
 
-        def new(q: str) -> bool:
+        def new(q: str, use_judge: bool = True) -> bool:
             if norm(q) in used or too_close(q, everything):
                 logger.info(f"[kids-topics] '{q}' was already made (same words) — skipped")
                 return False
-            dup = same_as(q, everything, "kids")
+            dup = same_as(q, everything, "kids", use_judge=use_judge)
             if dup:
                 logger.info(f"[kids-topics] '{q}' is the same as '{dup[1]}' ({dup[0]:.2f}) — skipped")
             return not dup
@@ -176,7 +176,8 @@ class KidsTopicAgent:
         if count == 1:
             from agents.week_plan import for_today
             planned = for_today("kids")
-            if planned and planned.get("topic") and new(planned["topic"]):
+            # a locked day was checked by hand: only the word rules and the hard meaning threshold apply
+            if planned and planned.get("topic") and new(planned["topic"], use_judge=not planned.get("locked")):
                 logger.info(f"[kids-topics] → {planned['topic']} ({planned.get('area') or '?'}, from the week plan)")
                 return [planned]
         picks: List[Dict] = []
