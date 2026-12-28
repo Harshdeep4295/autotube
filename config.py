@@ -77,9 +77,15 @@ class Config:
     EXPLAINER_TRENDS: bool = field(default_factory=lambda: os.getenv("EXPLAINER_TRENDS", "true").lower() == "true")
     TREND_MAX_AGE_DAYS: int = field(default_factory=lambda: int(os.getenv("TREND_MAX_AGE_DAYS", "14")))
     TREND_MIN_LIKES: int = field(default_factory=lambda: int(os.getenv("TREND_MIN_LIKES", "250")))
-    # skip new models bigger than this (billions of parameters). Not lower: DeepSeek-V4.1-Flash (763 B)
-    # still did well because people search the name; LongCat-2.5 (1.8 trillion) got 19 views
-    TREND_MAX_PARAMS_B: float = field(default_factory=lambda: float(os.getenv("TREND_MAX_PARAMS_B", "1000")))
+    # skip new models bigger than this (billions of parameters): "Can you run it at home?" only works when
+    # the answer can be yes. At 1000 three "Not on 16 GB" videos (95B, Nemotron, 422B) went out in 9 days.
+    TREND_MAX_PARAMS_B: float = field(default_factory=lambda: float(os.getenv("TREND_MAX_PARAMS_B", "70")))
+    # No trend video before this date (YYYY-MM-DD): the owner paused them on 2026-12-28 for 30 days.
+    TREND_PAUSE_UNTIL: str = field(default_factory=lambda: os.getenv("TREND_PAUSE_UNTIL", "2027-01-28"))
+    # A model family (NemoChonk Nano / NemoChonk Flash) gets one video in this many days.
+    TREND_FAMILY_DAYS: int = field(default_factory=lambda: int(os.getenv("TREND_FAMILY_DAYS", "30")))
+    # A trend replaces a planned topic only when no trend went out in this many days.
+    TREND_OVER_PLAN_DAYS: int = field(default_factory=lambda: int(os.getenv("TREND_OVER_PLAN_DAYS", "7")))
     # Trend videos alternate with how-it-works / tool videos: no trend the day after a trend.
     TREND_ALTERNATE: bool = field(default_factory=lambda: os.getenv("TREND_ALTERNATE", "true").lower() == "true")
     # On the day after a trend, only a big release still wins: a known lab with this many likes.

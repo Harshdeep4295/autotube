@@ -15,7 +15,7 @@ The model card is the source text the script is checked against.
 
 import logging
 import re
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from typing import Dict, List, Optional
 
 import requests
@@ -147,10 +147,62 @@ def covered(model_id: str, history: List[Dict]) -> bool:
     return False
 
 
+SIZE_IN_NAME = re.compile(r"(?<![a-z0-9.])(\d+(?:\.\d+)?)\s?([bt])(?![a-z])", re.I)
+
+
 def params_b(m: Dict) -> Optional[float]:
-    """Total parameters in billions from the model's weight files, or None when Hugging Face does not say."""
+    """Total parameters in billions from the model's weight files, else from its name
+    ('NemoChonk-Flash-422B-A24B' → 422, the first size is the total), or None."""
     total = (m.get("safetensors") or {}).get("total")
-    return round(int(total) / 1e9, 1) if total else None
+    if total:
+        return round(int(total) / 1e9, 1)
+    hit = SIZE_IN_NAME.search(m.get("id", "").split("/")[-1])
+    if not hit:
+        return None
+    return float(hit.group(1)) * (1000 if hit.group(2).lower() == "t" else 1)
+
+
+def paused(today: Optional[date] = None) -> bool:
+    """Trend videos are off until config.TREND_PAUSE_UNTIL."""
+    try:
+        until = date.fromisoformat(config.TREND_PAUSE_UNTIL)
+    except ValueError:
+        return False
+    return (today or datetime.now(timezone.utc).date()) < until
+
+
+def brand(model_id: str) -> str:
+    """First word of the model's name: 'mistralai/NemoChonk-Flash-422B' → 'nemochonk'."""
+    words = family(model_id).split()
+    return re.sub(r"\d+$", "", words[0]) if words else ""
+
+
+def recent_family(model_id: str, history: List[Dict], now: Optional[datetime] = None) -> bool:
+    """A trend video of the same family went out in the last TREND_FAMILY_DAYS days."""
+    b = brand(model_id)
+    if len(b) < 3:
+        return False
+    now = now or datetime.now(timezone.utc)
+    for h in history:
+        if h.get("source") != "trend" or not within(h, now, config.TREND_FAMILY_DAYS):
+            continue
+        text = re.sub(r"[^a-z0-9]+", " ", str(h.get("topic", "")).lower().replace(".", ""))
+        if any(re.sub(r"\d+$", "", w) == b for w in text.split()):
+            return True
+    return False
+
+
+def within(h: Dict, now: datetime, days: int) -> bool:
+    for key in ("used_at", "date", "timestamp", "created_at"):
+        if h.get(key):
+            try:
+                t = datetime.fromisoformat(str(h[key]).replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=timezone.utc)
+            return (now - t).days < days
+    return True   # no date: count it as recent
 
 
 def runs_at_home(m: Dict) -> bool:
@@ -176,6 +228,7 @@ def rank(models: List[Dict], history: List[Dict], now: Optional[datetime] = None
             and age_days(m, now) <= config.TREND_MAX_AGE_DAYS
             and int(m.get("likes") or 0) >= config.TREND_MIN_LIKES
             and not covered(m["id"], history)
+            and not recent_family(m["id"], history, now)
             and runs_at_home(m)]
     for m in keep:
         m["_copies"] = copies(m["id"], models)
@@ -242,6 +295,9 @@ def is_huge(m: Dict) -> bool:
 def trending_topic(history: List[Dict], big_only: bool = False) -> Optional[Dict]:
     """Today's trend topic, or None (feed down, or nothing new and strong enough).
     `big_only`: the day after a trend video, only a big release is worth another one."""
+    if paused():
+        logger.info(f"[trends] paused until {config.TREND_PAUSE_UNTIL} — no trend video today")
+        return None
     try:
         r = requests.get(HF_TRENDING, timeout=20, headers={"User-Agent": "AutoTube/1.0"})
         r.raise_for_status()

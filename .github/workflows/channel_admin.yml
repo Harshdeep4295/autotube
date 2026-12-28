@@ -8,10 +8,10 @@ on:
       action:
         description: "What to do"
         type: choice
-        options: [status, playlist-add, home-section, home-first, playlist-fill, topic-fill, home-remove, reach-job]
+        options: [status, playlist-add, home-section, home-first, playlist-fill, topic-fill, home-remove, reach-job, delete]
         default: status
       video:
-        description: "Video ID (playlist-add)"
+        description: "Video ID (playlist-add), or comma-separated IDs (delete)"
         required: false
         default: ""
       playlist:
@@ -23,8 +23,12 @@ on:
         type: choice
         options: [explainer, kids]
         default: explainer
+      confirm:
+        description: "delete: type the number of videos again (deleting cannot be undone)"
+        required: false
+        default: "0"
       dry_run:
-        description: "topic-fill: only list what would be added"
+        description: "topic-fill / delete: only list what would change"
         type: boolean
         default: false
 
@@ -49,10 +53,12 @@ jobs:
           IN_PLAYLIST: ${{ inputs.playlist }}
           IN_TRACK: ${{ inputs.track }}
           IN_DRY_RUN: ${{ inputs.dry_run }}
+          IN_CONFIRM: ${{ inputs.confirm }}
         run: |
           args=("$IN_ACTION")
           if [ -n "$IN_VIDEO" ]; then args+=(--video "$IN_VIDEO"); fi
           if [ -n "$IN_PLAYLIST" ]; then args+=(--playlist "$IN_PLAYLIST"); fi
           if [ "$IN_ACTION" = "playlist-fill" ]; then args+=(--track "${IN_TRACK:-explainer}"); fi
+          if [ "$IN_ACTION" = "delete" ]; then args+=(--confirm "${IN_CONFIRM:-0}"); fi
           if [ "$IN_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           python scripts/channel_admin.py "${args[@]}"

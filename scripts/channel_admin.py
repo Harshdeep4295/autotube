@@ -17,6 +17,10 @@ matches, creating the playlist if needed. `home-remove` takes a playlist's secti
 `playlist-fill` adds every public full-length video of one track (explainer or kids; never
 Shorts) that is not in the playlist yet, oldest first.
 
+`delete --video ID1,ID2 --confirm N` deletes those videos from YouTube for good (no undo; 50 quota units
+each). It prints each title first, refuses a video that is not on this channel, and does nothing unless
+N equals the number of IDs. With --dry-run it only lists them.
+
 `reach-job` starts YouTube's daily reach report (thumbnail impressions and click rate).
 
 `status` only reads. The others change the channel and say what they did.
@@ -185,14 +189,39 @@ def reach_job(agent: UploadAgent) -> None:
     print(f"Created reach report job {j['id']}: first files in about two days")
 
 
+def delete(yt, ids: list, confirm: int, dry_run: bool) -> None:
+    if not ids:
+        sys.exit("delete needs --video ID1,ID2,...")
+    if not dry_run and confirm != len(ids):
+        sys.exit(f"delete: --confirm must be {len(ids)} (the number of videos) — nothing deleted")
+    mine = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    found = {v["id"]: v for v in yt.videos().list(part="snippet", id=",".join(ids), maxResults=50)
+             .execute().get("items", [])}
+    for vid in ids:
+        v = found.get(vid)
+        if not v:
+            print(f"  not found (already gone?): {vid}")
+            continue
+        if v["snippet"]["channelId"] != mine:
+            print(f"  not on this channel, skipped: {vid}")
+            continue
+        title = v["snippet"]["title"]
+        if dry_run:
+            print(f"  would delete {vid}: {title}")
+            continue
+        yt.videos().delete(id=vid).execute()
+        print(f"  deleted {vid}: {title}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("action", choices=["status", "playlist-add", "home-section", "home-first", "playlist-fill",
-                                       "topic-fill", "home-remove", "reach-job"])
+                                       "topic-fill", "home-remove", "reach-job", "delete"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--video", default="")
     ap.add_argument("--playlist", default="")
     ap.add_argument("--track", default="explainer", choices=["explainer", "kids"])
+    ap.add_argument("--confirm", type=int, default=0, help="delete: the number of videos, typed again")
     a = ap.parse_args()
     agent = UploadAgent()
     if a.action == "status":
@@ -207,6 +236,8 @@ def main() -> None:
         playlist_fill(agent, a.playlist, a.track)
     elif a.action == "topic-fill":
         topic_fill(agent, a.dry_run)
+    elif a.action == "delete":
+        delete(agent.youtube, [v.strip() for v in a.video.split(",") if v.strip()], a.confirm, a.dry_run)
     elif a.action == "reach-job":
         reach_job(agent)
     elif a.action == "home-remove":

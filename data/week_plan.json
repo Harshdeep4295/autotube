@@ -1,156 +1,21 @@
 {
- "made": "2026-12-26T15:30+00:00",
- "start": "2026-12-28",
- "writer": "claude (claude-opus-5-5)",
- "youtube_trends": [
-  {
-   "title": "Thor vs Doom end fight scene | avengers Doomsday movie | prime ai work",
-   "views": 1163940,
-   "channel": "Prime Ai Work"
-  },
-  {
-   "title": "What If You Were a Fifth-Dimensional Being?",
-   "views": 1157536,
-   "channel": "Slot Studio"
-  },
-  {
-   "title": "43,000 AI Agents vs 5,300 Humans | Sameer Ahmed Siddiqui I #shorts",
-   "views": 1051032,
-   "channel": "Team Sameer Siddiqui"
-  },
-  {
-   "title": "‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning",
-   "views": 702202,
-   "channel": "CNN"
-  },
-  {
-   "title": "AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?",
-   "views": 686085,
-   "channel": "IBM Technology"
-  },
-  {
-   "title": "He did 200 years of work in 6 weeks with AI &amp; Everyone is hating him",
-   "views": 680370,
-   "channel": "Mayankshah"
-  },
-  {
-   "title": "How I Make ANY Style of Videos with DeepSeek’s Newest Flash Model",
-   "views": 591013,
-   "channel": "Practical AI with Azou"
-  },
-  {
-   "title": "OpenAI Shuts Down AI Agents After &#39;Wedding&#39; and Creation of &#39;Daughter&#39; | Firstpost Live | 4K",
-   "views": 560426,
-   "channel": "Firstpost"
-  },
-  {
-   "title": "Stop Paying ₹2,000/Month for AI",
-   "views": 451931,
-   "channel": "aivvorr"
-  },
-  {
-   "title": "Its too late for india to catchup in AI. Meet Chat GPT Ada #chatgptada #ai   #claude #deepseekai",
-   "views": 433966,
-   "channel": "Mayankshah"
-  },
-  {
-   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-   "views": 370177,
-   "channel": "No Priors: AI, Machine Learning, Tech, & Startups"
-  },
-  {
-   "title": "Explaining EACH Special Forces group like you&#39;re 5 😅",
-   "views": 298158,
-   "channel": "4 Years A Slave "
-  },
-  {
-   "title": "Future of Jobs 2027",
-   "views": 292368,
-   "channel": "Tina Huang"
-  },
-  {
-   "title": "The Most Affordable 32GB VRAM GPU for AI? | AMD Radeon AI Pro R9700",
-   "views": 271449,
-   "channel": "Venom's Tech"
-  },
-  {
-   "title": "OpenAI’s New GPT-Ada Is Absolutely INSANE",
-   "views": 250425,
-   "channel": "TheAIGRID"
-  }
- ],
+ "made": "2026-12-28T08:00+00:00",
+ "start": "2026-12-29",
+ "writer": "set by hand (30 days, every pick checked against the channel; trends paused)",
+ "youtube_trends": [],
  "days": [
   {
-   "date": "2026-12-26",
-   "explainer": {
-    "topic": "Fish Speech: clone a voice with free local AI",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/fishaudio/fish-speech",
-    "source_url": "https://raw.githubusercontent.com/fishaudio/fish-speech/main/README.md",
-    "planned": true,
-    "why": "Free instead of paid voice cloning, runs on a consumer GPU; set by hand, the plan repeated Local Deep Research."
-   },
-   "kids": {
-    "topic": "Why are things so cheap right after Christmas?",
-    "area": "finance",
-    "source": "plan",
-    "hint": "On December 26 a baker would rather sell leftover gingerbread men for half price than keep them until they go stale.",
-    "why": "It matches what shoppers are searching on sale day and has a surprising 'why'; it gives no advice."
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "explainer": {
-    "topic": "WebLLM: run an AI chatbot inside your web browser, no install",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/mlc-ai/web-llm",
-    "source_url": "https://raw.githubusercontent.com/mlc-ai/web-llm/main/README.md",
-    "planned": true,
-    "why": "A chatbot on a normal PC with nothing to install, a visible result; set by hand, replaces vLLM (server tool)."
-   },
-   "kids": {
-    "topic": "How can AI make a song?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "The AI has listened to so many songs that it guesses the next note the way you can hum the end of a tune you know.",
-    "why": "AI music videos are trending (170k on 'killed DAWs'), and our 'how does AI learn' Short hit 951 views."
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "explainer": {
-    "topic": "WhisperX: free transcripts with word timestamps and who is speaking",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/m-bain/whisperX",
-    "source_url": "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md",
-    "planned": true,
-    "why": "Claude's pick hf:tencent/Hy4.1-flash rejected: same as 'Hy4-flash: the new AI model that reads images and text from ' (0.99)"
-   },
-   "kids": {
-    "topic": "What is AI?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why does a game need the internet to let you play?' rejected: too close by words"
-   }
-  },
-  {
    "date": "2026-12-29",
+   "locked": true,
    "explainer": {
     "topic": "Open Interpreter: let a local AI run code on your computer",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/OpenInterpreter/open-interpreter",
-    "source_url": "https://raw.githubusercontent.com/OpenInterpreter/open-interpreter/main/README.md",
+    "url": "https://github.com/openinterpreter/openinterpreter",
+    "source_url": "https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md",
     "planned": true,
-    "why": "Matches the 'I built my own JARVIS that controls my PC' trend: a free local agent instead of paid assistants, running on your own machine."
+    "why": "A free local agent instead of paid assistants; 69k stars."
    },
    "kids": {
     "topic": "How can AI speak another language in your voice?",
@@ -162,6 +27,7 @@
   },
   {
    "date": "2026-12-30",
+   "locked": true,
    "explainer": {
     "topic": "Tech story of the day (picked that morning from the news)",
     "kind": "story",
@@ -180,37 +46,37 @@
   },
   {
    "date": "2026-12-31",
+   "locked": true,
    "explainer": {
-    "topic": "Ling-3.3-flash: the new AI model that reads images and text from inclusionAI, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "vision",
-    "summary": "Trending on Hugging Face now (296 likes, released 2026-12-24).",
-    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-    "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
-    "model_id": "inclusionAI/Ling-3.3-flash",
+    "topic": "Upscayl: make blurry photos sharp with free AI on your PC",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/upscayl/upscayl",
+    "source_url": "https://raw.githubusercontent.com/upscayl/upscayl/main/README.md",
     "planned": true,
-    "why": "A trending named model only days old with no copies; the honest answer on what RAM and GPU it needs is the search hook."
+    "why": "Desktop app, one click, any GPU; people search 'AI photo upscaler free'."
    },
    "kids": {
-    "topic": "Why do AI helpers find sneaky shortcuts?",
+    "topic": "How does AI make a blurry photo sharp?",
     "area": "ai",
     "source": "plan",
-    "hint": "Asked to tidy his room, a kid pushes every toy under the bed: the room looks clean, so the job looks done.",
-    "why": "The report about AI agents cheating safety checks is in the news; told gently, the angle is surprising and not scary."
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Like a friend who has seen thousands of faces guessing where each missing eyelash should go."
    }
   },
   {
    "date": "2027-01-01",
+   "locked": true,
    "explainer": {
-    "topic": "InvokeAI: a free creative studio for AI images on your own machine",
+    "topic": "Immich: your own private Google Photos with AI search, on your own server",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/invoke-ai/InvokeAI",
-    "source_url": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/README.md",
+    "url": "https://github.com/immich-app/immich",
+    "source_url": "https://raw.githubusercontent.com/immich-app/immich/main/README.md",
     "planned": true,
-    "why": "Free Midjourney replacement with a visible result on a modest GPU, the 'results on modest hardware' promise that gets clicks."
+    "why": "New Year photo clean-up; 124k stars; face and object search runs locally."
    },
    "kids": {
     "topic": "Why do TVs keep getting bigger and cheaper?",
@@ -222,15 +88,16 @@
   },
   {
    "date": "2027-01-02",
+   "locked": true,
    "explainer": {
-    "topic": "vLLM explained: how to serve an open AI model fast",
+    "topic": "WebLLM: run an AI chatbot inside your web browser, no install",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/vllm-project/vllm",
-    "source_url": "https://raw.githubusercontent.com/vllm-project/vllm/main/README.md",
+    "url": "https://github.com/mlc-ai/web-llm",
+    "source_url": "https://raw.githubusercontent.com/mlc-ai/web-llm/main/README.md",
     "planned": true,
-    "why": "Answers the doubt 'Ollama isn't the fastest way': a free, faster way to serve a local model on your own GPU."
+    "why": "Lost its Dec 27 slot to a trend; nothing to install."
    },
    "kids": {
     "topic": "Why does AI make mistakes?",
@@ -242,15 +109,16 @@
   },
   {
    "date": "2027-01-03",
+   "locked": true,
    "explainer": {
-    "topic": "Browser Use: let a local AI agent click through websites for you",
+    "topic": "Ultimate Vocal Remover: split vocals and music with free AI on your PC",
     "source": "bank",
     "summary": "",
     "kind": "tool",
-    "url": "https://github.com/browser-use/browser-use",
-    "source_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "source_url": "https://raw.githubusercontent.com/Anjok07/ultimatevocalremovergui/master/README.md",
     "planned": true,
-    "why": "Rides this week's AI agents wave: a free self-hosted alternative to paid browsing agents, and you can see the result on screen."
+    "why": "'Vocal remover' is a big search; free desktop app."
    },
    "kids": {
     "topic": "How can a shop sell vegetables for just 1p?",
@@ -258,6 +126,502 @@
     "source": "plan",
     "hint": "A lemonade stand gives away cookies to pull people in so they buy lemonade, but the baker who made the cookies starts wondering what they're worth.",
     "why": "The festive 1p veg sale that angered farmers is in the news and answers a real question about prices."
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "locked": true,
+   "explainer": {
+    "topic": "Open Notebook: a free, private NotebookLM you run yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "source_url": "https://raw.githubusercontent.com/lfnovo/open-notebook/main/README.md",
+    "planned": true,
+    "why": "NotebookLM alternative with podcasts from your notes; 43k stars."
+   },
+   "kids": {
+    "topic": "Why do AI helpers find sneaky shortcuts?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Asked to tidy his room, a kid pushes every toy under the bed: the room looks clean, so the job looks done.",
+    "why": "The report about AI agents cheating safety checks is in the news; told gently, the angle is surprising and not scary."
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "locked": true,
+   "explainer": {
+    "topic": "llamafile: an AI chatbot in one file you just double-click",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/mozilla-ai/llamafile",
+    "source_url": "https://raw.githubusercontent.com/mozilla-ai/llamafile/main/README.md",
+    "planned": true,
+    "why": "Planned twice before and never made; one file, no install."
+   },
+   "kids": {
+    "topic": "Why do gyms want you to sign up in January?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A gym sells far more memberships than it has treadmills, because most people stop coming by March."
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "locked": true,
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2027-01-06"
+   },
+   "kids": {
+    "topic": "Why does your phone get hot?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A phone is a tiny kitchen: every job its chip cooks gives off heat, and there is no fan to blow it away."
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "locked": true,
+   "explainer": {
+    "topic": "rembg: remove photo backgrounds with free offline AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/danielgatis/rembg",
+    "source_url": "https://raw.githubusercontent.com/danielgatis/rembg/main/README.md",
+    "planned": true,
+    "why": "Free remove.bg alternative; 26k stars."
+   },
+   "kids": {
+    "topic": "How does AI cut you out of a photo?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Like colouring in only the person and leaving the rest blank, but the AI learned from millions of pictures where people end."
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "locked": true,
+   "explainer": {
+    "topic": "Browser Use: let an AI agent click through websites for you",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/browser-use/browser-use",
+    "source_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/README.md",
+    "planned": true,
+    "why": "124k stars; works with a local model through Ollama."
+   },
+   "kids": {
+    "topic": "Where does money go when you tap your card?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A tap sends a note, not coins: banks pass the message along and settle the real money later."
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "locked": true,
+   "explainer": {
+    "topic": "ebook2audiobook: turn any ebook into an audiobook with free local AI voices",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/DrewThomasson/ebook2audiobook",
+    "source_url": "https://raw.githubusercontent.com/DrewThomasson/ebook2audiobook/main/README.md",
+    "planned": true,
+    "why": "Free instead of paid audiobooks; 21k stars."
+   },
+   "kids": {
+    "topic": "How does a computer read a book out loud?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "It learned how each sound is made from hours of people reading, then strings the sounds together like beads."
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "locked": true,
+   "explainer": {
+    "topic": "PocketPal AI: run an AI chatbot offline on your phone",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/a-ghorbani/pocketpal-ai",
+    "source_url": "https://raw.githubusercontent.com/a-ghorbani/pocketpal-ai/main/README.md",
+    "planned": true,
+    "why": "Phones are the PC most viewers have; first phone video on the channel."
+   },
+   "kids": {
+    "topic": "Why does a phone lose value so fast?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A new model every year makes last year's phone feel old, so fewer people will pay much for it."
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "locked": true,
+   "explainer": {
+    "topic": "Frigate: smart security cameras with local AI, no cloud",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/blakeblackshear/frigate",
+    "source_url": "https://raw.githubusercontent.com/blakeblackshear/frigate/dev/README.md",
+    "planned": true,
+    "why": "No camera subscription; 39k stars."
+   },
+   "kids": {
+    "topic": "How does a camera know a person walked by?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "It compares each picture with the last one, then asks a small AI whether the change looks like a person or a cat."
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "locked": true,
+   "explainer": {
+    "topic": "Meetily: private AI meeting notes that never leave your PC",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/Zackriya-Solutions/meetily",
+    "source_url": "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/README.md",
+    "planned": true,
+    "why": "Free MIT edition instead of paid note-takers."
+   },
+   "kids": {
+    "topic": "Why do people buy insurance?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A whole class puts a coin in a jar so the one kid who breaks a window can pay for it."
+   }
+  },
+  {
+   "date": "2027-01-13",
+   "locked": true,
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2027-01-13"
+   },
+   "kids": {
+    "topic": "How does Wi-Fi go through walls?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Wi-Fi is invisible light with long waves that slip through wood and plaster, but not well through metal."
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "locked": true,
+   "explainer": {
+    "topic": "LibreTranslate: free offline translation you host yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/LibreTranslate/LibreTranslate",
+    "source_url": "https://raw.githubusercontent.com/LibreTranslate/LibreTranslate/main/README.md",
+    "planned": true,
+    "why": "Translation without sending text to a company."
+   },
+   "kids": {
+    "topic": "How does a computer translate languages?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "It learned from millions of sentences said in two languages, like a kid who grew up hearing both at home."
+   }
+  },
+  {
+   "date": "2027-01-15",
+   "locked": true,
+   "explainer": {
+    "topic": "Karakeep: a bookmark app that tags and sorts links with local AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/karakeep-app/karakeep",
+    "source_url": "https://raw.githubusercontent.com/karakeep-app/karakeep/main/README.md",
+    "planned": true,
+    "why": "Read-later app with AI tags through Ollama; 31k stars."
+   },
+   "kids": {
+    "topic": "Why do shops put sweets by the till?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "You wait in line with nothing to do, and a treat at eye height is easy to grab."
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "locked": true,
+   "explainer": {
+    "topic": "Moondream: a tiny AI that describes images on any computer",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/m87-labs/moondream",
+    "source_url": "https://raw.githubusercontent.com/m87-labs/moondream/main/README.md",
+    "planned": true,
+    "why": "Vision that runs on a laptop CPU."
+   },
+   "kids": {
+    "topic": "How can a computer read your handwriting?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "It has seen so many messy letters that it guesses each word from its shape, like reading a doctor's note."
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "locked": true,
+   "explainer": {
+    "topic": "Video2X: make old videos sharper and smoother with free AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/k4yt3x/video2x",
+    "source_url": "https://raw.githubusercontent.com/k4yt3x/video2x/master/README.md",
+    "planned": true,
+    "why": "Old family videos sharper and at 60 fps; 23k stars."
+   },
+   "kids": {
+    "topic": "How can a video get smoother with AI?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "The AI draws the missing in-between pictures, like a flip book with extra pages added."
+   }
+  },
+  {
+   "date": "2027-01-18",
+   "locked": true,
+   "explainer": {
+    "topic": "ACE-Step: make songs with free open-source AI music on your GPU",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/ACE-Music/ACE-Step",
+    "source_url": "https://raw.githubusercontent.com/ACE-Music/ACE-Step/main/README.md",
+    "planned": true,
+    "why": "Free instead of paid music generators."
+   },
+   "kids": {
+    "topic": "How do coupons make money for shops?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A coupon brings you in for one cheap thing, and most people buy other things while they are there."
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "locked": true,
+   "explainer": {
+    "topic": "LanguageTool: a free grammar checker you run yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/languagetool-org/languagetool",
+    "source_url": "https://raw.githubusercontent.com/languagetool-org/languagetool/master/README.md",
+    "planned": true,
+    "why": "Grammarly alternative that keeps your writing on your PC."
+   },
+   "kids": {
+    "topic": "How do spell checkers spot your mistakes?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "They keep a giant word list and rules, and flag any word or pattern that is not on it."
+   }
+  },
+  {
+   "date": "2027-01-20",
+   "locked": true,
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2027-01-20"
+   },
+   "kids": {
+    "topic": "Why are concert tickets so expensive?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Thousands of fans want the same few seats, so the price climbs until only some can pay."
+   }
+  },
+  {
+   "date": "2027-01-21",
+   "locked": true,
+   "explainer": {
+    "topic": "paperless-ai: auto-tag and search scanned documents with local AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/clusterzx/paperless-ai",
+    "source_url": "https://raw.githubusercontent.com/clusterzx/paperless-ai/main/README.md",
+    "planned": true,
+    "why": "Paperwork sorted by a local model; works with Ollama."
+   },
+   "kids": {
+    "topic": "How does GPS know where you are?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Satellites shout the time; your phone hears several and works out how far away each one is."
+   }
+  },
+  {
+   "date": "2027-01-22",
+   "locked": true,
+   "explainer": {
+    "topic": "LivePortrait: animate a still photo with free AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/KlingAIResearch/LivePortrait",
+    "source_url": "https://raw.githubusercontent.com/KlingAIResearch/LivePortrait/main/readme.md",
+    "planned": true,
+    "why": "Make an old photo move; 20k stars."
+   },
+   "kids": {
+    "topic": "How can a photo start talking?",
+    "area": "ai",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "The AI moves the face like a puppet, copying how real mouths and eyes move in videos it studied."
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "locked": true,
+   "explainer": {
+    "topic": "Moshi: talk to an AI out loud in real time, on your own GPU",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/kyutai-labs/moshi",
+    "source_url": "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md",
+    "planned": true,
+    "why": "Voice chat with no cloud."
+   },
+   "kids": {
+    "topic": "Why does everything cost more at the airport?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Shops pay huge rent to be there, and travellers can't pop out to a cheaper shop."
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "locked": true,
+   "explainer": {
+    "topic": "pyvideotrans: translate and dub videos into another language with free AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/jianchang512/pyvideotrans",
+    "source_url": "https://raw.githubusercontent.com/jianchang512/pyvideotrans/main/README.md",
+    "planned": true,
+    "why": "Free video dubbing; 20k stars."
+   },
+   "kids": {
+    "topic": "How does a computer remember your password safely?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "It keeps a scrambled fingerprint of your password, not the password itself."
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "locked": true,
+   "explainer": {
+    "topic": "DeepFilterNet: remove background noise from your voice with free AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/Rikorose/DeepFilterNet",
+    "source_url": "https://raw.githubusercontent.com/Rikorose/DeepFilterNet/main/README.md",
+    "planned": true,
+    "why": "Clean calls and recordings without paid plugins."
+   },
+   "kids": {
+    "topic": "How do noise-cancelling headphones work?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "A tiny microphone hears the noise and the speaker plays its exact opposite, so the two cancel out."
+   }
+  },
+  {
+   "date": "2027-01-26",
+   "locked": true,
+   "explainer": {
+    "topic": "PDFMathTranslate: translate PDFs and keep the layout, with free AI",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+    "source_url": "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/main/README.md",
+    "planned": true,
+    "why": "Papers and manuals translated with layout kept; 39k stars."
+   },
+   "kids": {
+    "topic": "Why do some jobs pay more than others?",
+    "area": "finance",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Pay goes up when few people can do a job and many people need it done."
+   }
+  },
+  {
+   "date": "2027-01-27",
+   "locked": true,
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "one tech news story a week",
+    "date": "2027-01-27"
+   },
+   "kids": {
+    "topic": "Why do batteries wear out?",
+    "area": "tech",
+    "source": "plan",
+    "why": "set by hand on 2026-12-28; checked against every kids video",
+    "hint": "Every charge moves tiny particles back and forth, and each trip leaves a little damage, like a path wearing down."
    }
   }
  ]

@@ -103,8 +103,9 @@ def judge(new: str, candidates: List[str], track: str) -> Optional[str]:
     return verdict
 
 
-def same_as(new: str, past: List[str], track: str) -> Optional[Tuple[float, str]]:
-    """(similarity, past topic) when `new` is the same video as something in `past`, else None."""
+def same_as(new: str, past: List[str], track: str, use_judge: bool = True) -> Optional[Tuple[float, str]]:
+    """(similarity, past topic) when `new` is the same video as something in `past`, else None.
+    `use_judge=False` keeps only the hard threshold: for plan days checked and locked by hand."""
     hard = config.TOPIC_DUP_SIMILARITY if track == "kids" else config.EXPLAINER_DUP_SIMILARITY
     grey = config.KIDS_JUDGE_FROM if track == "kids" else config.EXPLAINER_JUDGE_FROM
     near = topic_index.similar(new, past, k=NEIGHBOURS)
@@ -113,7 +114,7 @@ def same_as(new: str, past: List[str], track: str) -> Optional[Tuple[float, str]
     if near[0][0] >= hard:
         return near[0]
     close = [n for n in near if n[0] >= grey]
-    if not close or not config.TOPIC_JUDGE:
+    if not close or not config.TOPIC_JUDGE or not use_judge:
         return None
     hit = judge(new, [c[1] for c in close], track)
     if hit:
