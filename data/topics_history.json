@@ -596,5 +596,12 @@
     "used_at": "2026-12-27T03:38:07.244251",
     "source": "trend",
     "theme": "vision"
+  },
+  {
+    "topic": "Docling: turn PDFs and documents into data an AI can read",
+    "normalized_topic": "docling turn pdfs and documents into dat",
+    "timestamp": "2026-12-28T03:39:23.167724",
+    "used_at": "2026-12-28T03:39:23.167724",
+    "source": "bank"
   }
 ]
