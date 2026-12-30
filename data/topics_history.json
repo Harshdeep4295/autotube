@@ -610,5 +610,12 @@
     "timestamp": "2026-12-29T03:39:30.958737",
     "used_at": "2026-12-29T03:39:30.958737",
     "source": "bank"
+  },
+  {
+    "topic": "MarkItDown: convert any file to Markdown for AI tools",
+    "normalized_topic": "markitdown convert any file to markdown ",
+    "timestamp": "2026-12-30T03:46:13.519037",
+    "used_at": "2026-12-30T03:46:13.519037",
+    "source": "bank"
   }
 ]
