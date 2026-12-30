@@ -857,5 +857,17 @@
     "lead": "mia",
     "story": "sending a spoken birthday message to Grandma's house / speech recognition (AI turning spoken words into written words) = the phone writing down every word Mia says into it, like a quick letter only it can read; machine translation (AI changing words from one language into another) = the translator part of the phone, which swaps Mia's words into the words Grandma grew up speaking, keeping the meani",
     "date": "2026-12-29T03:58:59+00:00"
+  },
+  {
+    "topic": "Why are vet bills so expensive?",
+    "area": "finance",
+    "source": "plan",
+    "world": "toy shop",
+    "opening": "Leo's toy shop holds the answer, and you will see why.",
+    "ending": "Notice the costs behind the things you use.",
+    "shape": "build it",
+    "lead": "leo",
+    "story": "Leo's toy shop / vet clinic fixed costs = the expensive special tools Leo buys for his toy shop; low patient volume = only a few toys needing fixing each day / Vet bills are high because animal hospitals need the same expensive equipment as human hospitals, but they treat far fewer patients to pay for it.",
+    "date": "2026-12-30T03:56:47+00:00"
   }
 ]
