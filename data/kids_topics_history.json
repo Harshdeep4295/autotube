@@ -869,5 +869,17 @@
     "lead": "leo",
     "story": "Leo's toy shop / vet clinic fixed costs = the expensive special tools Leo buys for his toy shop; low patient volume = only a few toys needing fixing each day / Vet bills are high because animal hospitals need the same expensive equipment as human hospitals, but they treat far fewer patients to pay for it.",
     "date": "2026-12-30T03:56:47+00:00"
+  },
+  {
+    "topic": "How does AI make a blurry photo sharp?",
+    "area": "ai",
+    "source": "plan",
+    "world": "book swap",
+    "opening": "Stay and find out how your phone brings old memories back.",
+    "ending": "It uses learned patterns to paint believable new detail.",
+    "shape": "what if",
+    "lead": "zoe",
+    "story": "the book swap at Zoe's house / blurry photo (missing pixel detail) = an old book from the box with smeared, missing words; AI training data (millions of sharp pictures) = the 100 clean books the robot helper read on the laptop; generative upscaling (guessing missing details) = the robot filling in each smeared patch with its best guess / AI sharpens blurry photos by using patterns from millions of",
+    "date": "2026-12-31T03:57:18+00:00"
   }
 ]
