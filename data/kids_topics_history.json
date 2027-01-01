@@ -881,5 +881,17 @@
     "lead": "zoe",
     "story": "the book swap at Zoe's house / blurry photo (missing pixel detail) = an old book from the box with smeared, missing words; AI training data (millions of sharp pictures) = the 100 clean books the robot helper read on the laptop; generative upscaling (guessing missing details) = the robot filling in each smeared patch with its best guess / AI sharpens blurry photos by using patterns from millions of",
     "date": "2026-12-31T03:57:18+00:00"
+  },
+  {
+    "topic": "Why do TVs keep getting bigger and cheaper?",
+    "area": "tech",
+    "source": "plan",
+    "world": "delivery truck",
+    "opening": "Sam's delivery truck holds the answer for you.",
+    "ending": "Next time you see a giant display, spot the efficiency behind it.",
+    "shape": "problem and fix",
+    "lead": "sam",
+    "story": "Leo's delivery truck / glass motherglass sheet = the giant flat box Sam uses to hold screens in the truck; screen yield (cutting screens with less waste) = fitting ten big screens into one box instead of tossing leftover scrap; economies of scale = making many more screens on one truck run so each one costs fewer coins / TVs get bigger and cheaper because modern factories cut screens from massive ",
+    "date": "2027-01-01T04:01:06+00:00"
   }
 ]
