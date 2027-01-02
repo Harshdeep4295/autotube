@@ -631,5 +631,12 @@
     "timestamp": "2027-01-01T03:44:58.713848",
     "used_at": "2027-01-01T03:44:58.713848",
     "source": "bank"
+  },
+  {
+    "topic": "WebLLM: run an AI chatbot inside your web browser, no install",
+    "normalized_topic": "webllm run an ai chatbot inside your web",
+    "timestamp": "2027-01-02T03:37:58.455190",
+    "used_at": "2027-01-02T03:37:58.455190",
+    "source": "bank"
   }
 ]
