@@ -893,5 +893,17 @@
     "lead": "sam",
     "story": "Leo's delivery truck / glass motherglass sheet = the giant flat box Sam uses to hold screens in the truck; screen yield (cutting screens with less waste) = fitting ten big screens into one box instead of tossing leftover scrap; economies of scale = making many more screens on one truck run so each one costs fewer coins / TVs get bigger and cheaper because modern factories cut screens from massive ",
     "date": "2027-01-01T04:01:06+00:00"
+  },
+  {
+    "topic": "Why does AI make mistakes?",
+    "area": "ai",
+    "source": "bank",
+    "world": "apple tree",
+    "opening": "A tiny mix-up beneath Zoe's apple tree shows you everything.",
+    "ending": "Always look closely whenever a smart machine gives you advice.",
+    "shape": "mystery",
+    "lead": "ava",
+    "story": "the apple tree in Zoe's garden / training data (examples given to AI) = the 100 red apples Ava feeds into the robot sorter's box; pattern matching (guessing from past examples) = the robot learning that everything round and smooth from the tree belongs in the jar; AI hallucination (guessing wrong without true understanding) = the robot dropping a round wooden toy into the apple jar with full confi",
+    "date": "2027-01-02T03:53:59+00:00"
   }
 ]
